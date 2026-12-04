@@ -1,0 +1,4 @@
+kokoro-onnx
+scipy
+numpy
+pillow
