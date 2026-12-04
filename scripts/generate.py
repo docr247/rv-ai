@@ -52,7 +52,7 @@ TOTAL = ep
 def ep_page(n): return DOCS / "episodes" / f"ep-{n:03d}.md"
 
 def status(e):
-    if str(e["n"]) in published: return ":material-youtube: Watch"
+    if str(e["n"]) in published: return f"[:material-youtube: Watch](https://www.youtube.com/watch?v={published[str(e['n'])]})"
     if ep_page(e["n"]).exists(): return "Notes ready"
     return "Coming soon"
 
