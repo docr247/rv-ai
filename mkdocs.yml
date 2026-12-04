@@ -38,6 +38,16 @@ theme:
     - content.code.copy
     - toc.follow
 
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@rv.ai.247
+      name: RV.AI.247 on YouTube
+    - icon: fontawesome/brands/github
+      link: https://github.com/docr247/rv-ai
+      name: Course code on GitHub
+
 extra_css:
   - stylesheets/extra.css
 

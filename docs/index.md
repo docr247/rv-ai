@@ -22,6 +22,7 @@ hide:
 [Start here :material-arrow-right:](start-here.md){ .md-button .md-button--primary }
 [Browse all modules](modules/index.md){ .md-button }
 [Watch Episode 1](episodes/ep-001.md){ .md-button }
+[:fontawesome-brands-youtube: Subscribe on YouTube](https://www.youtube.com/@rv.ai.247){ .md-button }
 
 </div>
 

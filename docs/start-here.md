@@ -41,4 +41,6 @@ You don't have to watch every track. If you only want the intuition, follow the 
 
 ## New episodes
 
+Subscribe to **[RV.AI.247 on YouTube](https://www.youtube.com/@rv.ai.247)** to get every episode as it comes out.
+
 New episodes are added to the module pages as they're released. An episode marked *Coming soon* is planned but not out yet.
