@@ -87,7 +87,7 @@ Hook in the first 2 seconds → 3-5 fast beats with one growing visual → payof
 <!-- VIDEO START -->
 <div class="rv-video" markdown>
 ![RV.AI Episode N thumbnail](../assets/ep-NNN.jpg)
-<span class="rv-soon">Full video coming soon</span>
+<span class="rv-soon">Video releases today</span>
 </div>
 <!-- VIDEO END -->
 
@@ -127,22 +127,24 @@ must pass before pushing.
 
 ## Release ledger (`data/releases.json`)
 
-One entry per episode the daily run has produced. Every video goes **public as soon as it is uploaded**
-(Ravi, 4 Dec 2026). The "upload long videos from Drive" runs read and update this file.
+One entry per episode the daily run has produced. Every video is uploaded **private** and goes public
+only at its scheduled release time: slot 1 15:50, slot 2 18:50, slot 3 21:50 Dubai (Ravi, 4 Dec 2026).
+The "release due episodes" runs read and update this file.
 
 ```json
 {
   "2": {
     "title": "History of AI (Theory)",
-    "made_at": "2026-12-05",
+    "release_at": "2026-12-05T15:50:00+04:00",
     "drive_folder_id": "<Drive folder id of Episode 002>",
     "short_id": "<YouTube id or null>",
     "long_id": "<YouTube id or null>",
     "long_file": "RV.AI Episode 2 - History of AI.mp4",
-    "status": "waiting_long"
+    "status": "private"
   }
 }
 ```
 
-`status` is `public` (long video public and embedded on the website) or `waiting_long` (Short public,
-long video waiting for Ravi to drag it into the Episode NNN Drive folder).
+`status` is `private` (uploaded, waiting for its release time), `public` (released and embedded on the
+website), or `waiting_long` (release time passed and the Short is public, but the long video is not yet in
+Drive; it goes public at the first release run after Ravi adds it).
