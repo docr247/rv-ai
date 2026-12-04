@@ -1,0 +1,18 @@
+# Module 0: Orientation
+
+What AI actually is, where it came from, and the tools you'll use for the rest of the course.
+
+**8 topics · 8 episodes** (Episodes 1–8)
+
+| Ep | Episode | Track | Status |
+|---:|---|---|---|
+| 1 | [What is AI vs ML vs DL vs GenAI (Theory)](../episodes/ep-001.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
+| 2 | History of AI (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 3 | Types of Learning (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 4 | The ML Workflow (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 5 | AI Around You (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 6 | Toolkit Setup: Python, Colab, VS Code, Git (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |
+| 7 | Python Crash Course for AI (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |
+| 8 | Edge AI Toolchain Setup (STM32CubeIDE, Arduino IDE) (On Real Hardware) | :material-chip: Hardware | Coming soon |
+
+[Module 1: Maths Foundations :material-arrow-right:](01-maths-foundations.md)

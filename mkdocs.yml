@@ -1,0 +1,92 @@
+site_name: RV.AI
+site_url: https://docr247.github.io/rv-ai/
+site_description: Learn AI from zero to real hardware. Theory, maths by hand, simulation, code and embedded hardware, in short daily episodes.
+site_author: Dr Ravi
+repo_url: https://github.com/docr247/rv-ai
+repo_name: docr247/rv-ai
+edit_uri: ""
+copyright: © 2026 RV.AI · Free to learn from
+
+theme:
+  name: material
+  logo: assets/logo.png
+  favicon: assets/favicon.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Start here: start-here.md
+  - The 7 tracks: tracks.md
+  - Modules:
+      - modules/index.md
+      - "0. Orientation": modules/00-orientation.md
+      - "1. Maths Foundations": modules/01-maths-foundations.md
+      - "2. Classical AI": modules/02-classical-ai.md
+      - "3. Core Machine Learning": modules/03-core-machine-learning.md
+      - "4. Unsupervised Learning": modules/04-unsupervised-learning.md
+      - "5. Neural Networks": modules/05-neural-networks.md
+      - "6. Deep Learning Architectures": modules/06-deep-learning-architectures.md
+      - "7. Generative AI & LLMs": modules/07-generative-ai-llms.md
+      - "8. Reinforcement Learning": modules/08-reinforcement-learning.md
+      - "9. Simulation Tools": modules/09-simulation-tools.md
+      - "10. Software Stack": modules/10-software-stack.md
+      - "11. Edge AI Hardware": modules/11-edge-ai-hardware.md
+      - "12. Signals & Applied AI": modules/12-signals-applied-ai.md
+      - "13. Ethics, Safety & Careers": modules/13-ethics-safety-careers.md
+  - Episodes:
+      - "Episode 1: What is AI vs ML vs DL vs GenAI": episodes/ep-001.md

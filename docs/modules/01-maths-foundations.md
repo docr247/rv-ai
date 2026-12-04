@@ -1,0 +1,70 @@
+# Module 1: Maths Foundations
+
+The linear algebra, calculus and probability that every AI model is built on, worked by hand and in code.
+
+**22 topics · 60 episodes** (Episodes 9–68)
+
+| Ep | Episode | Track | Status |
+|---:|---|---|---|
+| 9 | Vectors & Dot Product (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 10 | Vectors & Dot Product (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 11 | Vectors & Dot Product (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 12 | Cosine Similarity (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 13 | Cosine Similarity (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 14 | Matrices & Matrix Multiplication (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 15 | Matrices & Matrix Multiplication (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 16 | Matrices & Matrix Multiplication (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 17 | Matrices & Matrix Multiplication (On Real Hardware) | :material-chip: Hardware | Coming soon |
+| 18 | Linear Transformations (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 19 | Linear Transformations (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 20 | Determinant & Inverse (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 21 | Determinant & Inverse (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 22 | Eigenvalues & Eigenvectors (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 23 | Eigenvalues & Eigenvectors (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 24 | Eigenvalues & Eigenvectors (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 25 | SVD (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 26 | SVD (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 27 | SVD (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 28 | Tensors & Broadcasting (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 29 | Tensors & Broadcasting (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 30 | Tensors & Broadcasting (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |
+| 31 | Derivatives & Partial Derivatives (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 32 | Derivatives & Partial Derivatives (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 33 | Gradients (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 34 | Gradients (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 35 | Gradients (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 36 | The Chain Rule (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 37 | The Chain Rule (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 38 | Computational Graphs & Autodiff (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 39 | Computational Graphs & Autodiff (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 40 | Computational Graphs & Autodiff (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 41 | Computational Graphs & Autodiff (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |
+| 42 | Jacobians & Hessians (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 43 | Jacobians & Hessians (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 44 | Convexity, Minima & Saddle Points (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 45 | Convexity, Minima & Saddle Points (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 46 | Probability & Distributions (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 47 | Probability & Distributions (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 48 | Probability & Distributions (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 49 | Bayes' Theorem (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 50 | Bayes' Theorem (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 51 | Bayes' Theorem (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 52 | Expectation, Variance & Covariance (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 53 | Expectation, Variance & Covariance (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 54 | The Gaussian Distribution (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 55 | The Gaussian Distribution (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 56 | The Gaussian Distribution (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 57 | MLE & MAP (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 58 | MLE & MAP (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 59 | MLE & MAP (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 60 | Entropy, Cross-Entropy & KL Divergence (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 61 | Entropy, Cross-Entropy & KL Divergence (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 62 | Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 63 | Monte Carlo Sampling (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 64 | Monte Carlo Sampling (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 65 | Monte Carlo Sampling (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 66 | Fixed-Point vs Floating-Point for Embedded AI (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 67 | Fixed-Point vs Floating-Point for Embedded AI (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 68 | Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware) | :material-chip: Hardware | Coming soon |
+
+[:material-arrow-left: Module 0: Orientation](00-orientation.md) · [Module 2: Classical AI :material-arrow-right:](02-classical-ai.md)

@@ -1,0 +1,42 @@
+# Module 2: Classical AI
+
+Search, planning, fuzzy logic and evolutionary algorithms: intelligence before machine learning.
+
+**10 topics · 32 episodes** (Episodes 69–100)
+
+| Ep | Episode | Track | Status |
+|---:|---|---|---|
+| 69 | Intelligent Agents (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 70 | BFS & DFS (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 71 | BFS & DFS (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 72 | BFS & DFS (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 73 | BFS & DFS (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 74 | Dijkstra & Uniform-Cost Search (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 75 | Dijkstra & Uniform-Cost Search (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 76 | Dijkstra & Uniform-Cost Search (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 77 | Dijkstra & Uniform-Cost Search (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 78 | A* Path Planning (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 79 | A* Path Planning (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 80 | A* Path Planning (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 81 | A* Path Planning (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 82 | A* Path Planning (On Real Hardware) | :material-chip: Hardware | Coming soon |
+| 83 | Minimax & Alpha-Beta Pruning (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 84 | Minimax & Alpha-Beta Pruning (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 85 | Minimax & Alpha-Beta Pruning (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 86 | Minimax & Alpha-Beta Pruning (Project Build) | :material-hammer-wrench: Project / Build | Coming soon |
+| 87 | Constraint Satisfaction (Sudoku Solver) (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 88 | Constraint Satisfaction (Sudoku Solver) (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 89 | Logic & Knowledge Representation (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 90 | Logic & Knowledge Representation (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 91 | Fuzzy Logic (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 92 | Fuzzy Logic (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 93 | Fuzzy Logic (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 94 | Fuzzy Logic (On Real Hardware) | :material-chip: Hardware | Coming soon |
+| 95 | Genetic Algorithms (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 96 | Genetic Algorithms (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 97 | Genetic Algorithms (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 98 | Particle Swarm Optimisation (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 99 | Particle Swarm Optimisation (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 100 | Particle Swarm Optimisation (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+
+[:material-arrow-left: Module 1: Maths Foundations](01-maths-foundations.md) · [Module 3: Core Machine Learning :material-arrow-right:](03-core-machine-learning.md)

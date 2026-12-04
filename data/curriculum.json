@@ -1,0 +1,821 @@
+{
+ "tracks": {
+  "T": {
+   "name": "Theory & Intuition",
+   "suffix": "Theory"
+  },
+  "M": {
+   "name": "Maths by Hand",
+   "suffix": "Maths by Hand"
+  },
+  "S": {
+   "name": "Simulation & Visualisation",
+   "suffix": "Simulation"
+  },
+  "N": {
+   "name": "From Scratch (Python/NumPy)",
+   "suffix": "From Scratch in NumPy"
+  },
+  "F": {
+   "name": "Framework (scikit-learn/PyTorch/Keras)",
+   "suffix": "In Python Libraries"
+  },
+  "H": {
+   "name": "Hardware (STM32/ESP32/Arduino/Pi/Jetson)",
+   "suffix": "On Real Hardware"
+  },
+  "P": {
+   "name": "Project / Build",
+   "suffix": "Project Build"
+  }
+ },
+ "track_order": "TMSNFHP",
+ "modules": [
+  {
+   "name": "Orientation",
+   "topics": [
+    {
+     "topic": "What is AI vs ML vs DL vs GenAI",
+     "tracks": "T"
+    },
+    {
+     "topic": "History of AI",
+     "tracks": "T"
+    },
+    {
+     "topic": "Types of Learning",
+     "tracks": "T"
+    },
+    {
+     "topic": "The ML Workflow",
+     "tracks": "T"
+    },
+    {
+     "topic": "AI Around You",
+     "tracks": "T"
+    },
+    {
+     "topic": "Toolkit Setup: Python, Colab, VS Code, Git",
+     "tracks": "F"
+    },
+    {
+     "topic": "Python Crash Course for AI",
+     "tracks": "F"
+    },
+    {
+     "topic": "Edge AI Toolchain Setup (STM32CubeIDE, Arduino IDE)",
+     "tracks": "H"
+    }
+   ]
+  },
+  {
+   "name": "Maths Foundations",
+   "topics": [
+    {
+     "topic": "Vectors & Dot Product",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Cosine Similarity",
+     "tracks": "MN"
+    },
+    {
+     "topic": "Matrices & Matrix Multiplication",
+     "tracks": "TMNH"
+    },
+    {
+     "topic": "Linear Transformations",
+     "tracks": "TS"
+    },
+    {
+     "topic": "Determinant & Inverse",
+     "tracks": "MN"
+    },
+    {
+     "topic": "Eigenvalues & Eigenvectors",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "SVD",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Tensors & Broadcasting",
+     "tracks": "TNF"
+    },
+    {
+     "topic": "Derivatives & Partial Derivatives",
+     "tracks": "TM"
+    },
+    {
+     "topic": "Gradients",
+     "tracks": "TMS"
+    },
+    {
+     "topic": "The Chain Rule",
+     "tracks": "TM"
+    },
+    {
+     "topic": "Computational Graphs & Autodiff",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "Jacobians & Hessians",
+     "tracks": "MN"
+    },
+    {
+     "topic": "Convexity, Minima & Saddle Points",
+     "tracks": "TS"
+    },
+    {
+     "topic": "Probability & Distributions",
+     "tracks": "TSN"
+    },
+    {
+     "topic": "Bayes' Theorem",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Expectation, Variance & Covariance",
+     "tracks": "MN"
+    },
+    {
+     "topic": "The Gaussian Distribution",
+     "tracks": "TMS"
+    },
+    {
+     "topic": "MLE & MAP",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Entropy, Cross-Entropy & KL Divergence",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Monte Carlo Sampling",
+     "tracks": "TSN"
+    },
+    {
+     "topic": "Fixed-Point vs Floating-Point for Embedded AI",
+     "tracks": "TMH"
+    }
+   ]
+  },
+  {
+   "name": "Classical AI",
+   "topics": [
+    {
+     "topic": "Intelligent Agents",
+     "tracks": "T"
+    },
+    {
+     "topic": "BFS & DFS",
+     "tracks": "TMNS"
+    },
+    {
+     "topic": "Dijkstra & Uniform-Cost Search",
+     "tracks": "TMNS"
+    },
+    {
+     "topic": "A* Path Planning",
+     "tracks": "TMNSH"
+    },
+    {
+     "topic": "Minimax & Alpha-Beta Pruning",
+     "tracks": "TMNP"
+    },
+    {
+     "topic": "Constraint Satisfaction (Sudoku Solver)",
+     "tracks": "TN"
+    },
+    {
+     "topic": "Logic & Knowledge Representation",
+     "tracks": "TM"
+    },
+    {
+     "topic": "Fuzzy Logic",
+     "tracks": "TMSH"
+    },
+    {
+     "topic": "Genetic Algorithms",
+     "tracks": "TNS"
+    },
+    {
+     "topic": "Particle Swarm Optimisation",
+     "tracks": "TNS"
+    }
+   ]
+  },
+  {
+   "name": "Core Machine Learning",
+   "topics": [
+    {
+     "topic": "Linear Regression",
+     "tracks": "TMSNFH"
+    },
+    {
+     "topic": "Gradient Descent (Batch, SGD, Mini-Batch)",
+     "tracks": "TMSN"
+    },
+    {
+     "topic": "Polynomial Regression",
+     "tracks": "TNF"
+    },
+    {
+     "topic": "Logistic Regression",
+     "tracks": "TMNFH"
+    },
+    {
+     "topic": "Loss Functions",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Bias-Variance, Overfitting & Underfitting",
+     "tracks": "TS"
+    },
+    {
+     "topic": "L1 & L2 Regularisation",
+     "tracks": "TMSN"
+    },
+    {
+     "topic": "Train/Val/Test Splits & Cross-Validation",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Evaluation Metrics & Confusion Matrix",
+     "tracks": "TMF"
+    },
+    {
+     "topic": "k-Nearest Neighbours",
+     "tracks": "TMNFH"
+    },
+    {
+     "topic": "Naive Bayes",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "Decision Trees (Entropy & Gini)",
+     "tracks": "TMNFH"
+    },
+    {
+     "topic": "Random Forests",
+     "tracks": "TFH"
+    },
+    {
+     "topic": "Boosting (AdaBoost, XGBoost)",
+     "tracks": "TMF"
+    },
+    {
+     "topic": "Support Vector Machines",
+     "tracks": "TMSFH"
+    },
+    {
+     "topic": "The Kernel Trick",
+     "tracks": "TMS"
+    },
+    {
+     "topic": "Feature Engineering & Scaling",
+     "tracks": "TNF"
+    },
+    {
+     "topic": "Imbalanced Data",
+     "tracks": "TF"
+    }
+   ]
+  },
+  {
+   "name": "Unsupervised Learning",
+   "topics": [
+    {
+     "topic": "k-Means Clustering",
+     "tracks": "TMSNFH"
+    },
+    {
+     "topic": "Hierarchical Clustering & DBSCAN",
+     "tracks": "TSF"
+    },
+    {
+     "topic": "GMM & the EM Algorithm",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "PCA",
+     "tracks": "TMSNF"
+    },
+    {
+     "topic": "t-SNE & UMAP",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Anomaly Detection",
+     "tracks": "TNFH"
+    }
+   ]
+  },
+  {
+   "name": "Neural Networks",
+   "topics": [
+    {
+     "topic": "Biological vs Artificial Neuron",
+     "tracks": "T"
+    },
+    {
+     "topic": "Perceptron & the XOR Problem",
+     "tracks": "TMNH"
+    },
+    {
+     "topic": "Multi-Layer Perceptron",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "Activation Functions",
+     "tracks": "TMSNH"
+    },
+    {
+     "topic": "Forward Propagation",
+     "tracks": "MNH"
+    },
+    {
+     "topic": "Backpropagation",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "Weight Initialisation",
+     "tracks": "TSN"
+    },
+    {
+     "topic": "Optimisers (SGD, Momentum, RMSProp, Adam)",
+     "tracks": "TMSN"
+    },
+    {
+     "topic": "Learning-Rate Schedules",
+     "tracks": "TSF"
+    },
+    {
+     "topic": "Batch Norm & Layer Norm",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "Dropout",
+     "tracks": "TNF"
+    },
+    {
+     "topic": "Vanishing & Exploding Gradients",
+     "tracks": "TSN"
+    },
+    {
+     "topic": "MNIST Neural Net from Scratch",
+     "tracks": "P"
+    },
+    {
+     "topic": "Neural Net Inference in Pure C on STM32",
+     "tracks": "HP"
+    }
+   ]
+  },
+  {
+   "name": "Deep Learning Architectures",
+   "topics": [
+    {
+     "topic": "The Convolution Operation",
+     "tracks": "TMSNH"
+    },
+    {
+     "topic": "CNN Layers (Pooling, Stride, Padding)",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "LeNet to ResNet",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Transfer Learning",
+     "tracks": "TFP"
+    },
+    {
+     "topic": "Object Detection (YOLO)",
+     "tracks": "TFH"
+    },
+    {
+     "topic": "Segmentation (U-Net)",
+     "tracks": "TF"
+    },
+    {
+     "topic": "RNNs",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "LSTM & GRU",
+     "tracks": "TMFH"
+    },
+    {
+     "topic": "Seq2Seq",
+     "tracks": "TF"
+    },
+    {
+     "topic": "The Attention Mechanism",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Self-Attention & Multi-Head Attention",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "The Transformer",
+     "tracks": "TFP"
+    },
+    {
+     "topic": "Positional Encoding",
+     "tracks": "TMSN"
+    },
+    {
+     "topic": "Vision Transformers",
+     "tracks": "TF"
+    }
+   ]
+  },
+  {
+   "name": "Generative AI & LLMs",
+   "topics": [
+    {
+     "topic": "Autoencoders",
+     "tracks": "TMNFH"
+    },
+    {
+     "topic": "Variational Autoencoders",
+     "tracks": "TMF"
+    },
+    {
+     "topic": "GANs",
+     "tracks": "TMFS"
+    },
+    {
+     "topic": "Diffusion Models",
+     "tracks": "TMSF"
+    },
+    {
+     "topic": "Tokenisation",
+     "tracks": "TNF"
+    },
+    {
+     "topic": "Word Embeddings (word2vec)",
+     "tracks": "TMNF"
+    },
+    {
+     "topic": "How LLMs Are Trained",
+     "tracks": "T"
+    },
+    {
+     "topic": "Build a Tiny GPT",
+     "tracks": "NFP"
+    },
+    {
+     "topic": "Fine-Tuning & LoRA",
+     "tracks": "TMF"
+    },
+    {
+     "topic": "RLHF",
+     "tracks": "T"
+    },
+    {
+     "topic": "Prompt Engineering",
+     "tracks": "TP"
+    },
+    {
+     "topic": "Retrieval-Augmented Generation (RAG)",
+     "tracks": "TFP"
+    },
+    {
+     "topic": "AI Agents & Tool Use",
+     "tracks": "TFP"
+    },
+    {
+     "topic": "Multimodal Models",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Hallucinations & Limits of LLMs",
+     "tracks": "T"
+    },
+    {
+     "topic": "Small LLMs on Raspberry Pi & Jetson",
+     "tracks": "H"
+    }
+   ]
+  },
+  {
+   "name": "Reinforcement Learning",
+   "topics": [
+    {
+     "topic": "Markov Decision Processes",
+     "tracks": "TM"
+    },
+    {
+     "topic": "Rewards, Policies & Value Functions",
+     "tracks": "TM"
+    },
+    {
+     "topic": "Bellman Equations",
+     "tracks": "TMN"
+    },
+    {
+     "topic": "Value & Policy Iteration",
+     "tracks": "TMNS"
+    },
+    {
+     "topic": "Multi-Armed Bandits",
+     "tracks": "TMNS"
+    },
+    {
+     "topic": "Q-Learning",
+     "tracks": "TMNSH"
+    },
+    {
+     "topic": "Deep Q-Networks",
+     "tracks": "TFS"
+    },
+    {
+     "topic": "Policy Gradients",
+     "tracks": "TMF"
+    },
+    {
+     "topic": "Actor-Critic & PPO",
+     "tracks": "TFS"
+    },
+    {
+     "topic": "RL Robot Control: Sim to Real",
+     "tracks": "SHP"
+    }
+   ]
+  },
+  {
+   "name": "Simulation Tools",
+   "topics": [
+    {
+     "topic": "Gymnasium",
+     "tracks": "SF"
+    },
+    {
+     "topic": "PyBullet & MuJoCo",
+     "tracks": "SP"
+    },
+    {
+     "topic": "Gazebo + ROS 2",
+     "tracks": "SP"
+    },
+    {
+     "topic": "MATLAB/Simulink Deep Learning Toolbox",
+     "tracks": "SF"
+    },
+    {
+     "topic": "Sim-to-Real Transfer",
+     "tracks": "TS"
+    },
+    {
+     "topic": "Synthetic Data Generation",
+     "tracks": "TSF"
+    }
+   ]
+  },
+  {
+   "name": "Software Stack",
+   "topics": [
+    {
+     "topic": "NumPy for AI",
+     "tracks": "F"
+    },
+    {
+     "topic": "Pandas for AI",
+     "tracks": "F"
+    },
+    {
+     "topic": "Matplotlib & Seaborn",
+     "tracks": "F"
+    },
+    {
+     "topic": "scikit-learn Pipelines",
+     "tracks": "FP"
+    },
+    {
+     "topic": "PyTorch Part 1: Tensors",
+     "tracks": "F"
+    },
+    {
+     "topic": "PyTorch Part 2: Autograd",
+     "tracks": "F"
+    },
+    {
+     "topic": "PyTorch Part 3: nn.Module",
+     "tracks": "F"
+    },
+    {
+     "topic": "PyTorch Part 4: The Training Loop",
+     "tracks": "F"
+    },
+    {
+     "topic": "TensorFlow & Keras Part 1",
+     "tracks": "F"
+    },
+    {
+     "topic": "TensorFlow & Keras Part 2",
+     "tracks": "F"
+    },
+    {
+     "topic": "Hugging Face",
+     "tracks": "FP"
+    },
+    {
+     "topic": "Data Loading & Augmentation",
+     "tracks": "F"
+    },
+    {
+     "topic": "Experiment Tracking",
+     "tracks": "F"
+    },
+    {
+     "topic": "ONNX Export",
+     "tracks": "FH"
+    },
+    {
+     "topic": "Deploying Models with FastAPI",
+     "tracks": "FP"
+    },
+    {
+     "topic": "MLOps Basics",
+     "tracks": "TF"
+    }
+   ]
+  },
+  {
+   "name": "Edge AI Hardware",
+   "topics": [
+    {
+     "topic": "CPU vs GPU vs TPU vs NPU",
+     "tracks": "T"
+    },
+    {
+     "topic": "GPUs & CUDA Basics",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Quantisation",
+     "tracks": "TMNFH"
+    },
+    {
+     "topic": "Pruning",
+     "tracks": "TFH"
+    },
+    {
+     "topic": "Knowledge Distillation",
+     "tracks": "TF"
+    },
+    {
+     "topic": "What is TinyML?",
+     "tracks": "T"
+    },
+    {
+     "topic": "TFLite & TFLite Micro",
+     "tracks": "FH"
+    },
+    {
+     "topic": "Edge Impulse Workflow",
+     "tracks": "HP"
+    },
+    {
+     "topic": "STM32 X-CUBE-AI / ST Edge AI",
+     "tracks": "HP"
+    },
+    {
+     "topic": "CMSIS-NN & CMSIS-DSP",
+     "tracks": "TH"
+    },
+    {
+     "topic": "ESP32 & Arduino Nano 33 BLE",
+     "tracks": "HP"
+    },
+    {
+     "topic": "Raspberry Pi AI",
+     "tracks": "HP"
+    },
+    {
+     "topic": "NVIDIA Jetson",
+     "tracks": "HP"
+    },
+    {
+     "topic": "Coral & Hailo Accelerators",
+     "tracks": "H"
+    },
+    {
+     "topic": "FPGA AI Acceleration",
+     "tracks": "TH"
+    },
+    {
+     "topic": "Keyword Spotting",
+     "tracks": "HP"
+    },
+    {
+     "topic": "IMU Gesture Recognition",
+     "tracks": "HP"
+    },
+    {
+     "topic": "Vibration Anomaly Detection",
+     "tracks": "HP"
+    },
+    {
+     "topic": "Edge Camera Vision",
+     "tracks": "HP"
+    },
+    {
+     "topic": "Power, Latency & Memory Profiling",
+     "tracks": "TH"
+    }
+   ]
+  },
+  {
+   "name": "Signals & Applied AI",
+   "topics": [
+    {
+     "topic": "FFT",
+     "tracks": "TMNH"
+    },
+    {
+     "topic": "Digital Filters",
+     "tracks": "TMNH"
+    },
+    {
+     "topic": "Spectrograms & MFCCs",
+     "tracks": "TNF"
+    },
+    {
+     "topic": "Time-Series Forecasting",
+     "tracks": "TF"
+    },
+    {
+     "topic": "EMG Classification",
+     "tracks": "TNFH"
+    },
+    {
+     "topic": "EEG & Brain-Computer Interfaces",
+     "tracks": "TFP"
+    },
+    {
+     "topic": "ECG Classification",
+     "tracks": "TFH"
+    },
+    {
+     "topic": "AI in Robotics: Perception, Planning, Control",
+     "tracks": "TS"
+    },
+    {
+     "topic": "Rehabilitation & Assistive AI",
+     "tracks": "TP"
+    },
+    {
+     "topic": "NLP Applications",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Speech Recognition",
+     "tracks": "TF"
+    }
+   ]
+  },
+  {
+   "name": "Ethics, Safety & Careers",
+   "topics": [
+    {
+     "topic": "Bias & Fairness",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Explainable AI (SHAP, LIME, Saliency)",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Privacy & Federated Learning",
+     "tracks": "TF"
+    },
+    {
+     "topic": "Adversarial Attacks",
+     "tracks": "TMF"
+    },
+    {
+     "topic": "AI Safety & Alignment",
+     "tracks": "T"
+    },
+    {
+     "topic": "AI Regulation",
+     "tracks": "T"
+    },
+    {
+     "topic": "AI Career Roadmap",
+     "tracks": "T"
+    },
+    {
+     "topic": "How to Read a Research Paper",
+     "tracks": "T"
+    }
+   ]
+  }
+ ]
+}
