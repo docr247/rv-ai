@@ -101,3 +101,4 @@ nav:
   - Episodes:
       - "Episode 1: What is AI vs ML vs DL vs GenAI": episodes/ep-001.md
       - "Episode 2: History of AI": episodes/ep-002.md
+      - "Episode 3: Types of Learning": episodes/ep-003.md
