@@ -38,7 +38,7 @@
   "short_id": "rbK4HgxN4hk",
   "long_id": null,
   "long_file": "RV.AI Episode 3 - Types of Learning.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 3: Types of Learning (Theory) | Supervised vs Unsupervised vs Reinforcement",
   "long_description": "Every AI learns in one of three ways: from answers (supervised), from structure (unsupervised) or from rewards (reinforcement). See each one with a picture and a real example, how chatbots and robots mix them, and a one-question test for choosing the right one. Episode 3 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-003/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/rbK4HgxN4hk\n\nChapters\n0:00 Only three ways a machine can learn\n0:09 Welcome to Episode 3\n0:14 The cooking analogy\n0:32 Supervised learning: learning from answers\n0:52 Classification vs regression\n1:06 Unsupervised learning: clustering\n1:25 Anomaly detection\n1:42 Reinforcement learning: learning from rewards\n2:00 Self-play, robots and simulation\n2:17 Bonus: self-supervised learning\n2:33 How a chatbot mixes all three\n2:55 One robot arm, three types\n3:17 Side by side\n3:29 How to choose for your project\n3:45 Quick quiz\n4:09 Recap\n4:18 Next episode: the ML workflow\n\n#AI #MachineLearning #SupervisedLearning #UnsupervisedLearning #ReinforcementLearning #RVAI",
   "long_tags": [
