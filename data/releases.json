@@ -58,5 +58,34 @@
   ],
   "short_title": "Every AI learns in one of 3 ways #Shorts",
   "thumb_drive_id": "1X_8KZm0IrnwcNGhJG8Mo8YWnTfChqsuP"
+ },
+ "4": {
+  "title": "The ML Workflow (Theory)",
+  "release_at": "2026-12-05T21:50:00+04:00",
+  "drive_folder_id": "1mFDlXW1TjqCOASZvpUCvCQoeVbE_lPUW",
+  "short_id": "VFytaFdid6Y",
+  "long_id": null,
+  "long_file": "RV.AI Episode 4 - The ML Workflow.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 4: The ML Workflow (Theory) | From Raw Data to a Model in the Real World",
+  "long_description": "Training the model is only the tip of the iceberg. Follow one real example, predicting factory pump failures, through all seven steps of the machine learning workflow: define, collect, clean, split, train, evaluate and deploy. Includes overfitting, a worked confusion matrix (accuracy 90.7%, recall 80%, precision 61.5%) and why an 86.7%-accurate model can be useless. Episode 4 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-004/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/VFytaFdid6Y\n\nChapters\n0:00 Training is only the tip of the iceberg\n0:18 Welcome to Episode 4\n0:24 The 7 steps (and why it's a loop)\n0:36 1. Define the problem\n0:54 2. Collect data and labels\n1:04 3. Clean messy data\n1:26 4. Train, validation and test split\n1:46 5. Train the model\n2:02 Overfitting: when to stop\n2:19 6. Evaluate: accuracy, recall, precision\n3:03 7. Deploy: cloud or chip\n3:21 Monitor, drift and retrain\n3:38 Quick quiz\n4:07 Recap: the loop\n4:19 Next episode: AI around you\n\n#AI #MachineLearning #DataScience #MLOps #RVAI",
+  "long_tags": [
+   "AI",
+   "machine learning",
+   "machine learning workflow",
+   "ML pipeline",
+   "data cleaning",
+   "train test split",
+   "overfitting",
+   "confusion matrix",
+   "accuracy vs recall",
+   "precision",
+   "model deployment",
+   "predictive maintenance",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "This AI is 87% accurate and completely useless #Shorts",
+  "thumb_drive_id": "14Fxtk_d1DJHcbyI7mYmQHCfC4lcqntTK"
  }
 }
