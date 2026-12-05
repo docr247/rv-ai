@@ -7,7 +7,7 @@ What AI actually is, where it came from, and the tools you'll use for the rest o
 | Ep | Episode | Track | Status |
 |---:|---|---|---|
 | 1 | [What is AI vs ML vs DL vs GenAI (Theory)](../episodes/ep-001.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=yuqzZ_WlcFQ) |
-| 2 | History of AI (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 2 | [History of AI (Theory)](../episodes/ep-002.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 3 | Types of Learning (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 4 | The ML Workflow (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 5 | AI Around You (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
