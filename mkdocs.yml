@@ -104,3 +104,4 @@ nav:
       - "Episode 3: Types of Learning": episodes/ep-003.md
       - "Episode 4: The ML Workflow": episodes/ep-004.md
       - "Episode 5: AI Around You": episodes/ep-005.md
+      - "Episode 6: Toolkit Setup: Python, Colab, VS Code, Git": episodes/ep-006.md
