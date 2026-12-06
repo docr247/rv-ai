@@ -124,7 +124,7 @@
   "short_id": "WZzjUc4nbgM",
   "long_id": null,
   "long_file": "RV.AI Episode 6 - Toolkit Setup Python Colab VS Code Git.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 6: Toolkit Setup: Python, Colab, VS Code, Git (In Python Libraries)",
   "long_description": "Every line of code in this course runs on four free tools. Set them up once: Colab for a zero-install start, Python with a virtual environment, NumPy, pandas, Matplotlib and scikit-learn with pip, VS Code as your editor, and Git to save every version. Includes the 3 errors everyone hits and a 7-line machine learning model (97.8% test accuracy) to prove it all works. Episode 6 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-006/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/WZzjUc4nbgM\n\nChapters\n0:00 Four free tools\n0:09 Welcome to Episode 6\n0:12 What each tool does\n0:29 Colab: start in your browser\n0:49 Install Python (and PATH)\n1:11 Virtual environments\n1:29 pip install the core libraries\n1:50 Check your setup\n2:06 3 errors everyone hits\n2:30 VS Code: extensions and interpreter\n2:45 Colab or VS Code?\n3:07 Git: init, add, commit, push\n3:26 Your first model in 7 lines\n3:50 Quick quiz\n4:07 Recap: your toolkit\n4:23 Next episode: Python crash course\n\n#AI #Python #MachineLearning #GoogleColab #VSCode #RVAI",
   "long_tags": [
