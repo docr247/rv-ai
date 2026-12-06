@@ -12,7 +12,7 @@ What AI actually is, where it came from, and the tools you'll use for the rest o
 | 4 | [The ML Workflow (Theory)](../episodes/ep-004.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=rdb9PyfQCGA) |
 | 5 | [AI Around You (Theory)](../episodes/ep-005.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 6 | [Toolkit Setup: Python, Colab, VS Code, Git (In Python Libraries)](../episodes/ep-006.md) | :material-layers-triple-outline: Framework | Notes ready |
-| 7 | Python Crash Course for AI (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |
+| 7 | [Python Crash Course for AI (In Python Libraries)](../episodes/ep-007.md) | :material-layers-triple-outline: Framework | Notes ready |
 | 8 | Edge AI Toolchain Setup (STM32CubeIDE, Arduino IDE) (On Real Hardware) | :material-chip: Hardware | Coming soon |
 
 [Module 1: Maths Foundations :material-arrow-right:](01-maths-foundations.md)
