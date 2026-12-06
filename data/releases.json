@@ -154,7 +154,7 @@
   "short_id": "FMxruwksqD0",
   "long_id": null,
   "long_file": "RV.AI Episode 7 - Python Crash Course for AI.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 7: Python Crash Course for AI (In Python Libraries) | 10 Ideas You Actually Need",
   "long_description": "You don't need all of Python for AI. You need about ten ideas: variables, lists, loops and if, functions, dictionaries, comprehensions, then NumPy arrays, vectorising, pandas tables and plots. Every line is typed on screen with its real output, plus a timed race: a million-number dot product, Python loop vs NumPy. Episode 7 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-007/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/FMxruwksqD0\n\nChapters\n0:00 Python for AI in 10 ideas\n0:11 Welcome to Episode 7\n0:14 The plan\n0:28 Variables and types\n0:44 Lists: counting starts at 0\n1:03 Loops and if\n1:17 Functions: ReLU\n1:35 Dictionaries and list comprehensions\n1:54 NumPy arrays and the dot product\n2:16 Python loop vs NumPy: 50x faster\n2:36 Shapes\n2:50 pandas DataFrames\n3:07 Plots with Matplotlib\n3:21 Quick quiz\n3:45 Cheat sheet\n3:59 Next episode: edge AI toolchain\n\n#AI #Python #NumPy #pandas #MachineLearning #RVAI",
   "long_tags": [
