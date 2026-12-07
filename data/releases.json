@@ -175,5 +175,35 @@
   ],
   "short_title": "Same maths, 50x faster: why AI runs on NumPy #Shorts",
   "thumb_drive_id": "1Ix2exe8l0NUUnPfOBI02_zFmXX6iu1s8"
+ },
+ "8": {
+  "title": "Edge AI Toolchain Setup (STM32CubeIDE, Arduino IDE) (On Real Hardware)",
+  "release_at": "2026-12-07T15:50:00+04:00",
+  "drive_folder_id": "1HOVAimlgtO3xPPqFLDYxdcH0wQJuz_Ez",
+  "short_id": "_S_-xVKiTmA",
+  "long_id": null,
+  "long_file": "RV.AI Episode 8 - Edge AI Toolchain Setup STM32CubeIDE Arduino IDE.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 8: Edge AI Toolchain Setup (STM32CubeIDE, Arduino IDE) (On Real Hardware)",
+  "long_description": "Your laptop trains the AI, but a chip smaller than your fingernail can run it. Set up the edge AI toolchain: STM32CubeIDE and STM32CubeMX for STM32, Arduino IDE 2 for the Nano 33 BLE Sense and ESP32, and STM32Cube AI Studio to turn a trained model into C. Then run your first neuron in plain C on the board. Episode 8 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-008/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/_S_-xVKiTmA\n\nChapters\n0:00 Laptop trains, chip runs\n0:10 Welcome to Episode 8\n0:14 From laptop to chip in 5 steps\n0:34 Three boards and their memory\n0:55 STM32CubeIDE and STM32CubeMX\n1:29 Your first blink (and USER CODE)\n1:49 Build, flash and check memory\n2:10 Arduino IDE 2 for Nano 33 BLE and ESP32\n2:43 One neuron in C on the chip\n3:17 From a trained model to C\n3:44 3 errors everyone hits\n4:07 Quick quiz\n4:30 Recap: your edge AI toolchain\n4:46 Next episode: vectors and dot product\n\n#AI #EdgeAI #STM32 #Arduino #TinyML #RVAI",
+  "long_tags": [
+   "AI",
+   "edge AI",
+   "TinyML",
+   "STM32",
+   "STM32CubeIDE",
+   "STM32CubeMX",
+   "STM32Cube AI Studio",
+   "Arduino IDE",
+   "Arduino Nano 33 BLE Sense",
+   "ESP32",
+   "microcontroller",
+   "embedded AI",
+   "neural network in C",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "This chip has 128 KB of RAM. It still runs AI #Shorts",
+  "thumb_drive_id": "1iuFA1EOba38plQio5doyRHhT30qoGIib"
  }
 }
