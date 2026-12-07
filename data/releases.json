@@ -244,7 +244,7 @@
   "short_id": "u-sNX0YSKo8",
   "long_id": null,
   "long_file": "RV.AI Episode 10 - Vectors and Dot Product Maths by Hand.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 10: Vectors & Dot Product (Maths by Hand) | Find the Angle With a Pencil",
   "long_description": "Two arrows in 3D: what's the angle between them? Work it out with a pencil. Every step on paper with a = [2, -1, 3] and b = [1, 4, -2]: adding and scaling, lengths (sqrt 14 and sqrt 21), unit vectors, the dot product (-8), the angle (about 117.8 degrees), three checks that catch mistakes, projection, and a neuron by hand. Episode 10 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-010/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/u-sNX0YSKo8\n\nChapters\n0:00 The angle between two 3D arrows\n0:16 Welcome to Episode 10\n0:20 Our two vectors\n0:37 Add, subtract and scale\n1:01 Length: Pythagoras in 3D\n1:22 Unit vectors\n1:41 The dot product, step by step\n1:59 The angle from the dot product\n2:30 Three checks that catch mistakes\n2:51 Projection: the shadow of a vector\n3:21 A neuron, by hand\n3:42 Quick quiz\n4:04 Cheat sheet\n4:19 Next episode: from scratch in NumPy\n\n#AI #Maths #LinearAlgebra #DotProduct #RVAI",
   "long_tags": [
@@ -263,6 +263,8 @@
    "RV.AI"
   ],
   "short_title": "The formula inside every neural network, by hand in 30 seconds #Shorts",
-  "thumb_drive_id": "15Tr7YN6BpRs_ayZD-0ulfoBHwyDrkzB0"
+  "thumb_drive_id": "15Tr7YN6BpRs_ayZD-0ulfoBHwyDrkzB0",
+  "instagram_id": "18513406360100946",
+  "instagram_url": "https://www.instagram.com/reel/DgqAj2VhYbM/"
  }
 }
