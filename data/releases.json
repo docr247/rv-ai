@@ -205,5 +205,32 @@
   ],
   "short_title": "This chip has 128 KB of RAM. It still runs AI #Shorts",
   "thumb_drive_id": "1iuFA1EOba38plQio5doyRHhT30qoGIib"
+ },
+ "9": {
+  "title": "Vectors & Dot Product (Theory)",
+  "release_at": "2026-12-07T18:50:00+04:00",
+  "drive_folder_id": "1KbDW7Rl6xcWxgyZyqwCbRBX0cC4gVAJe",
+  "short_id": "HlQraL6CwDY",
+  "long_id": null,
+  "long_file": "RV.AI Episode 9 - Vectors and Dot Product.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 9: Vectors & Dot Product (Theory) | The One Operation Inside Every AI",
+  "long_description": "Face unlock, chatbots and recommendations all run one tiny operation, millions or billions of times: the dot product. Learn what a vector is, how to draw, add and scale it, how the dot product works (your shopping receipt is one), what it measures geometrically, how it powers recommendations, and why every neuron is a dot product plus a bias. Episode 9 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-009/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/HlQraL6CwDY\n\nChapters\n0:00 One operation inside every AI\n0:17 Welcome to Episode 9\n0:20 What is a vector?\n0:44 Vectors as arrows: direction and length\n0:59 Adding vectors\n1:13 Scaling: stretch or flip\n1:23 The dot product\n1:37 Your receipt is a dot product\n1:53 What it measures: the angle\n2:12 Similarity: how recommenders choose\n2:35 A neuron is a dot product plus a bias\n2:55 Matrix multiplication and AI chips\n3:11 Myth: vectors are only 2D arrows\n3:30 Quick quiz\n3:49 Recap\n4:09 Next episode: maths by hand\n\n#AI #Maths #LinearAlgebra #MachineLearning #RVAI",
+  "long_tags": [
+   "AI",
+   "vectors",
+   "dot product",
+   "linear algebra",
+   "maths for AI",
+   "machine learning",
+   "neural network",
+   "cosine similarity",
+   "recommendation system",
+   "matrix multiplication",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "Every AI runs on one tiny maths trick: the dot product #Shorts",
+  "thumb_drive_id": "1vp3ocm1pdzKjrCAVFw2Gzw7AJWxlG2D-"
  }
 }

@@ -6,7 +6,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 
 | Ep | Episode | Track | Status |
 |---:|---|---|---|
-| 9 | Vectors & Dot Product (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 9 | [Vectors & Dot Product (Theory)](../episodes/ep-009.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 10 | Vectors & Dot Product (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 11 | Vectors & Dot Product (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 12 | Cosine Similarity (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
