@@ -109,3 +109,4 @@ nav:
       - "Episode 8: Edge AI Toolchain Setup (STM32CubeIDE, Arduino IDE)": episodes/ep-008.md
       - "Episode 9: Vectors & Dot Product": episodes/ep-009.md
       - "Episode 10: Vectors & Dot Product": episodes/ep-010.md
+      - "Episode 11: Vectors & Dot Product": episodes/ep-011.md
