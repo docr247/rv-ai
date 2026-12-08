@@ -324,5 +324,34 @@
   ],
   "short_title": "How search engines know two texts match: cosine similarity #Shorts",
   "thumb_drive_id": "1POAL2uZ921tkCIpeZsozUSU8QaTVKCNE"
+ },
+ "13": {
+  "title": "Cosine Similarity (From Scratch in NumPy)",
+  "release_at": "2026-12-08T21:50:00+04:00",
+  "drive_folder_id": "1wCwhLhPCkxjNyzR6UI8lKttojILnRWv9",
+  "short_id": "HddIbFjjRBs",
+  "long_id": null,
+  "long_file": "RV.AI Episode 13 - Cosine Similarity From Scratch in NumPy.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 13: Cosine Similarity (From Scratch in NumPy) | 2 Hidden Bugs + a Tiny Search Engine",
+  "long_description": "Two identical vectors, and NumPy says the angle between them is \"not a number\". Write cosine similarity in one line of NumPy, find and fix its two hidden bugs (1.0000000000000002 breaking arccos, and the zero vector's 0/0), compute every pair at once as a similarity matrix with keepdims and one matrix multiply, then build a tiny search engine from word counts that ranks documents for a query. Episode 13 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-013/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/HddIbFjjRBs\n\nChapters\n0:00 Identical vectors, angle = not a number?\n0:15 Welcome to Episode 13\n0:18 Cosine similarity in one line\n0:40 Bug 1: 1.0000000000000002 and np.clip\n1:07 Bug 2: the zero vector\n1:24 The safe version\n1:41 Every pair at once: the similarity matrix\n2:12 Why keepdims=True\n2:26 A tiny search engine: vocabulary\n2:39 Documents as word-count vectors\n2:50 Search: normalise, multiply, sort\n3:11 Limits of word counts, and embeddings\n3:32 Quick quiz\n3:58 Cheat sheet\n4:06 Next episode: matrices\n\n#AI #Python #NumPy #CosineSimilarity #RVAI",
+  "long_tags": [
+   "AI",
+   "Python",
+   "NumPy",
+   "cosine similarity",
+   "from scratch",
+   "similarity matrix",
+   "search engine",
+   "bag of words",
+   "embeddings",
+   "floating point",
+   "broadcasting",
+   "maths for AI",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "Two identical vectors. The angle? \"Not a number\" #Shorts",
+  "thumb_drive_id": "1t7MkFSSVH-5rrgyXrO0xSXcK28yCSl39"
  }
 }

@@ -10,7 +10,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 10 | [Vectors & Dot Product (Maths by Hand)](../episodes/ep-010.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 11 | [Vectors & Dot Product (From Scratch in NumPy)](../episodes/ep-011.md) | :material-language-python: From Scratch | Notes ready |
 | 12 | [Cosine Similarity (Maths by Hand)](../episodes/ep-012.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 13 | Cosine Similarity (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 13 | [Cosine Similarity (From Scratch in NumPy)](../episodes/ep-013.md) | :material-language-python: From Scratch | Notes ready |
 | 14 | Matrices & Matrix Multiplication (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 15 | Matrices & Matrix Multiplication (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 16 | Matrices & Matrix Multiplication (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
