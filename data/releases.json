@@ -305,7 +305,7 @@
   "short_id": "Id-O_NQ9AUA",
   "long_id": null,
   "long_file": "RV.AI Episode 12 - Cosine Similarity Maths by Hand.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 12: Cosine Similarity (Maths by Hand) | How Search Engines Compare Texts",
   "long_description": "A document and the same document repeated ten times: the dot product says they're very different, cosine similarity says they're identical. Work cosine similarity out with a pencil: the formula, what 1, 0 and -1 mean, [3, 4] vs [4, 3] = 24/25 = 0.96, a 3D example (8/9), word-count vectors for real documents, the unit-vector shortcut, cosine distance and the checks that catch mistakes. Episode 12 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-012/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/Id-O_NQ9AUA\n\nChapters\n0:00 Same text, 10 times longer: different?\n0:15 Welcome to Episode 12\n0:18 The formula\n0:37 1, 0 and -1\n0:52 Example 1: [3, 4] and [4, 3]\n1:18 Example 2 in 3D\n1:36 Zero and minus one\n1:56 Documents as word counts\n2:30 Shortcut: unit vectors\n2:54 Checks, zero vectors and cosine distance\n3:19 Quick quiz\n3:43 Cheat sheet\n3:56 Next episode: cosine similarity in NumPy\n\n#AI #Maths #CosineSimilarity #LinearAlgebra #RVAI",
   "long_tags": [
@@ -325,7 +325,9 @@
    "RV.AI"
   ],
   "short_title": "How search engines know two texts match: cosine similarity #Shorts",
-  "thumb_drive_id": "1POAL2uZ921tkCIpeZsozUSU8QaTVKCNE"
+  "thumb_drive_id": "1POAL2uZ921tkCIpeZsozUSU8QaTVKCNE",
+  "instagram_id": "17958915426038723",
+  "instagram_url": "https://www.instagram.com/reel/DgsQsJXB-Dp/"
  },
  "13": {
   "title": "Cosine Similarity (From Scratch in NumPy)",
