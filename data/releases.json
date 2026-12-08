@@ -266,5 +266,34 @@
   "thumb_drive_id": "15Tr7YN6BpRs_ayZD-0ulfoBHwyDrkzB0",
   "instagram_id": "18513406360100946",
   "instagram_url": "https://www.instagram.com/reel/DgqAj2VhYbM/"
+ },
+ "11": {
+  "title": "Vectors & Dot Product (From Scratch in NumPy)",
+  "release_at": "2026-12-08T15:50:00+04:00",
+  "drive_folder_id": "1K8burv-IstPK2UzESHt3A-XuCHJBcBjD",
+  "short_id": "4FNUdYvZ2vw",
+  "long_id": null,
+  "long_file": "RV.AI Episode 11 - Vectors and Dot Product From Scratch in NumPy.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 11: Vectors & Dot Product (From Scratch in NumPy) | The Python Trap With No Error",
+  "long_description": "In plain Python, [2, -1, 3] + [1, 4, -2] gives the wrong answer with no error at all. Write add, dot product, length and angle from scratch in pure Python, then do it all again in NumPy (a + b, a @ b, np.linalg.norm) and test one against the other. Plus why a * b is not the dot product, why 0.15 prints as 0.14999999999999997, and a 4-movie recommender in one line. Episode 11 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-011/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/4FNUdYvZ2vw\n\nChapters\n0:00 The Python trap with no error\n0:15 Welcome to Episode 11\n0:18 Two rounds: pure Python, then NumPy\n0:32 Lists are not vectors\n0:51 add() with zip\n1:06 The dot product from scratch\n1:28 Length and angle: 117.8 degrees\n1:50 NumPy arrays\n2:04 a * b vs a @ b\n2:25 Test your code against the library\n2:43 A neuron and floating-point rounding\n3:09 A tiny recommender with one @\n3:30 Quick quiz\n3:51 Cheat sheet\n4:01 Next episode: cosine similarity\n\n#AI #Python #NumPy #LinearAlgebra #RVAI",
+  "long_tags": [
+   "AI",
+   "Python",
+   "NumPy",
+   "dot product",
+   "vectors",
+   "linear algebra",
+   "from scratch",
+   "Python lists",
+   "matrix multiplication",
+   "floating point",
+   "recommendation system",
+   "maths for AI",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "This Python line is wrong, and it won't even tell you #Shorts",
+  "thumb_drive_id": "1lnfa_qm00MF16LnVngZdvui-vnyOgQdn"
  }
 }
