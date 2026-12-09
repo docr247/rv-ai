@@ -359,5 +359,33 @@
     "thumb_drive_id": "1t7MkFSSVH-5rrgyXrO0xSXcK28yCSl39",
     "instagram_id": "18345844588272421",
     "instagram_url": "https://www.instagram.com/reel/DgslSykPD-J/"
+  },
+  "14": {
+    "title": "Matrices & Matrix Multiplication (Theory)",
+    "release_at": "2026-12-09T15:50:00+04:00",
+    "drive_folder_id": "1PcfYSDJjziFicSIlYceLjNuDWaBBR087",
+    "short_id": "o_ndKVyX7nk",
+    "long_id": null,
+    "long_file": "RV.AI Episode 14 - Matrices and Matrix Multiplication.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 14: Matrices & Matrix Multiplication (Theory) | The One Operation Inside Every AI",
+    "long_description": "Inside a neural network, most of the computing goes into one simple operation: matrix multiplication. See what a matrix is, why a matrix times a vector is one dot product per row (your shopping list priced in two shops at once), how a matrix moves space, how two matrices multiply (rows meet columns: [1 2; 3 4] x [5 6; 7 8] = [19 22; 43 50]), the shape rule, why A x B is not B x A, and why a whole neural network layer is just y = Wx + b. Episode 14 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-014/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/o_ndKVyX7nk\n\nChapters\n0:00 One operation inside every AI\n0:15 Welcome to Episode 14\n0:18 What is a matrix? Rows and columns\n0:32 Matrices everywhere in AI\n0:51 Matrix x vector: the shopping list\n1:15 A matrix moves space\n1:39 Matrix x matrix: rows meet columns\n1:59 The shape rule\n2:22 Order matters: AB is not BA\n2:39 A neural network layer: y = Wx + b\n3:02 A billion multiply-adds and AI chips\n3:23 Myth: multiply the matching boxes\n3:41 Quick quiz\n4:05 Recap\n4:21 Next episode: matrices by hand\n\n#AI #Maths #LinearAlgebra #MatrixMultiplication #RVAI",
+    "long_tags": [
+      "AI",
+      "matrices",
+      "matrix multiplication",
+      "linear algebra",
+      "maths for AI",
+      "matrix vector multiplication",
+      "dot product",
+      "neural network",
+      "neural network layer",
+      "GPU",
+      "machine learning",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Most of AI's computing is this one operation: matrix multiplication #Shorts",
+    "thumb_drive_id": "1D-M9R1e5iznshWH28WbVosIRdFV2cLCQ"
   }
 }
