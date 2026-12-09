@@ -415,5 +415,34 @@
     ],
     "short_title": "A x B and B x A: same matrices, different answers #Shorts",
     "thumb_drive_id": "1hw3wlT-iXmBhR4KwPhnFC_slqEKR1E-p"
+  },
+  "16": {
+    "title": "Matrices & Matrix Multiplication (From Scratch in NumPy)",
+    "release_at": "2026-12-09T21:50:00+04:00",
+    "drive_folder_id": "1ZjwyHe-bJqO0kP_xCYoojxScXDAKj7tE",
+    "short_id": "g-zL4q9tjuA",
+    "long_id": null,
+    "long_file": "RV.AI Episode 16 - Matrices and Matrix Multiplication From Scratch in NumPy.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 16: Matrices & Matrix Multiplication (From Scratch in NumPy) | 3 Loops vs One @",
+    "long_description": "Matrix multiplication from scratch is three loops in plain Python. NumPy does it with one @, and on the machine that made this video it was over 1000x faster. Write matmul from scratch, run it on the Episode 15 examples, meet the A * B trap and the shape error everyone hits (and the .T fix), see why a 1-D array has no transpose, test your code against NumPy with np.allclose, race 200 x 200 matrices (about 0.4 s vs 0.3 ms), see why doubling the size means 8x the work, and run a neural network layer on a whole batch with X @ W.T + b. Episode 16 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-016/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/g-zL4q9tjuA\n\nChapters\n0:00 3 loops vs one @\n0:14 Welcome to Episode 16\n0:17 The plan: 3 rounds\n0:26 matmul from scratch: three loops\n0:50 Run it: same as by hand\n1:02 NumPy: A @ B vs A * B\n1:20 The shape error and the .T fix\n1:41 1-D arrays vs real columns\n2:02 Test your code against the library\n2:25 The race: over 1000x faster\n2:48 Double the size, 8x the work\n3:16 A neural network layer on a batch\n3:39 Quick quiz\n3:58 Cheat sheet\n4:09 Next episode: matrices on real hardware\n\n#AI #Python #NumPy #MatrixMultiplication #RVAI",
+    "long_tags": [
+      "AI",
+      "Python",
+      "NumPy",
+      "matrix multiplication",
+      "from scratch",
+      "matrix multiplication in Python",
+      "numpy matmul",
+      "transpose",
+      "broadcasting",
+      "neural network layer",
+      "linear algebra",
+      "maths for AI",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "3 Python loops vs one @: over 1000x faster #Shorts",
+    "thumb_drive_id": "1wERbNVAbFkYOc1rxK0NlizPz7Pm7hXb1"
   }
 }
