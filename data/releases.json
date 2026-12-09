@@ -397,7 +397,7 @@
     "short_id": "XP4lBlJjn0M",
     "long_id": null,
     "long_file": "RV.AI Episode 15 - Matrices and Matrix Multiplication Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 15: Matrices & Matrix Multiplication (Maths by Hand) | Why A x B Is Not B x A",
     "long_description": "Most people multiply the matching numbers and get the wrong answer. Work matrix multiplication out with a pencil: the three-step recipe, [1 2; 3 4] x [5 6; 7 8] = [19 22; 43 50] entry by entry, B x A = [23 34; 31 46], a matrix times a vector with negative numbers, a rectangular example where swapping the order even changes the size, the identity matrix, three checks that catch almost every mistake (shapes, column sums, a test vector) and a neural network layer with ReLU, all by hand. Episode 15 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-015/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/XP4lBlJjn0M\n\nChapters\n0:00 The most common mistake\n0:16 Welcome to Episode 15\n0:20 The three-step recipe\n0:38 Example 1: A x B, entry by entry\n1:06 B x A and counting the work\n1:24 Example 2: matrix x vector with negatives\n1:47 Example 3: (2 x 3) x (3 x 2)\n2:11 Swap them: a 3 x 3 answer\n2:26 The identity matrix\n2:39 Three checks that catch mistakes\n3:11 A neural network layer by hand\n3:38 Quick quiz\n4:02 Cheat sheet\n4:09 Next episode: matrix multiplication in NumPy\n\n#AI #Maths #LinearAlgebra #MatrixMultiplication #RVAI",
     "long_tags": [
@@ -416,7 +416,9 @@
       "RV.AI"
     ],
     "short_title": "A x B and B x A: same matrices, different answers #Shorts",
-    "thumb_drive_id": "1hw3wlT-iXmBhR4KwPhnFC_slqEKR1E-p"
+    "thumb_drive_id": "1hw3wlT-iXmBhR4KwPhnFC_slqEKR1E-p",
+    "instagram_id": "18092317961294662",
+    "instagram_url": "https://www.instagram.com/reel/Dgu1e5PTD1m/"
   },
   "16": {
     "title": "Matrices & Matrix Multiplication (From Scratch in NumPy)",
