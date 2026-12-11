@@ -555,5 +555,46 @@
     "short_drive_id": "1ABkqixgBadmWqdDg7u0yxfEdml_yrTj9",
     "thumb_drive_id": "1XgnIWqWb1g_zEAJukf4y4waWvVZS_weC",
     "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
+  },
+  "20": {
+    "title": "Determinant & Inverse (Maths by Hand)",
+    "release_at": "2026-12-11T18:50:00+04:00",
+    "drive_folder_id": "1kqrzi6ctNZSTjrPA5ErKX3mnHo7rAsme",
+    "short_id": null,
+    "long_id": null,
+    "long_file": "RV.AI Episode 20 - Determinant and Inverse Maths by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 20: Determinant & Inverse (Maths by Hand) | Can This Matrix Be Undone?",
+    "long_description": "Four numbers tell you whether a matrix can ever be undone. Work it all out by hand: the determinant ad - bc (det [3 1; 1 2] = 5), what it means (area scale, flips, and zero = squashed), the 2x2 inverse (swap, flip signs, divide), checking A times its inverse = I, solving a real pair of equations (coffee $2, cake $3), a 3x3 determinant by cofactor expansion, and where AI uses it (linear regression, the Gaussian). Episode 20 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-020/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/@rv.ai.247/shorts\n\nChapters\n0:00 Can this matrix be undone?\n0:13 Welcome to Episode 20\n0:20 The formula: ad - bc\n0:34 Worked example: det = 5\n0:45 What 5 means: area\n1:06 A negative determinant: the flip\n1:21 Determinant zero: squashed\n1:40 The inverse formula\n2:03 Inverse by hand\n2:19 Check: A times its inverse = I\n2:38 Solving equations: coffee and cake\n3:08 A 3x3 determinant\n3:40 Two handy rules\n4:00 Where AI uses this\n4:23 Quick quiz\n4:47 Recap\n5:02 Next episode: from scratch in NumPy\n\n#AI #Maths #LinearAlgebra #Determinant #RVAI",
+    "long_tags": [
+      "AI",
+      "determinant",
+      "matrix inverse",
+      "inverse matrix",
+      "2x2 determinant",
+      "3x3 determinant",
+      "cofactor expansion",
+      "solving linear equations",
+      "linear algebra",
+      "maths by hand",
+      "maths for AI",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Can this matrix be undone? 4 numbers tell you #Shorts",
+    "short_description": "Can a matrix be undone? Four numbers tell you. det [3 1; 1 2] = 3x2 - 1x1 = 5. Not zero, so swap, flip the signs, divide by 5: that's the inverse. Determinant zero? The plane is squashed flat: no inverse, ever. Full breakdown in RV.AI Episode 20.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-020/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Maths #LinearAlgebra #RVAI",
+    "short_tags": [
+      "determinant",
+      "matrix inverse",
+      "linear algebra",
+      "maths by hand",
+      "maths for AI",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "10O-X7ZJvH7K0ET4SzyYnpFlkZqoBYbV2",
+    "thumb_drive_id": "1leqRYdMYTbO45FUC3MZrBl3Myr7-2FCe",
+    "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
   }
 }
