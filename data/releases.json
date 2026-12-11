@@ -596,5 +596,49 @@
     "short_drive_id": "10O-X7ZJvH7K0ET4SzyYnpFlkZqoBYbV2",
     "thumb_drive_id": "1leqRYdMYTbO45FUC3MZrBl3Myr7-2FCe",
     "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
+  },
+  "21": {
+    "title": "Determinant & Inverse (From Scratch in NumPy)",
+    "release_at": "2026-12-11T21:50:00+04:00",
+    "drive_folder_id": "12ep01IzOsuNow9-0bFbxm2oRgvuQPsOp",
+    "short_id": null,
+    "long_id": null,
+    "long_file": "RV.AI Episode 21 - Determinant and Inverse From Scratch in NumPy.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 21: Determinant & Inverse (From Scratch in NumPy) | Why NumPy Says 5.000000000000001",
+    "long_description": "The determinant of [3 1; 1 2] is 5, so why does np.linalg.det say 5.000000000000001? Build det2 and inv2 from scratch, see how NumPy really computes a determinant (pivots + logarithms), write recursive cofactor expansion and watch it hit n! work, replace it with Gaussian elimination (3 s down to 0.2 ms), solve equations with np.linalg.solve instead of the inverse, avoid two traps with the condition number, and see why linear regression needs least squares. Episode 21 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-021/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/@rv.ai.247/shorts\n\nChapters\n0:00 Whole numbers in, 5.000000000000001 out\n0:16 Welcome to Episode 21\n0:23 det2 from scratch\n0:39 How NumPy gets 5.000000000000001\n1:08 inv2 from scratch\n1:33 Cofactor expansion (recursive)\n1:52 How much work? n! vs n cubed\n2:14 Gaussian elimination\n2:41 Solve, don't invert\n2:57 Two traps: the condition number\n3:26 In AI: linear regression\n4:01 Quick quiz\n4:29 Recap\n4:46 Next episode: eigenvalues and eigenvectors\n\n#AI #Python #NumPy #LinearAlgebra #RVAI",
+    "long_tags": [
+      "AI",
+      "NumPy",
+      "Python",
+      "determinant",
+      "matrix inverse",
+      "np.linalg.det",
+      "np.linalg.solve",
+      "Gaussian elimination",
+      "cofactor expansion",
+      "condition number",
+      "floating point",
+      "linear regression",
+      "linear algebra",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Whole numbers in, 5.000000000000001 out: NumPy's determinant #Shorts",
+    "short_description": "Whole numbers in: [3 1; 1 2], determinant 5. NumPy says 5.000000000000001. Not a bug: NumPy finds pivots by elimination and multiplies them using logarithms, and every float step rounds. So np.linalg.det(A) == 5 is False. Use np.isclose. Full breakdown in RV.AI Episode 21.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-021/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Python #NumPy #AI #RVAI",
+    "short_tags": [
+      "NumPy",
+      "Python",
+      "determinant",
+      "floating point",
+      "np.isclose",
+      "linear algebra",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1CM4iQO2PLgxQNmhl5C7fp8jolkkedEAS",
+    "thumb_drive_id": "1wQfjPQinHqa26G3KBZpg3Eb15nNVLVyo",
+    "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
   }
 }
