@@ -95,7 +95,7 @@
     "short_id": "QegCesJbGMc",
     "long_id": "6QHuuL7v2qE",
     "long_file": "RV.AI Episode 5 - AI Around You.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 5: AI Around You (Theory) | 8 Kinds of AI You Use Before Bedtime",
     "long_description": "You've already used AI today, probably many times, without noticing. Follow one ordinary day and catch every AI hiding in it: the wake word, face unlock, your spam filter, next-word prediction, maps and traffic, recommendations, your camera and your bank's fraud check. Plus which ones run on your device and which in the cloud, and the one pattern behind them all. Episode 5 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-005/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/QegCesJbGMc\n\nChapters\n0:00 You've already used AI today\n0:14 Welcome to Episode 5\n0:17 07:00 The wake word\n0:33 Face unlock: your face as numbers\n0:46 Spam filter\n1:06 Next-word prediction\n1:21 Maps: route search and traffic\n1:40 Recommendations\n1:57 Camera: portrait and night mode\n2:12 Fraud detection\n2:32 AI you never see\n2:50 On your device or in the cloud?\n3:09 Input, model, output\n3:26 Quick quiz\n3:51 Recap: one ordinary day\n4:06 Next episode: toolkit setup\n\n#AI #MachineLearning #EverydayAI #EdgeAI #RVAI",
     "long_tags": [
@@ -124,7 +124,7 @@
     "short_id": "WZzjUc4nbgM",
     "long_id": "48yqOBVn9vQ",
     "long_file": "RV.AI Episode 6 - Toolkit Setup Python Colab VS Code Git.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 6: Toolkit Setup: Python, Colab, VS Code, Git (In Python Libraries)",
     "long_description": "Every line of code in this course runs on four free tools. Set them up once: Colab for a zero-install start, Python with a virtual environment, NumPy, pandas, Matplotlib and scikit-learn with pip, VS Code as your editor, and Git to save every version. Includes the 3 errors everyone hits and a 7-line machine learning model (97.8% test accuracy) to prove it all works. Episode 6 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-006/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/WZzjUc4nbgM\n\nChapters\n0:00 Four free tools\n0:09 Welcome to Episode 6\n0:12 What each tool does\n0:29 Colab: start in your browser\n0:49 Install Python (and PATH)\n1:11 Virtual environments\n1:29 pip install the core libraries\n1:50 Check your setup\n2:06 3 errors everyone hits\n2:30 VS Code: extensions and interpreter\n2:45 Colab or VS Code?\n3:07 Git: init, add, commit, push\n3:26 Your first model in 7 lines\n3:50 Quick quiz\n4:07 Recap: your toolkit\n4:23 Next episode: Python crash course\n\n#AI #Python #MachineLearning #GoogleColab #VSCode #RVAI",
     "long_tags": [
@@ -154,7 +154,7 @@
     "short_id": "FMxruwksqD0",
     "long_id": "Pt5vc4kWw9E",
     "long_file": "RV.AI Episode 7 - Python Crash Course for AI.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 7: Python Crash Course for AI (In Python Libraries) | 10 Ideas You Actually Need",
     "long_description": "You don't need all of Python for AI. You need about ten ideas: variables, lists, loops and if, functions, dictionaries, comprehensions, then NumPy arrays, vectorising, pandas tables and plots. Every line is typed on screen with its real output, plus a timed race: a million-number dot product, Python loop vs NumPy. Episode 7 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-007/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/FMxruwksqD0\n\nChapters\n0:00 Python for AI in 10 ideas\n0:11 Welcome to Episode 7\n0:14 The plan\n0:28 Variables and types\n0:44 Lists: counting starts at 0\n1:03 Loops and if\n1:17 Functions: ReLU\n1:35 Dictionaries and list comprehensions\n1:54 NumPy arrays and the dot product\n2:16 Python loop vs NumPy: 50x faster\n2:36 Shapes\n2:50 pandas DataFrames\n3:07 Plots with Matplotlib\n3:21 Quick quiz\n3:45 Cheat sheet\n3:59 Next episode: edge AI toolchain\n\n#AI #Python #NumPy #pandas #MachineLearning #RVAI",
     "long_tags": [
@@ -183,7 +183,7 @@
     "short_id": "_S_-xVKiTmA",
     "long_id": "TxyvztKBkdM",
     "long_file": "RV.AI Episode 8 - Edge AI Toolchain Setup STM32CubeIDE Arduino IDE.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 8: Edge AI Toolchain Setup (STM32CubeIDE, Arduino IDE) (On Real Hardware)",
     "long_description": "Your laptop trains the AI, but a chip smaller than your fingernail can run it. Set up the edge AI toolchain: STM32CubeIDE and STM32CubeMX for STM32, Arduino IDE 2 for the Nano 33 BLE Sense and ESP32, and STM32Cube AI Studio to turn a trained model into C. Then run your first neuron in plain C on the board. Episode 8 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-008/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/_S_-xVKiTmA\n\nChapters\n0:00 Laptop trains, chip runs\n0:10 Welcome to Episode 8\n0:14 From laptop to chip in 5 steps\n0:34 Three boards and their memory\n0:55 STM32CubeIDE and STM32CubeMX\n1:29 Your first blink (and USER CODE)\n1:49 Build, flash and check memory\n2:10 Arduino IDE 2 for Nano 33 BLE and ESP32\n2:43 One neuron in C on the chip\n3:17 From a trained model to C\n3:44 3 errors everyone hits\n4:07 Quick quiz\n4:30 Recap: your edge AI toolchain\n4:46 Next episode: vectors and dot product\n\n#AI #EdgeAI #STM32 #Arduino #TinyML #RVAI",
     "long_tags": [
@@ -213,9 +213,9 @@
     "release_at": "2026-12-07T18:50:00+04:00",
     "drive_folder_id": "1KbDW7Rl6xcWxgyZyqwCbRBX0cC4gVAJe",
     "short_id": "HlQraL6CwDY",
-    "long_id": null,
+    "long_id": "RQ7C5SjDxHM",
     "long_file": "RV.AI Episode 9 - Vectors and Dot Product.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 9: Vectors & Dot Product (Theory) | The One Operation Inside Every AI",
     "long_description": "Face unlock, chatbots and recommendations all run one tiny operation, millions or billions of times: the dot product. Learn what a vector is, how to draw, add and scale it, how the dot product works (your shopping receipt is one), what it measures geometrically, how it powers recommendations, and why every neuron is a dot product plus a bias. Episode 9 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-009/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/HlQraL6CwDY\n\nChapters\n0:00 One operation inside every AI\n0:17 Welcome to Episode 9\n0:20 What is a vector?\n0:44 Vectors as arrows: direction and length\n0:59 Adding vectors\n1:13 Scaling: stretch or flip\n1:23 The dot product\n1:37 Your receipt is a dot product\n1:53 What it measures: the angle\n2:12 Similarity: how recommenders choose\n2:35 A neuron is a dot product plus a bias\n2:55 Matrix multiplication and AI chips\n3:11 Myth: vectors are only 2D arrows\n3:30 Quick quiz\n3:49 Recap\n4:09 Next episode: maths by hand\n\n#AI #Maths #LinearAlgebra #MachineLearning #RVAI",
     "long_tags": [
@@ -242,9 +242,9 @@
     "release_at": "2026-12-07T21:50:00+04:00",
     "drive_folder_id": "1wJGlXAf0ZZGJfMapKzuUloZBco8NeKyd",
     "short_id": "u-sNX0YSKo8",
-    "long_id": null,
+    "long_id": "MWlTBUesrTE",
     "long_file": "RV.AI Episode 10 - Vectors and Dot Product Maths by Hand.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 10: Vectors & Dot Product (Maths by Hand) | Find the Angle With a Pencil",
     "long_description": "Two arrows in 3D: what's the angle between them? Work it out with a pencil. Every step on paper with a = [2, -1, 3] and b = [1, 4, -2]: adding and scaling, lengths (sqrt 14 and sqrt 21), unit vectors, the dot product (-8), the angle (about 117.8 degrees), three checks that catch mistakes, projection, and a neuron by hand. Episode 10 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-010/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/u-sNX0YSKo8\n\nChapters\n0:00 The angle between two 3D arrows\n0:16 Welcome to Episode 10\n0:20 Our two vectors\n0:37 Add, subtract and scale\n1:01 Length: Pythagoras in 3D\n1:22 Unit vectors\n1:41 The dot product, step by step\n1:59 The angle from the dot product\n2:30 Three checks that catch mistakes\n2:51 Projection: the shadow of a vector\n3:21 A neuron, by hand\n3:42 Quick quiz\n4:04 Cheat sheet\n4:19 Next episode: from scratch in NumPy\n\n#AI #Maths #LinearAlgebra #DotProduct #RVAI",
     "long_tags": [
@@ -272,9 +272,9 @@
     "release_at": "2026-12-08T15:50:00+04:00",
     "drive_folder_id": "1K8burv-IstPK2UzESHt3A-XuCHJBcBjD",
     "short_id": "4FNUdYvZ2vw",
-    "long_id": null,
+    "long_id": "_nMlIv7O1No",
     "long_file": "RV.AI Episode 11 - Vectors and Dot Product From Scratch in NumPy.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 11: Vectors & Dot Product (From Scratch in NumPy) | The Python Trap With No Error",
     "long_description": "In plain Python, [2, -1, 3] + [1, 4, -2] gives the wrong answer with no error at all. Write add, dot product, length and angle from scratch in pure Python, then do it all again in NumPy (a + b, a @ b, np.linalg.norm) and test one against the other. Plus why a * b is not the dot product, why 0.15 prints as 0.14999999999999997, and a 4-movie recommender in one line. Episode 11 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-011/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/4FNUdYvZ2vw\n\nChapters\n0:00 The Python trap with no error\n0:15 Welcome to Episode 11\n0:18 Two rounds: pure Python, then NumPy\n0:32 Lists are not vectors\n0:51 add() with zip\n1:06 The dot product from scratch\n1:28 Length and angle: 117.8 degrees\n1:50 NumPy arrays\n2:04 a * b vs a @ b\n2:25 Test your code against the library\n2:43 A neuron and floating-point rounding\n3:09 A tiny recommender with one @\n3:30 Quick quiz\n3:51 Cheat sheet\n4:01 Next episode: cosine similarity\n\n#AI #Python #NumPy #LinearAlgebra #RVAI",
     "long_tags": [
@@ -303,9 +303,9 @@
     "release_at": "2026-12-08T18:50:00+04:00",
     "drive_folder_id": "1lhFZYD8NooXRWCIYSoGbgB7oFWGAW4yg",
     "short_id": "Id-O_NQ9AUA",
-    "long_id": null,
+    "long_id": "DcyJQ79g5Bg",
     "long_file": "RV.AI Episode 12 - Cosine Similarity Maths by Hand.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 12: Cosine Similarity (Maths by Hand) | How Search Engines Compare Texts",
     "long_description": "A document and the same document repeated ten times: the dot product says they're very different, cosine similarity says they're identical. Work cosine similarity out with a pencil: the formula, what 1, 0 and -1 mean, [3, 4] vs [4, 3] = 24/25 = 0.96, a 3D example (8/9), word-count vectors for real documents, the unit-vector shortcut, cosine distance and the checks that catch mistakes. Episode 12 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-012/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/Id-O_NQ9AUA\n\nChapters\n0:00 Same text, 10 times longer: different?\n0:15 Welcome to Episode 12\n0:18 The formula\n0:37 1, 0 and -1\n0:52 Example 1: [3, 4] and [4, 3]\n1:18 Example 2 in 3D\n1:36 Zero and minus one\n1:56 Documents as word counts\n2:30 Shortcut: unit vectors\n2:54 Checks, zero vectors and cosine distance\n3:19 Quick quiz\n3:43 Cheat sheet\n3:56 Next episode: cosine similarity in NumPy\n\n#AI #Maths #CosineSimilarity #LinearAlgebra #RVAI",
     "long_tags": [
@@ -456,9 +456,9 @@
     "release_at": "2026-12-10T15:50:00+04:00",
     "drive_folder_id": "1sBzdHOUCz7xfhmbnwa4e_gqyiRZwNmOK",
     "short_id": "A0fVnbvpt3E",
-    "long_id": null,
+    "long_id": "iFTYI5MCSNw",
     "long_file": "RV.AI Episode 17 - Matrices and Matrix Multiplication On Real Hardware.mp4",
-    "status": "private",
+    "status": "public",
     "long_title": "RV.AI Episode 17: Matrices & Matrix Multiplication (On Real Hardware) | 1 Letter, 15x More Work",
     "long_description": "Take one neural-network layer, y = ReLU(Wx + b), off the laptop and onto a microcontroller. See how a matrix sits in memory as one long line (index = i x columns + j), write the whole layer in 9 lines of C, check it by hand, work out whether it fits in flash and RAM, and look at the 5 instructions the Cortex-M4 really runs per multiply. Then the two traps: double instead of float (about 16x more instructions, because the FPU is single precision and 0.1 is a double while 0.1f is a float) and the -O0 debug build (about 5x more). Plus Arm's free CMSIS-DSP arm_mat_mult_f32 and the DWT cycle counter so you can time it on your own board. Instruction counts were made in an emulator (GCC 13, STM32F446-class Cortex-M4), not measured on a board. Episode 17 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-017/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/A0fVnbvpt3E\n\nChapters\n0:00 One letter, 15x more work\n0:13 Welcome to Episode 17\n0:17 The chip: STM32F446\n0:40 The job: one neural network layer\n0:55 Memory is one long line\n1:16 The whole layer in 9 lines of C\n1:36 Check it by hand\n1:52 Will it fit in memory?\n2:14 5 instructions per multiply\n2:30 Trap 1: double\n2:54 Trap 2: the debug build\n3:05 The shortcut: CMSIS-DSP\n3:20 Measure it on your own board\n3:36 Quick quiz\n3:59 Cheat sheet\n4:06 Next episode: linear transformations\n\n#AI #EmbeddedSystems #STM32 #TinyML #RVAI",
     "long_tags": [
@@ -479,7 +479,9 @@
       "RV.AI"
     ],
     "short_title": "Delete one letter and this chip does 15x more work #Shorts",
-    "thumb_drive_id": "1PD5_eMAZUV4ccj1f0fg3umQ819Mkw48p"
+    "thumb_drive_id": "1PD5_eMAZUV4ccj1f0fg3umQ819Mkw48p",
+    "instagram_id": "17931339975442275",
+    "instagram_url": "https://www.instagram.com/reel/DgzrFEWThIB/"
   },
   "18": {
     "title": "Linear Transformations (Theory)",
@@ -488,7 +490,7 @@
     "short_id": "w9DC2aA7uhE",
     "long_id": null,
     "long_file": "RV.AI Episode 18 - Linear Transformations.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 18: Linear Transformations (Theory) | How a Matrix Moves Space",
     "long_description": "A matrix is not just a box of numbers: it is a recipe for moving space. See what a transformation is, the two rules that make it linear (straight lines stay straight, the origin stays put), the double-in-double-out test, why you only need to follow two arrows (i-hat and j-hat), and how a matrix's columns are exactly where those arrows land: [1 -1; 1 1] x (3, 2) = (1, 5). Then scale, rotate, flip and shear, rotating a photo pixel by pixel, the squash you can't undo, 3D to 2D shadows, why order matters when you combine moves, and what a neural-network layer does to space (and why it needs ReLU). Episode 18 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-018/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/w9DC2aA7uhE\n\nChapters\n0:00 One idea behind photos, games and AI\n0:13 Welcome to Episode 18\n0:16 What is a transformation?\n0:27 What makes it linear? Two rules\n0:41 The engineer's test\n0:59 Meet i-hat and j-hat\n1:10 The big secret: follow two arrows\n1:27 A matrix's columns are the landing spots\n1:43 Scale, rotate, flip, shear\n2:00 Rotating a photo, pixel by pixel\n2:16 The squash you can't undo\n2:29 From 3D to 2D: the shadow\n2:40 Two moves in a row: order matters\n2:54 What a neural network layer does\n3:07 Myth: more layers always help\n3:23 Quick quiz\n3:46 Recap\n3:59 Next episode: linear transformations, simulated\n\n#AI #Maths #LinearAlgebra #Matrix #RVAI",
     "long_tags": [
@@ -508,7 +510,9 @@
       "RV.AI"
     ],
     "short_title": "Nobody told you what a matrix actually is #Shorts",
-    "thumb_drive_id": "1cp3xIekoVQYO69Ptqz2Kgxs_Dg-I2UGa"
+    "thumb_drive_id": "1cp3xIekoVQYO69Ptqz2Kgxs_Dg-I2UGa",
+    "instagram_id": "17992460280085538",
+    "instagram_url": "https://www.instagram.com/reel/Dgzrfi1NjtU/"
   },
   "19": {
     "title": "Linear Transformations (Simulation)",
