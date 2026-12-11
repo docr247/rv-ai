@@ -14,7 +14,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 14 | [Matrices & Matrix Multiplication (Theory)](../episodes/ep-014.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=cI545ObZHrw) |
 | 15 | [Matrices & Matrix Multiplication (Maths by Hand)](../episodes/ep-015.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=Nrk3MgHNqP0) |
 | 16 | [Matrices & Matrix Multiplication (From Scratch in NumPy)](../episodes/ep-016.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=hQlDTmOGbnM) |
-| 17 | Matrices & Matrix Multiplication (On Real Hardware) | :material-chip: Hardware | Coming soon |
+| 17 | [Matrices & Matrix Multiplication (On Real Hardware)](../episodes/ep-017.md) | :material-chip: Hardware | Notes ready |
 | 18 | Linear Transformations (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 19 | Linear Transformations (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
 | 20 | Determinant & Inverse (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |

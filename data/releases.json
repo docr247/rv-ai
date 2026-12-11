@@ -450,5 +450,35 @@
     "thumb_drive_id": "1wERbNVAbFkYOc1rxK0NlizPz7Pm7hXb1",
     "instagram_id": "17884791624632786",
     "instagram_url": "https://www.instagram.com/reel/DgvKFusxexS/"
+  },
+  "17": {
+    "title": "Matrices & Matrix Multiplication (On Real Hardware)",
+    "release_at": "2026-12-10T15:50:00+04:00",
+    "drive_folder_id": "1sBzdHOUCz7xfhmbnwa4e_gqyiRZwNmOK",
+    "short_id": "A0fVnbvpt3E",
+    "long_id": null,
+    "long_file": "RV.AI Episode 17 - Matrices and Matrix Multiplication On Real Hardware.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 17: Matrices & Matrix Multiplication (On Real Hardware) | 1 Letter, 15x More Work",
+    "long_description": "Take one neural-network layer, y = ReLU(Wx + b), off the laptop and onto a microcontroller. See how a matrix sits in memory as one long line (index = i x columns + j), write the whole layer in 9 lines of C, check it by hand, work out whether it fits in flash and RAM, and look at the 5 instructions the Cortex-M4 really runs per multiply. Then the two traps: double instead of float (about 16x more instructions, because the FPU is single precision and 0.1 is a double while 0.1f is a float) and the -O0 debug build (about 5x more). Plus Arm's free CMSIS-DSP arm_mat_mult_f32 and the DWT cycle counter so you can time it on your own board. Instruction counts were made in an emulator (GCC 13, STM32F446-class Cortex-M4), not measured on a board. Episode 17 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-017/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/A0fVnbvpt3E\n\nChapters\n0:00 One letter, 15x more work\n0:13 Welcome to Episode 17\n0:17 The chip: STM32F446\n0:40 The job: one neural network layer\n0:55 Memory is one long line\n1:16 The whole layer in 9 lines of C\n1:36 Check it by hand\n1:52 Will it fit in memory?\n2:14 5 instructions per multiply\n2:30 Trap 1: double\n2:54 Trap 2: the debug build\n3:05 The shortcut: CMSIS-DSP\n3:20 Measure it on your own board\n3:36 Quick quiz\n3:59 Cheat sheet\n4:06 Next episode: linear transformations\n\n#AI #EmbeddedSystems #STM32 #TinyML #RVAI",
+    "long_tags": [
+      "AI",
+      "matrix multiplication",
+      "embedded systems",
+      "STM32",
+      "STM32F446",
+      "Cortex-M4",
+      "microcontroller",
+      "C programming",
+      "neural network on microcontroller",
+      "TinyML",
+      "float vs double",
+      "CMSIS-DSP",
+      "FPU",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Delete one letter and this chip does 15x more work #Shorts",
+    "thumb_drive_id": "1PD5_eMAZUV4ccj1f0fg3umQ819Mkw48p"
   }
 }
