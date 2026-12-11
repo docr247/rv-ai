@@ -480,5 +480,34 @@
     ],
     "short_title": "Delete one letter and this chip does 15x more work #Shorts",
     "thumb_drive_id": "1PD5_eMAZUV4ccj1f0fg3umQ819Mkw48p"
+  },
+  "18": {
+    "title": "Linear Transformations (Theory)",
+    "release_at": "2026-12-10T18:50:00+04:00",
+    "drive_folder_id": "1MlO2ZD-qOAZpTdd96KiSwPLq3uVzKaok",
+    "short_id": "w9DC2aA7uhE",
+    "long_id": null,
+    "long_file": "RV.AI Episode 18 - Linear Transformations.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 18: Linear Transformations (Theory) | How a Matrix Moves Space",
+    "long_description": "A matrix is not just a box of numbers: it is a recipe for moving space. See what a transformation is, the two rules that make it linear (straight lines stay straight, the origin stays put), the double-in-double-out test, why you only need to follow two arrows (i-hat and j-hat), and how a matrix's columns are exactly where those arrows land: [1 -1; 1 1] x (3, 2) = (1, 5). Then scale, rotate, flip and shear, rotating a photo pixel by pixel, the squash you can't undo, 3D to 2D shadows, why order matters when you combine moves, and what a neural-network layer does to space (and why it needs ReLU). Episode 18 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-018/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/w9DC2aA7uhE\n\nChapters\n0:00 One idea behind photos, games and AI\n0:13 Welcome to Episode 18\n0:16 What is a transformation?\n0:27 What makes it linear? Two rules\n0:41 The engineer's test\n0:59 Meet i-hat and j-hat\n1:10 The big secret: follow two arrows\n1:27 A matrix's columns are the landing spots\n1:43 Scale, rotate, flip, shear\n2:00 Rotating a photo, pixel by pixel\n2:16 The squash you can't undo\n2:29 From 3D to 2D: the shadow\n2:40 Two moves in a row: order matters\n2:54 What a neural network layer does\n3:07 Myth: more layers always help\n3:23 Quick quiz\n3:46 Recap\n3:59 Next episode: linear transformations, simulated\n\n#AI #Maths #LinearAlgebra #Matrix #RVAI",
+    "long_tags": [
+      "AI",
+      "linear transformations",
+      "linear algebra",
+      "matrix",
+      "matrices",
+      "what is a matrix",
+      "basis vectors",
+      "rotation matrix",
+      "shear",
+      "neural network",
+      "ReLU",
+      "maths for AI",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Nobody told you what a matrix actually is #Shorts",
+    "thumb_drive_id": "1cp3xIekoVQYO69Ptqz2Kgxs_Dg-I2UGa"
   }
 }
