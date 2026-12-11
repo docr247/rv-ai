@@ -518,10 +518,10 @@
     "title": "Linear Transformations (Simulation)",
     "release_at": "2026-12-11T15:50:00+04:00",
     "drive_folder_id": "19KmC8YLCryIfItSa03ym8BWCPHS3dz9_",
-    "short_id": null,
+    "short_id": "a7vGnFp86nQ",
     "long_id": null,
     "long_file": "RV.AI Episode 19 - Linear Transformations Simulation.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 19: Linear Transformations (Simulation) | Watch a Matrix Move Space",
     "long_description": "Switch a matrix on and watch it move space. A grid, two arrows (i-hat and j-hat) and a live matrix: stretch, rotate and shear the plane, see why order matters (RS is not SR), run one matrix 40 times to make a point spiral in (0.9^40 = 1.5%) or out (1.05^40 = 7x), squash the whole plane onto a line, and watch ReLU fold space, the trick that gives neural networks their power. Episode 19 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-019/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/@rv.ai.247/shorts\n\nChapters\n0:00 One matrix moves the whole plane\n0:11 Welcome to Episode 19\n0:18 The stage: a grid, i-hat and j-hat\n0:44 Stretch\n0:58 Rotate\n1:20 Shear\n1:39 Two moves in a row: order matters\n1:53 The same matrix 40 times: spirals\n2:31 The squash you can't undo\n2:56 The ReLU fold\n3:26 Quick quiz\n4:00 Recap\n4:17 Next episode: determinant and inverse\n\n#AI #Maths #LinearAlgebra #Matrix #RVAI",
     "long_tags": [
@@ -558,16 +558,18 @@
     ],
     "short_drive_id": "1ABkqixgBadmWqdDg7u0yxfEdml_yrTj9",
     "thumb_drive_id": "1XgnIWqWb1g_zEAJukf4y4waWvVZS_weC",
-    "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
+    "note": "YouTube daily upload limit hit on 11 Dec morning; Short uploaded (private) by the 18:50 release run. Long video sent to Ravi in chat, waiting for Drive.",
+    "instagram_id": "18129682930907532",
+    "instagram_url": "https://www.instagram.com/reel/Dgz_RtFu1pD/"
   },
   "20": {
     "title": "Determinant & Inverse (Maths by Hand)",
     "release_at": "2026-12-11T18:50:00+04:00",
     "drive_folder_id": "1kqrzi6ctNZSTjrPA5ErKX3mnHo7rAsme",
-    "short_id": null,
+    "short_id": "hHORUIOuEDk",
     "long_id": null,
     "long_file": "RV.AI Episode 20 - Determinant and Inverse Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 20: Determinant & Inverse (Maths by Hand) | Can This Matrix Be Undone?",
     "long_description": "Four numbers tell you whether a matrix can ever be undone. Work it all out by hand: the determinant ad - bc (det [3 1; 1 2] = 5), what it means (area scale, flips, and zero = squashed), the 2x2 inverse (swap, flip signs, divide), checking A times its inverse = I, solving a real pair of equations (coffee $2, cake $3), a 3x3 determinant by cofactor expansion, and where AI uses it (linear regression, the Gaussian). Episode 20 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-020/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/@rv.ai.247/shorts\n\nChapters\n0:00 Can this matrix be undone?\n0:13 Welcome to Episode 20\n0:20 The formula: ad - bc\n0:34 Worked example: det = 5\n0:45 What 5 means: area\n1:06 A negative determinant: the flip\n1:21 Determinant zero: squashed\n1:40 The inverse formula\n2:03 Inverse by hand\n2:19 Check: A times its inverse = I\n2:38 Solving equations: coffee and cake\n3:08 A 3x3 determinant\n3:40 Two handy rules\n4:00 Where AI uses this\n4:23 Quick quiz\n4:47 Recap\n5:02 Next episode: from scratch in NumPy\n\n#AI #Maths #LinearAlgebra #Determinant #RVAI",
     "long_tags": [
@@ -599,13 +601,15 @@
     ],
     "short_drive_id": "10O-X7ZJvH7K0ET4SzyYnpFlkZqoBYbV2",
     "thumb_drive_id": "1leqRYdMYTbO45FUC3MZrBl3Myr7-2FCe",
-    "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
+    "note": "YouTube daily upload limit hit on 11 Dec morning; Short uploaded (private) by the 18:50 release run. Long video sent to Ravi in chat, waiting for Drive.",
+    "instagram_id": "18158435392542241",
+    "instagram_url": "https://www.instagram.com/reel/Dgz_sFOhO0U/"
   },
   "21": {
     "title": "Determinant & Inverse (From Scratch in NumPy)",
     "release_at": "2026-12-11T21:50:00+04:00",
     "drive_folder_id": "12ep01IzOsuNow9-0bFbxm2oRgvuQPsOp",
-    "short_id": null,
+    "short_id": "DZdcrA_udjw",
     "long_id": null,
     "long_file": "RV.AI Episode 21 - Determinant and Inverse From Scratch in NumPy.mp4",
     "status": "private",
@@ -643,6 +647,6 @@
     ],
     "short_drive_id": "1CM4iQO2PLgxQNmhl5C7fp8jolkkedEAS",
     "thumb_drive_id": "1wQfjPQinHqa26G3KBZpg3Eb15nNVLVyo",
-    "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
+    "note": "YouTube daily upload limit hit on 11 Dec morning; Short uploaded (private) by the 18:50 release run. Long video sent to Ravi in chat, waiting for Drive."
   }
 }
