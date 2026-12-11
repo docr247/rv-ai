@@ -509,5 +509,51 @@
     ],
     "short_title": "Nobody told you what a matrix actually is #Shorts",
     "thumb_drive_id": "1cp3xIekoVQYO69Ptqz2Kgxs_Dg-I2UGa"
+  },
+  "19": {
+    "title": "Linear Transformations (Simulation)",
+    "release_at": "2026-12-11T15:50:00+04:00",
+    "drive_folder_id": "19KmC8YLCryIfItSa03ym8BWCPHS3dz9_",
+    "short_id": null,
+    "long_id": null,
+    "long_file": "RV.AI Episode 19 - Linear Transformations Simulation.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 19: Linear Transformations (Simulation) | Watch a Matrix Move Space",
+    "long_description": "Switch a matrix on and watch it move space. A grid, two arrows (i-hat and j-hat) and a live matrix: stretch, rotate and shear the plane, see why order matters (RS is not SR), run one matrix 40 times to make a point spiral in (0.9^40 = 1.5%) or out (1.05^40 = 7x), squash the whole plane onto a line, and watch ReLU fold space, the trick that gives neural networks their power. Episode 19 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-019/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/@rv.ai.247/shorts\n\nChapters\n0:00 One matrix moves the whole plane\n0:11 Welcome to Episode 19\n0:18 The stage: a grid, i-hat and j-hat\n0:44 Stretch\n0:58 Rotate\n1:20 Shear\n1:39 Two moves in a row: order matters\n1:53 The same matrix 40 times: spirals\n2:31 The squash you can't undo\n2:56 The ReLU fold\n3:26 Quick quiz\n4:00 Recap\n4:17 Next episode: determinant and inverse\n\n#AI #Maths #LinearAlgebra #Matrix #RVAI",
+    "long_tags": [
+      "AI",
+      "linear transformations",
+      "linear algebra",
+      "matrix",
+      "matrix visualisation",
+      "rotation matrix",
+      "shear",
+      "determinant",
+      "vanishing gradients",
+      "exploding gradients",
+      "ReLU",
+      "neural network",
+      "maths for AI",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "One matrix, 40 times in a row: watch it spiral #Shorts",
+    "short_description": "Multiply a point by the same matrix 40 times. Rotate 20 degrees and shrink to 90%: it spirals in to 1.5% of its length. Make it 105%: it flies out, 7 times longer. Exactly 100%: a perfect circle. That one number is why gradients vanish or explode. Full breakdown in RV.AI Episode 19.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-019/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #LinearAlgebra #Matrix #RVAI",
+    "short_tags": [
+      "linear transformations",
+      "matrix",
+      "linear algebra",
+      "spiral",
+      "eigenvalues",
+      "vanishing gradients",
+      "exploding gradients",
+      "maths for AI",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1ABkqixgBadmWqdDg7u0yxfEdml_yrTj9",
+    "thumb_drive_id": "1XgnIWqWb1g_zEAJukf4y4waWvVZS_weC",
+    "note": "YouTube daily upload limit hit on 11 Dec: Short not uploaded yet (file in Drive); long video sent to Ravi in chat, waiting for Drive."
   }
 }
