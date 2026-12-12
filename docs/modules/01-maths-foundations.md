@@ -20,7 +20,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 20 | [Determinant & Inverse (Maths by Hand)](../episodes/ep-020.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 21 | [Determinant & Inverse (From Scratch in NumPy)](../episodes/ep-021.md) | :material-language-python: From Scratch | Notes ready |
 | 22 | [Eigenvalues & Eigenvectors (Theory)](../episodes/ep-022.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 23 | Eigenvalues & Eigenvectors (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 23 | [Eigenvalues & Eigenvectors (Maths by Hand)](../episodes/ep-023.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 24 | Eigenvalues & Eigenvectors (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 25 | SVD (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 26 | SVD (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |

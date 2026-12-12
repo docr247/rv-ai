@@ -681,5 +681,34 @@
     "short_drive_id": "14DufbpbrE-CmSRQrPxuOOH8VByPLSyBX",
     "thumb_drive_id": "1BkCt_nSzmG8uXRoa1ST6f_2kSguLIn6a",
     "note": "Long video (4:31, 24.0 MB, over the Drive connector limit) sent to Ravi in chat, waiting for Drive; release task uploads it. Short uploaded private."
+  },
+  "23": {
+    "title": "Eigenvalues & Eigenvectors (Maths by Hand)",
+    "release_at": "2026-12-12T18:50:00+04:00",
+    "drive_folder_id": "1Qq_QfD4aFyVFGNObFmbLIBc0R4epsEx3",
+    "short_id": "WP-hfP8hGgs",
+    "long_id": null,
+    "long_file": "RV.AI Episode 23 - Eigenvalues and Eigenvectors Maths by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 23: Eigenvalues & Eigenvectors (Maths by Hand) | One Formula, Two Numbers",
+    "long_description": "Find the eigenvalues and eigenvectors of [4 1; 2 3] with just a pencil. Derive det(A − λI) = 0 from Av = λv, expand it to λ² − 7λ + 10 = 0, solve for λ = 5 and 2, find the eigenvectors (1, 1) and (1, −2), check them, then learn the trace and determinant shortcut, why any multiple works, and two special cases: symmetric and triangular matrices. Episode 23 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-023/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/WP-hfP8hGgs\n\nChapters\n0:00 Two numbers hidden in a matrix\n0:12 Welcome to Episode 23\n0:19 From Av = λv to (A − λI)v = 0\n0:39 Why det(A − λI) = 0\n0:58 Build A − λI\n1:10 The characteristic equation\n1:31 Solve: λ = 5 and 2\n1:48 Eigenvector for λ = 5\n2:10 Eigenvector for λ = 2\n2:26 Always check\n2:42 Shortcuts: trace and determinant\n3:05 Any multiple works\n3:25 Symmetric matrices\n3:49 Triangular matrices\n4:06 Quick quiz\n4:27 The recipe\n4:40 Next episode: eigenvalues in NumPy\n\n#AI #Maths #LinearAlgebra #Eigenvalues #RVAI",
+    "long_tags": [
+      "AI",
+      "eigenvalues",
+      "eigenvectors",
+      "characteristic equation",
+      "det(A - λI)",
+      "determinant",
+      "trace",
+      "linear algebra",
+      "maths by hand",
+      "symmetric matrix",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Eigenvalues in 30 seconds, by hand #Shorts",
+    "short_drive_id": "1sLTITT-SDHJVXIBlJZQSiP6F6wc_SNjb",
+    "thumb_drive_id": "1j51YjSrquJDcSsPveTuYrClVxEP8TCsq",
+    "note": "Long video (4:51, 11.6 MB, over the Drive connector limit) sent to Ravi in chat, waiting for Drive; release task uploads it. Short uploaded private."
   }
 }
