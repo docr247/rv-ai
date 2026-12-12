@@ -658,7 +658,7 @@
     "short_id": "uN2ngdGZxMI",
     "long_id": null,
     "long_file": "RV.AI Episode 22 - Eigenvalues and Eigenvectors Theory.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 22: Eigenvalues & Eigenvectors (Theory) | The Arrows That Never Turn",
     "long_description": "Hit space with a matrix and almost every arrow gets knocked off its line, but a few special arrows only stretch. Meet eigenvectors and eigenvalues (Av = λv) with one matrix, [2 1; 1 2]: what each eigenvalue means, why a rotation has none, how repeating a matrix lets the biggest eigenvalue win (power iteration), and where they show up: PageRank, PCA and eigenfaces, and stability in deep networks and control systems. Episode 22 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-022/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/uN2ngdGZxMI\n\nChapters\n0:00 The arrows that never turn\n0:13 Welcome to Episode 22\n0:19 Recap: a matrix moves space\n0:33 One arrow turns, one doesn't\n0:44 Av = λv\n1:02 The second eigenvector\n1:21 What the eigenvalue tells you\n1:40 Rotation and shear\n2:01 Repeat it: the biggest λ wins\n2:25 PageRank is an eigenvector\n2:45 PCA and eigenfaces\n3:11 Stability: explode or fade\n3:39 Quick quiz\n4:06 Recap\n4:20 Next episode: eigenvalues by hand\n\n#AI #LinearAlgebra #Eigenvectors #MachineLearning #RVAI",
     "long_tags": [
@@ -680,7 +680,9 @@
     "short_title": "This matrix turns every arrow. Except two. #Shorts",
     "short_drive_id": "14DufbpbrE-CmSRQrPxuOOH8VByPLSyBX",
     "thumb_drive_id": "1BkCt_nSzmG8uXRoa1ST6f_2kSguLIn6a",
-    "note": "Long video (4:31, 24.0 MB, over the Drive connector limit) sent to Ravi in chat, waiting for Drive; release task uploads it. Short uploaded private."
+    "note": "Long video (4:31, 24.0 MB, over the Drive connector limit) sent to Ravi in chat, waiting for Drive; release task uploads it. Short uploaded private.",
+    "instagram_id": "18085578518725301",
+    "instagram_url": "https://www.instagram.com/reel/Dg2PTGniZGG/"
   },
   "23": {
     "title": "Eigenvalues & Eigenvectors (Maths by Hand)",
