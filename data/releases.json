@@ -722,7 +722,7 @@
     "short_id": "JjzOM7pMtPU",
     "long_id": "CWI8OmzhX6c",
     "long_file": "RV.AI Episode 24 - Eigenvalues and Eigenvectors From Scratch in NumPy.mp4",
-    "status": "private",
+    "status": "public",
     "long_title": "RV.AI Episode 24: Eigenvalues & Eigenvectors (From Scratch in NumPy) | The np.linalg.eig Trap",
     "long_description": "np.linalg.eig gives the right eigenvectors, and most people read them wrong. Using A = [4 1; 2 3] from Episode 23: why NumPy 2.5 always returns complex numbers, the rows-versus-columns trap (V[:, i], not V[i]), a one-line np.allclose check, why NumPy's vectors look different from the hand answer, power iteration from scratch in six lines, a four-page PageRank in ten lines, eigh for symmetric matrices and the complex eigenvalues of a rotation. Episode 24 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-024/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/JjzOM7pMtPU\n\nChapters\n0:00 Most people read eig wrong\n0:11 Welcome to Episode 24\n0:19 np.linalg.eig (and the +0j)\n0:48 The trap: rows vs columns\n1:12 One-line check, and NumPy's scaling\n1:39 Power iteration from scratch\n2:04 Watch it converge\n2:30 PageRank in ten lines\n3:06 eigh, and a rotation\n3:31 Quick quiz\n3:48 Checklist\n4:02 Next episode: SVD\n\n#AI #Python #NumPy #LinearAlgebra #RVAI",
     "long_tags": [
@@ -755,6 +755,8 @@
     ],
     "short_drive_id": "1RHeGVdPnRt5qx_hJXsDscyohmuS2DfCz",
     "thumb_drive_id": "1Mg2qbhGErnLibjNU1085BPpfFohn1ZL2",
-    "note": "Short and long video uploaded private on 12 Dec 18:55; go public at 21:50."
+    "note": "Short and long video uploaded private on 12 Dec 18:55; both made public 12 Dec 21:51, Reel posted.",
+    "instagram_id": "17970455079208123",
+    "instagram_url": "https://www.instagram.com/reel/Dg24fSlBeBD/"
   }
 }
