@@ -710,5 +710,47 @@
     "short_drive_id": "1sLTITT-SDHJVXIBlJZQSiP6F6wc_SNjb",
     "thumb_drive_id": "1j51YjSrquJDcSsPveTuYrClVxEP8TCsq",
     "note": "Long video (4:51, 11.6 MB, over the Drive connector limit) sent to Ravi in chat, waiting for Drive; release task uploads it. Short uploaded private."
+  },
+  "24": {
+    "title": "Eigenvalues & Eigenvectors (From Scratch in NumPy)",
+    "release_at": "2026-12-12T21:50:00+04:00",
+    "drive_folder_id": "1MnPOUgOaQ50pNiwqTHOm-AwQ5usDKcNM",
+    "short_id": null,
+    "long_id": null,
+    "long_file": "RV.AI Episode 24 - Eigenvalues and Eigenvectors From Scratch in NumPy.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 24: Eigenvalues & Eigenvectors (From Scratch in NumPy) | The np.linalg.eig Trap",
+    "long_description": "np.linalg.eig gives the right eigenvectors, and most people read them wrong. Using A = [4 1; 2 3] from Episode 23: why NumPy 2.5 always returns complex numbers, the rows-versus-columns trap (V[:, i], not V[i]), a one-line np.allclose check, why NumPy's vectors look different from the hand answer, power iteration from scratch in six lines, a four-page PageRank in ten lines, eigh for symmetric matrices and the complex eigenvalues of a rotation. Episode 24 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-024/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/@rv.ai.247/shorts\n\nChapters\n0:00 Most people read eig wrong\n0:11 Welcome to Episode 24\n0:19 np.linalg.eig (and the +0j)\n0:48 The trap: rows vs columns\n1:12 One-line check, and NumPy's scaling\n1:39 Power iteration from scratch\n2:04 Watch it converge\n2:30 PageRank in ten lines\n3:06 eigh, and a rotation\n3:31 Quick quiz\n3:48 Checklist\n4:02 Next episode: SVD\n\n#AI #Python #NumPy #LinearAlgebra #RVAI",
+    "long_tags": [
+      "AI",
+      "NumPy",
+      "Python",
+      "np.linalg.eig",
+      "np.linalg.eigh",
+      "eigenvalues",
+      "eigenvectors",
+      "power iteration",
+      "PageRank",
+      "linear algebra",
+      "from scratch",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "np.linalg.eig: most people read it wrong #Shorts",
+    "short_description": "w, V = np.linalg.eig(A) gives the right eigenvectors, but the row V[0] is NOT one: for A = [4 1; 2 3], A @ V[0] = [2.38, 0.07] while 5 * V[0] = [3.54, -2.24]. The column V[:, 0] works: A @ V[:, 0] = 5 * V[:, 0]. Eigenvectors are the columns, V[:, i]. Always check with np.allclose(A @ V, V * w). Full breakdown in RV.AI Episode 24.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-024/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Python #NumPy #AI #RVAI",
+    "short_tags": [
+      "NumPy",
+      "Python",
+      "np.linalg.eig",
+      "eigenvectors",
+      "eigenvalues",
+      "linear algebra",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1RHeGVdPnRt5qx_hJXsDscyohmuS2DfCz",
+    "thumb_drive_id": "1Mg2qbhGErnLibjNU1085BPpfFohn1ZL2",
+    "note": "YouTube daily upload limit hit on 12 Dec morning: Short in Drive but not uploaded yet (release task uploads it). Long video (4:13, 9.5 MB; Drive connector refused it, real limit about 7.5 MB) sent to Ravi in chat, waiting for Drive."
   }
 }
