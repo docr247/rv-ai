@@ -15,16 +15,16 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 15 | [Matrices & Matrix Multiplication (Maths by Hand)](../episodes/ep-015.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=Nrk3MgHNqP0) |
 | 16 | [Matrices & Matrix Multiplication (From Scratch in NumPy)](../episodes/ep-016.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=hQlDTmOGbnM) |
 | 17 | [Matrices & Matrix Multiplication (On Real Hardware)](../episodes/ep-017.md) | :material-chip: Hardware | [:material-youtube: Watch](https://www.youtube.com/watch?v=iFTYI5MCSNw) |
-| 18 | [Linear Transformations (Theory)](../episodes/ep-018.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
+| 18 | [Linear Transformations (Theory)](../episodes/ep-018.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=_yfF-OvcDXs) |
 | 19 | [Linear Transformations (Simulation)](../episodes/ep-019.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=PoGhYc1svOU) |
 | 20 | [Determinant & Inverse (Maths by Hand)](../episodes/ep-020.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=IxKGJ0vA6Mg) |
 | 21 | [Determinant & Inverse (From Scratch in NumPy)](../episodes/ep-021.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=vESj0oynFtI) |
 | 22 | [Eigenvalues & Eigenvectors (Theory)](../episodes/ep-022.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=Hw-djX5TcEA) |
 | 23 | [Eigenvalues & Eigenvectors (Maths by Hand)](../episodes/ep-023.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=udLaonWA40g) |
 | 24 | [Eigenvalues & Eigenvectors (From Scratch in NumPy)](../episodes/ep-024.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=CWI8OmzhX6c) |
-| 25 | [SVD (Theory)](../episodes/ep-025.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 26 | [SVD (Maths by Hand)](../episodes/ep-026.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 27 | [SVD (From Scratch in NumPy)](../episodes/ep-027.md) | :material-language-python: From Scratch | Notes ready |
+| 25 | [SVD (Theory)](../episodes/ep-025.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=TdMzMgke8ss) |
+| 26 | [SVD (Maths by Hand)](../episodes/ep-026.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=1drqWvLBHHc) |
+| 27 | [SVD (From Scratch in NumPy)](../episodes/ep-027.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=15POdkkSSQQ) |
 | 28 | Tensors & Broadcasting (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 29 | Tensors & Broadcasting (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 30 | Tensors & Broadcasting (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |
