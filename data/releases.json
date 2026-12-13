@@ -843,5 +843,48 @@
     "short_drive_id": "1QByJht4eYOdoIBpJAE26I_EJ_5QlwozY",
     "thumb_drive_id": "1nzYFBoxJmTqaAf_KIUiLllDVrhaeUGmi",
     "note": "Short uploaded private 13 Dec 12:22. Long video (4:12, 9.4 MB; Drive connector refused it) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "27": {
+    "title": "SVD (From Scratch in NumPy)",
+    "release_at": "2026-12-13T21:50:00+04:00",
+    "drive_folder_id": "1ctsGyMEYFpNoHy23EHtiHv2Up_gAQim1",
+    "short_id": "0a0cAA_URWk",
+    "long_id": null,
+    "long_file": "RV.AI Episode 27 - SVD From Scratch in NumPy.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 27: SVD (From Scratch in NumPy) | The np.linalg.svd Trap",
+    "long_description": "One line of NumPy gives the SVD of any matrix, and its third output is already V transpose. Using A = [3 0; 4 5] from Episode 26: np.linalg.svd and its flat S array, the Vt trap (and why it hides on 2x2 matrices), full_matrices=False for non-square matrices, how matrix_rank counts singular values, the SVD from scratch with eigh in seven lines, compressing a 256x256 image to under 16% of the numbers with (U[:, :k] * S[:k]) @ Vt[:k], and choosing k from the energy. Episode 27 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-027/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/0a0cAA_URWk\n\nChapters\n0:00 The third output is not V\n0:12 Welcome to Episode 27\n0:16 np.linalg.svd\n0:47 Trap 1: Vt is already V transpose\n1:10 The bug shows on a 3x3\n1:25 Trap 2: shapes and full_matrices\n1:50 Rank from the singular values\n2:06 SVD from scratch with eigh\n2:38 Compressing an image\n3:06 How many layers? The energy\n3:22 Quick quiz\n3:55 Checklist\n4:09 Next episode: Tensors & Broadcasting\n\n#AI #Python #NumPy #LinearAlgebra #RVAI",
+    "long_tags": [
+      "AI",
+      "NumPy",
+      "Python",
+      "np.linalg.svd",
+      "SVD",
+      "singular value decomposition",
+      "image compression",
+      "low rank approximation",
+      "matrix rank",
+      "linear algebra",
+      "from scratch",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "This picture uses 84% fewer numbers (SVD in 3 lines of NumPy) #Shorts",
+    "short_description": "A 256x256 grayscale image is a matrix of 65,536 numbers. The SVD splits it into layers sorted by importance: keep 1 layer and you get blurry stripes, keep 5 and the shapes appear, keep 20 and it's almost identical, from 10,260 numbers (under 16%). Three lines: U, S, Vt = np.linalg.svd(I, full_matrices=False); Ik = (U[:, :k] * S[:k]) @ Vt[:k]. Warning: the third output is already V transpose, so don't transpose it again. Full breakdown in RV.AI Episode 27.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-027/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Python #NumPy #AI #RVAI",
+    "short_tags": [
+      "NumPy",
+      "Python",
+      "SVD",
+      "np.linalg.svd",
+      "image compression",
+      "linear algebra",
+      "low rank approximation",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "19_y9cA0hf6ZfDx3iTe4lENMoOodzt1LC",
+    "thumb_drive_id": "1RkBjoQL6stUQ_yc6VrrnEpKbin6spaqt",
+    "note": "Short uploaded private 13 Dec 12:30. Long video (4:21, 9.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
