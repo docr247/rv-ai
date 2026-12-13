@@ -23,7 +23,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 23 | [Eigenvalues & Eigenvectors (Maths by Hand)](../episodes/ep-023.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=udLaonWA40g) |
 | 24 | [Eigenvalues & Eigenvectors (From Scratch in NumPy)](../episodes/ep-024.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=CWI8OmzhX6c) |
 | 25 | [SVD (Theory)](../episodes/ep-025.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 26 | SVD (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 26 | [SVD (Maths by Hand)](../episodes/ep-026.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 27 | SVD (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 28 | Tensors & Broadcasting (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 29 | Tensors & Broadcasting (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |

@@ -800,5 +800,48 @@
     "short_drive_id": "1qPis7JRYmYrWQPJ2-wHQxRA49sNs_Nuh",
     "thumb_drive_id": "1bkoiAzFPAbIKqXy8mV7igoEs3Firzym0",
     "note": "Short uploaded private 13 Dec 12:14. Long video (4:31, 13.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "26": {
+    "title": "SVD (Maths by Hand)",
+    "release_at": "2026-12-13T18:50:00+04:00",
+    "drive_folder_id": "1e9bkVSfH_4YMj-nZKf90jk62RN-pWuqa",
+    "short_id": "Q3F5Obpu1hw",
+    "long_id": null,
+    "long_file": "RV.AI Episode 26 - SVD Maths by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 26: SVD (Maths by Hand) | Every Number, Step by Step",
+    "long_description": "Singular value decomposition by hand, every number checked. For A = [3 0; 4 5]: A transpose A = [25 20; 20 25], eigenvalues 45 and 5, singular values root 45 and root 5, eigenvectors (1,1)/root 2 and (-1,1)/root 2 for V, u = Av/sigma for U, multiplying U Sigma V transpose back to A, the determinant and sum-of-squares checks, and the best one-layer approximation [1.5 1.5; 4.5 4.5] with 90% of the energy. Episode 26 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-026/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/Q3F5Obpu1hw\n\nChapters\n0:00 Taking a matrix apart by hand\n0:10 Welcome to Episode 26\n0:14 The four-step recipe\n0:36 Step 1: A transpose A\n1:00 Step 2: eigenvalues and sigma\n1:30 Step 3: eigenvectors give V\n1:58 Step 4: u = Av / sigma\n2:23 Put it together and check\n2:49 Keep one layer\n3:11 Quick quiz\n3:46 Recap\n4:01 Next episode: SVD in NumPy\n\n#AI #Maths #LinearAlgebra #SVD #RVAI",
+    "long_tags": [
+      "AI",
+      "SVD",
+      "singular value decomposition",
+      "SVD by hand",
+      "SVD example",
+      "linear algebra",
+      "eigenvalues",
+      "eigenvectors",
+      "matrix",
+      "AI maths",
+      "maths by hand",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "SVD by hand in 30 seconds: A = [3 0; 4 5] #Shorts",
+    "short_description": "Singular value decomposition by hand, fast. A = [3 0; 4 5]. Step 1: A transpose A = [25 20; 20 25]. Step 2: its eigenvalues are 45 and 5. Square roots: sigma 1 = root 45 (about 6.7), sigma 2 = root 5 (about 2.2). Check: root 45 times root 5 = 15 = det A. The eigenvectors give V, and A v / sigma gives U. Full breakdown in RV.AI Episode 26.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-026/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Maths #LinearAlgebra #SVD #RVAI",
+    "short_tags": [
+      "SVD",
+      "singular value decomposition",
+      "SVD by hand",
+      "linear algebra",
+      "maths",
+      "eigenvalues",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1QByJht4eYOdoIBpJAE26I_EJ_5QlwozY",
+    "thumb_drive_id": "1nzYFBoxJmTqaAf_KIUiLllDVrhaeUGmi",
+    "note": "Short uploaded private 13 Dec 12:22. Long video (4:12, 9.4 MB; Drive connector refused it) sent in chat, waiting for Drive; release task uploads it."
   }
 }
