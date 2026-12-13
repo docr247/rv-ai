@@ -758,5 +758,47 @@
     "note": "Short and long video uploaded private on 12 Dec 18:55; both made public 12 Dec 21:51, Reel posted.",
     "instagram_id": "17970455079208123",
     "instagram_url": "https://www.instagram.com/reel/Dg24fSlBeBD/"
+  },
+  "25": {
+    "title": "SVD (Theory)",
+    "release_at": "2026-12-13T15:50:00+04:00",
+    "drive_folder_id": "1PsqoVJNrr0IXme6TjTFIFxOg2aG5dzNY",
+    "short_id": "wm0mY5E7bns",
+    "long_id": null,
+    "long_file": "RV.AI Episode 25 - SVD Theory.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 25: SVD (Theory) | Every Matrix Does Just 3 Things",
+    "long_description": "Every matrix, of any shape and size, does just three things: rotate, stretch, rotate. That's the singular value decomposition, A = U Sigma V^T. The circle-to-ellipse picture, what U, Sigma and V each mean, why the SVD works where eigenvectors fail (non-square matrices, rotations), the SVD as layers sorted by importance, compressing a 256x256 image to under 16% of the numbers, and where SVD shows up in AI: recommendations, PCA and denoising. Episode 25 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-025/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/wm0mY5E7bns\n\nChapters\n0:00 Every matrix does 3 things\n0:14 Welcome to Episode 25\n0:18 Where eigenvectors fall short\n0:42 A circle becomes an ellipse\n1:04 Rotate, stretch, rotate\n1:29 U, Sigma and V\n1:51 Any shape of matrix\n2:11 The SVD as layers\n2:35 Compressing an image\n3:02 Where SVD shows up in AI\n3:31 Quick quiz\n4:02 Recap\n4:19 Next episode: SVD by hand\n\n#AI #Maths #LinearAlgebra #SVD #RVAI",
+    "long_tags": [
+      "AI",
+      "SVD",
+      "singular value decomposition",
+      "linear algebra",
+      "matrix",
+      "rotate stretch rotate",
+      "image compression",
+      "PCA",
+      "recommender systems",
+      "AI maths",
+      "machine learning",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Every matrix does just 3 things: rotate, stretch, rotate #Shorts",
+    "short_description": "Push a circle through any matrix and it comes out as an ellipse, in three moves: rotate (V transpose), stretch (Sigma, the singular values), rotate again (U). That's the SVD: A = U Sigma V^T. For A = [3 0; 4 5] the stretches are about 6.7 and 2.2. Keep only the biggest stretches and a 256x256 image needs under 16% of the numbers. Full breakdown in RV.AI Episode 25.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-025/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #LinearAlgebra #SVD #RVAI",
+    "short_tags": [
+      "SVD",
+      "singular value decomposition",
+      "linear algebra",
+      "matrix",
+      "AI maths",
+      "machine learning",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1qPis7JRYmYrWQPJ2-wHQxRA49sNs_Nuh",
+    "thumb_drive_id": "1bkoiAzFPAbIKqXy8mV7igoEs3Firzym0",
+    "note": "Short uploaded private 13 Dec 12:14. Long video (4:31, 13.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
