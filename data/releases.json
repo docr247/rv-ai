@@ -980,5 +980,51 @@
     "short_drive_id": "1_wP0r6mdwAb0l9LGP0491dwZyaEhFEUp",
     "thumb_drive_id": "1OxrtRvtpx0XSEiH7PNVDllkm7D2dRLoJ",
     "note": "Short uploaded private 14 Dec 12:20. Long video (4:14, 10.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "30": {
+    "title": "Tensors & Broadcasting (In Python Libraries)",
+    "release_at": "2026-12-14T21:50:00+04:00",
+    "drive_folder_id": "13IDChg28LuiGJmlNxginawKYPMPlsreg",
+    "short_id": "qECVuNDsNTo",
+    "long_id": null,
+    "long_file": "RV.AI Episode 30 - Tensors and Broadcasting In Python Libraries.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 30: Tensors & Broadcasting (In Python Libraries) | 3 PyTorch Errors, Fixed",
+    "long_description": "Three errors crash almost every beginner's first PyTorch model, and all three are about tensors. Reproduce and fix each one: float64 from torch.from_numpy vs float32 weights (mat1 and mat2 must have the same dtype), shapes that cannot be multiplied in nn.Linear (the last axis must equal in_features), and channels last vs channels first in Conv2d (expected 3 channels, but got 224). Plus permute and unsqueeze, view vs reshape, flatten(1) and squeeze(1), how nn.Linear broadcasts its bias, per-channel means shaped (1, 3, 1, 1), and a fourth bug: MSE loss on (5, 1) vs (5,) only warns and returns 16 instead of 0. Episode 30 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the code): https://docr247.github.io/rv-ai/episodes/ep-030/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/qECVuNDsNTo\n\nChapters\n0:00 3 errors that crash your first model\n0:15 Welcome to Episode 30\n0:18 A PyTorch tensor\n0:36 Crash 1: float64 vs float32\n0:57 Crash 2: shapes cannot be multiplied\n1:17 Inside nn.Linear: the bias broadcasts\n1:32 Crash 3: channels last vs channels first\n1:53 One photo: permute and unsqueeze; view vs reshape\n2:07 flatten and squeeze: keep the batch axis\n2:30 Broadcasting in PyTorch\n2:49 Bug 4: the loss that only warns\n3:10 PyTorch vs Keras axis order\n3:24 Quick quiz\n3:46 Checklist\n3:54 Next episode: Derivatives & Partial Derivatives\n\n#AI #PyTorch #Python #DeepLearning #RVAI",
+    "long_tags": [
+      "AI",
+      "PyTorch",
+      "Python",
+      "tensors",
+      "PyTorch tensors",
+      "broadcasting",
+      "permute",
+      "unsqueeze",
+      "view vs reshape",
+      "Conv2d",
+      "nn.Linear",
+      "PyTorch errors",
+      "deep learning",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "PyTorch: expected 3 channels, but got 224. The one-line fix #Shorts",
+    "short_description": "Your photo is 224 x 224 x 3. Feed it to a PyTorch Conv2d and it crashes: expected 3 channels, but got 224 channels instead. PyTorch wants the colour channels first (C, H, W); your photo has them last (H, W, C). Fix: photo.permute(2, 0, 1).unsqueeze(0) gives (1, 3, 224, 224), and it runs. Full breakdown in RV.AI Episode 30.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-030/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #PyTorch #Python #AI #RVAI",
+    "short_tags": [
+      "PyTorch",
+      "Python",
+      "tensors",
+      "Conv2d",
+      "permute",
+      "unsqueeze",
+      "channels first",
+      "deep learning",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1oHqSX0PXeguXLAOz2s-RyGf2M2TfIHTV",
+    "thumb_drive_id": "1zQwal6wbbCQQOWWDKEyqPw3OE0e6THqZ",
+    "note": "Short uploaded private 14 Dec 12:22. Long video (4:05, 9.8 MB; Drive connector refused it) sent in chat, waiting for Drive; release task uploads it."
   }
 }
