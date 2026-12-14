@@ -25,8 +25,8 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 25 | [SVD (Theory)](../episodes/ep-025.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=TdMzMgke8ss) |
 | 26 | [SVD (Maths by Hand)](../episodes/ep-026.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=1drqWvLBHHc) |
 | 27 | [SVD (From Scratch in NumPy)](../episodes/ep-027.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=15POdkkSSQQ) |
-| 28 | [Tensors & Broadcasting (Theory)](../episodes/ep-028.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 29 | [Tensors & Broadcasting (From Scratch in NumPy)](../episodes/ep-029.md) | :material-language-python: From Scratch | Notes ready |
+| 28 | [Tensors & Broadcasting (Theory)](../episodes/ep-028.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=ibfoHk_hkC0) |
+| 29 | [Tensors & Broadcasting (From Scratch in NumPy)](../episodes/ep-029.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=4nPmFpG6ScI) |
 | 30 | [Tensors & Broadcasting (In Python Libraries)](../episodes/ep-030.md) | :material-layers-triple-outline: Framework | Notes ready |
 | 31 | Derivatives & Partial Derivatives (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 32 | Derivatives & Partial Derivatives (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
