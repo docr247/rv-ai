@@ -900,7 +900,7 @@
     "short_id": "o3YOjdePVgo",
     "long_id": null,
     "long_file": "RV.AI Episode 28 - Tensors and Broadcasting.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 28: Tensors & Broadcasting (Theory) | How AI Sees Your Photos",
     "long_description": "To an AI, a photo is a block of numbers, and a batch of photos is a 4D tensor. Climb from scalar to vector to matrix to tensor, read shapes and ranks, see the real shapes of images (224 x 224 x 3), EEG (64 x 1000) and sentences (8 x 128 x 768), work out why one batch of 32 photos needs about 19 MB, and learn broadcasting: line shapes up from the right, each pair equal or 1, and the 1 stretches, with no loops and no copies. Episode 28 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-028/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/o3YOjdePVgo\n\nChapters\n0:00 To an AI, a photo is a block of numbers\n0:19 Welcome to Episode 28\n0:23 Scalar, vector, matrix, tensor\n0:48 Shape, size and rank\n1:02 Real data, real shapes\n1:32 Channels first or channels last\n1:47 Shapes tell you memory\n2:08 Same shape: element by element\n2:18 Broadcasting a single number\n2:30 Broadcasting a row\n2:43 The broadcasting rule\n2:59 Surprise: column plus row\n3:11 When broadcasting fails\n3:25 Broadcasting in real AI code\n3:42 Broadcasting doesn't copy\n3:56 Quick quiz\n4:15 Recap\n4:29 Next episode: Tensors & Broadcasting in NumPy\n\n#AI #Tensors #DeepLearning #NumPy #RVAI",
     "long_tags": [
@@ -935,7 +935,9 @@
     ],
     "short_drive_id": "1eSjz0iwCV4lzQh8966rkP4sfWovthcSu",
     "thumb_drive_id": "17uLdZCT79ZH3KfePGa40MZTHKj19DgP6",
-    "note": "Short uploaded private 14 Dec 12:11. Long video (4:39, 11.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 14 Dec 12:11. Long video (4:39, 11.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public 14 Dec 15:51 Dubai; Reel posted; long video still waiting for Drive.",
+    "instagram_id": "18111766928628640",
+    "instagram_url": "https://www.instagram.com/reel/Dg7Y2kfAjcv/"
   },
   "29": {
     "title": "Tensors & Broadcasting (From Scratch in NumPy)",
