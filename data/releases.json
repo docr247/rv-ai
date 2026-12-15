@@ -1083,7 +1083,7 @@
     "short_id": "3l5XpvQIjlc",
     "long_id": null,
     "long_file": "RV.AI Episode 32 - Derivatives and Partial Derivatives Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 32: Derivatives & Partial Derivatives (Maths by Hand) | Loss 25 → 6.25 on Paper",
     "long_description": "One step of AI learning, worked with pencil and paper. Derive the slope of x² at x = 3 from the limit definition (6 + h → 6), use the power, constant, multiple and sum rules on 3x² + 2x + 1 (f′(2) = 14), find the partial derivatives of x²y + 3y² at (1, 2) (4 and 13), then take a real model ŷ = wx + b through one gradient-descent step: ∂L/∂w = −20, ∂L/∂b = −10, and the loss falls from 25 to 6.25. Every number checked in Python. Episode 32 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the working): https://docr247.github.io/rv-ai/episodes/ep-032/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/3l5XpvQIjlc\n\nChapters\n0:00 One AI learning step, by hand\n0:16 Welcome to Episode 32\n0:20 The limit definition: x² at x = 3\n0:54 Four derivative rules\n1:21 Worked example: 3x² + 2x + 1\n1:43 Partial derivatives of x²y + 3y²\n2:14 A real model: loss = 25\n2:41 ∂L/∂w = −20 and ∂L/∂b = −10\n3:17 Checking by nudging w\n3:44 One learning step: loss 25 to 6.25\n4:19 Quick quiz\n4:42 The recipe\n4:53 Next episode: Gradients\n\n#AI #Calculus #MachineLearning #GradientDescent #RVAI",
     "long_tags": [
@@ -1115,7 +1115,9 @@
     ],
     "short_drive_id": "1L9xw7O9sL7Vi3x-Tbnzq0oyrfCfL0yBr",
     "thumb_drive_id": "16mn1xiABbrd0P_CxKq4o8SiztJ0Py6NF",
-    "note": "Short uploaded private 15 Dec 12:22 Dubai. Long video (5:04, 11.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 15 Dec 12:22 Dubai. Long video (5:04, 11.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public 15 Dec 18:50 Dubai; Reel posted. Long video still waiting for Drive.",
+    "instagram_id": "18108439784370163",
+    "instagram_url": "https://www.instagram.com/reel/Dg-SS0fh-3N/"
   },
   "33": {
     "title": "Gradients (Theory)",
