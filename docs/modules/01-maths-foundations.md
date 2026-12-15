@@ -30,7 +30,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 30 | [Tensors & Broadcasting (In Python Libraries)](../episodes/ep-030.md) | :material-layers-triple-outline: Framework | [:material-youtube: Watch](https://www.youtube.com/watch?v=4pBhXOqB3Rs) |
 | 31 | [Derivatives & Partial Derivatives (Theory)](../episodes/ep-031.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 32 | [Derivatives & Partial Derivatives (Maths by Hand)](../episodes/ep-032.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 33 | Gradients (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 33 | [Gradients (Theory)](../episodes/ep-033.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 34 | Gradients (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 35 | Gradients (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
 | 36 | The Chain Rule (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |

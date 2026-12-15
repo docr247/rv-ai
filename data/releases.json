@@ -1114,5 +1114,46 @@
     "short_drive_id": "1L9xw7O9sL7Vi3x-Tbnzq0oyrfCfL0yBr",
     "thumb_drive_id": "16mn1xiABbrd0P_CxKq4o8SiztJ0Py6NF",
     "note": "Short uploaded private 15 Dec 12:22 Dubai. Long video (5:04, 11.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "33": {
+    "title": "Gradients (Theory)",
+    "release_at": "2026-12-15T21:50:00+04:00",
+    "drive_folder_id": "1V510-ZtXI836midC0KaCXwRKZE6-mhSt",
+    "short_id": "guHFLnvpSFk",
+    "long_id": null,
+    "long_file": "RV.AI Episode 33 - Gradients.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 33: Gradients (Theory) | Which Way Is Down?",
+    "long_description": "Lost on a mountain in thick fog: which way is down? Feel the slope under your feet. That direction comes from the gradient, and it is how every neural network learns. Stack partial derivatives into one arrow (∇f = (2x, 2y) = (6, 8) at (3, 4)), see why it points steepest uphill and crosses contour lines at right angles, read its length (√(36 + 64) = 10), step downhill (25 → 16), watch a step size of 1.0 bounce forever and 1.1 blow up, and bust the myth that minus the gradient points at the minimum. Episode 33 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-033/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/guHFLnvpSFk\n\nChapters\n0:00 Lost in the fog: which way is down?\n0:16 Welcome to Episode 33\n0:20 The gradient: all partials in one arrow\n0:48 Gradient arrows on a contour map\n1:11 Direction and length: (6, 8) has length 10\n1:35 Stepping downhill: 25 to 16\n2:04 Gradients in real life\n2:18 Step size: glide, bounce or blow up\n2:40 Myth: the gradient points at the minimum\n3:04 The gradient of a neural network's loss\n3:31 Quick quiz\n3:54 Recap\n4:07 Next episode: Gradients by hand\n\n#AI #Calculus #MachineLearning #GradientDescent #RVAI",
+    "long_tags": [
+      "AI",
+      "gradient",
+      "gradients",
+      "gradient descent",
+      "partial derivatives",
+      "contour map",
+      "learning rate",
+      "calculus for machine learning",
+      "neural networks",
+      "AI maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Lost in fog on a mountain: which way is down? (the gradient) #Shorts",
+    "short_description": "You're on a mountain in thick fog. Which way is down? From above, each ring is a height. At every point one arrow points the steepest way up: the gradient. Flip it and you get the steepest way down. Step, recompute, step again: that loop is gradient descent, and it's exactly how a neural network learns, with the error as its mountain. Full breakdown in RV.AI Episode 33.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-033/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #MachineLearning #GradientDescent #RVAI",
+    "short_tags": [
+      "gradient",
+      "gradient descent",
+      "calculus for AI",
+      "machine learning",
+      "neural networks",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "10Iih2Lyi_o_72zQbJtpU7u30n3CZXIjB",
+    "thumb_drive_id": "16oEuN96mapEfkK7v-PE_SyxEscTNYZtI",
+    "note": "Short uploaded private 15 Dec 12:27 Dubai. Long video (4:18, 12.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
