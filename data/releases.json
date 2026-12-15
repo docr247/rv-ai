@@ -1032,5 +1032,46 @@
     "note": "Short uploaded private 14 Dec 12:22. Long video (4:05, 9.8 MB; Drive connector refused it) sent in chat, waiting for Drive; release task uploads it. Long video uploaded private from Drive 14 Dec 18:53 Dubai (4pBhXOqB3Rs). Released public 14 Dec 21:51 Dubai; Reel posted 21:55.",
     "instagram_id": "18255051484311906",
     "instagram_url": "https://www.instagram.com/reel/Dg8CFx9tqj_/"
+  },
+  "31": {
+    "title": "Derivatives & Partial Derivatives (Theory)",
+    "release_at": "2026-12-15T15:50:00+04:00",
+    "drive_folder_id": "1kOipeyfrsvJEhjy3cHmqbG23FORvzAGX",
+    "short_id": "oFaE6Fxkg3s",
+    "long_id": null,
+    "long_file": "RV.AI Episode 31 - Derivatives and Partial Derivatives.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 31: Derivatives & Partial Derivatives (Theory) | The Question Every AI Asks",
+    "long_description": "Every AI model learns by asking one question, millions of times: if I nudge this number, does my error go up or down, and by how much? That is a derivative. Build it from a car's speed, find the slope of x² at x = 3 by shrinking the gap (7, 6.1, 6.01, 6.001 → 6), read the sign and size of a slope, watch a one-weight model learn (w = 5 → 4.4), meet the power rule, and then partial derivatives: one knob at a time, everything else frozen. Episode 31 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-031/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/oFaE6Fxkg3s\n\nChapters\n0:00 One question every AI asks\n0:12 Welcome to Episode 31\n0:16 Speed is a derivative\n0:39 Slope at a point: shrink the gap\n1:05 Sign and size of the slope\n1:28 How a model uses the slope to learn\n1:56 The power rule\n2:23 Partial derivatives: one knob at a time\n2:49 Worked example: f = x² + 3y\n3:20 Millions of knobs\n3:41 Quick quiz\n4:06 Myth vs reality\n4:20 Recap\n4:37 Next episode: Derivatives by hand\n\n#AI #Calculus #MachineLearning #Derivatives #RVAI",
+    "long_tags": [
+      "AI",
+      "derivatives",
+      "partial derivatives",
+      "calculus",
+      "calculus for machine learning",
+      "slope",
+      "power rule",
+      "gradient descent",
+      "machine learning maths",
+      "AI maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Every AI learns by asking this one question (the derivative) #Shorts",
+    "short_description": "Every AI learns by asking one question: if I nudge this number, does my error go up or down? The answer is the slope of the error, the derivative. Slope positive? Step the other way. Repeat, and the error slides to the bottom. With millions of weights, each one gets its own slope: a partial derivative. Full breakdown in RV.AI Episode 31.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-031/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Calculus #MachineLearning #RVAI",
+    "short_tags": [
+      "derivative",
+      "partial derivative",
+      "calculus for AI",
+      "machine learning",
+      "gradient descent",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1rHocfRuH8DVVG1aJnHr6gIvu4_nFju1L",
+    "thumb_drive_id": "1lcPThcnBM8J_nRd-o75g6FhlHLbzqJiw",
+    "note": "Short uploaded private 15 Dec 12:12 Dubai. Long video (4:50, 13.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
