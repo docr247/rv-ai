@@ -1215,7 +1215,7 @@
     "short_id": "6rurC5NZl9s",
     "long_id": null,
     "long_file": "RV.AI Episode 35 - Gradients Simulation.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 35: Gradients (Simulation) | Watch Gradient Descent Glide, Zig-Zag and Explode",
     "long_description": "Switch gradient descent on and watch it run. A field of gradient arrows on a round bowl, a ball reaching the bottom in 18 steps, a race between four learning rates (0.05 crawls, 0.3 wins in 5 steps, 0.9 bounces, 1.05 explodes past 1,100), the same race as loss curves on a log scale, a narrow valley x² + 10y² that forces zig-zags (84 steps vs 19), two valleys where the starting point decides the answer, and a saddle point that traps a ball on its ridge. Episode 35 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (with the simulation code): https://docr247.github.io/rv-ai/episodes/ep-035/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/6rurC5NZl9s\n\nChapters\n0:00 Watch gradient descent run\n0:11 Welcome to Episode 35\n0:15 The gradient field\n0:34 Gradient descent: 18 steps to the bottom\n0:58 The learning-rate race\n1:31 The race as loss curves\n2:00 A narrow valley: zig-zags\n2:29 Two valleys: the start decides\n2:52 The saddle point trap\n3:21 What the simulations showed\n3:44 Quick quiz\n4:11 Next episode: The Chain Rule\n\n#AI #GradientDescent #MachineLearning #Simulation #RVAI",
     "long_tags": [
@@ -1249,7 +1249,9 @@
     ],
     "short_drive_id": "11DC0jcRGViJSXYDIVKwgOTOZ18W8AGJT",
     "thumb_drive_id": "1dKzTHoY3BaH726DgAI0ToetAhXc5xkxc",
-    "note": "Short uploaded private 16 Dec 12:27 Dubai. Long video (4:23, 11.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 16 Dec 12:27 Dubai. Long video (4:23, 11.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "17996226453073471",
+    "instagram_url": "https://www.instagram.com/reel/DhA3FpAoSZw/"
   },
   "36": {
     "title": "The Chain Rule (Theory)",
