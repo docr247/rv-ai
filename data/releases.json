@@ -1126,7 +1126,7 @@
     "short_id": "guHFLnvpSFk",
     "long_id": null,
     "long_file": "RV.AI Episode 33 - Gradients.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 33: Gradients (Theory) | Which Way Is Down?",
     "long_description": "Lost on a mountain in thick fog: which way is down? Feel the slope under your feet. That direction comes from the gradient, and it is how every neural network learns. Stack partial derivatives into one arrow (∇f = (2x, 2y) = (6, 8) at (3, 4)), see why it points steepest uphill and crosses contour lines at right angles, read its length (√(36 + 64) = 10), step downhill (25 → 16), watch a step size of 1.0 bounce forever and 1.1 blow up, and bust the myth that minus the gradient points at the minimum. Episode 33 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-033/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/guHFLnvpSFk\n\nChapters\n0:00 Lost in the fog: which way is down?\n0:16 Welcome to Episode 33\n0:20 The gradient: all partials in one arrow\n0:48 Gradient arrows on a contour map\n1:11 Direction and length: (6, 8) has length 10\n1:35 Stepping downhill: 25 to 16\n2:04 Gradients in real life\n2:18 Step size: glide, bounce or blow up\n2:40 Myth: the gradient points at the minimum\n3:04 The gradient of a neural network's loss\n3:31 Quick quiz\n3:54 Recap\n4:07 Next episode: Gradients by hand\n\n#AI #Calculus #MachineLearning #GradientDescent #RVAI",
     "long_tags": [
@@ -1158,7 +1158,9 @@
     ],
     "short_drive_id": "10Iih2Lyi_o_72zQbJtpU7u30n3CZXIjB",
     "thumb_drive_id": "16oEuN96mapEfkK7v-PE_SyxEscTNYZtI",
-    "note": "Short uploaded private 15 Dec 12:27 Dubai. Long video (4:18, 12.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 15 Dec 12:27 Dubai. Long video (4:18, 12.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public 16 Dec 15:52 Dubai (ep 33 was overdue from 15 Dec 21:50). Reel posted.",
+    "instagram_id": "17953424382360382",
+    "instagram_url": "https://www.instagram.com/reel/DhAinhPBagq/"
   },
   "34": {
     "title": "Gradients (Maths by Hand)",
@@ -1167,7 +1169,7 @@
     "short_id": "-9bXdkc1wyU",
     "long_id": null,
     "long_file": "RV.AI Episode 34 - Gradients Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 34: Gradients (Maths by Hand) | Loss 6.5 → 0.65 With a Pencil",
     "long_description": "This model's loss is 6.5. One gradient step later it is 0.65, and every number is worked with pencil and paper. The three-step recipe for a gradient, the worked example f = x² + xy at (3, −2) giving ∇f = (4, 3) with length 5, the slope in any direction with a dot product (4, 3, 5, 0 and −5), checking by nudging (4.001), two descent steps on x² + 4y² (20 → 10.4 → 6.56), and a real model ŷ = wx + b with ∂L/∂w = −8 and ∂L/∂b = −5. Episode 34 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the working): https://docr247.github.io/rv-ai/episodes/ep-034/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/-9bXdkc1wyU\n\nChapters\n0:00 Loss 6.5 to 0.65 with a pencil\n0:14 Welcome to Episode 34\n0:18 The three-step recipe\n0:37 Example 1: f = x² + xy\n1:03 Plug in (3, −2): ∇f = (4, 3)\n1:17 Length 5 and direction (0.8, 0.6)\n1:41 The slope in any direction\n2:07 Check it by nudging\n2:31 Two descent steps on x² + 4y²\n3:10 A real model: loss = 6.5\n3:33 ∂L/∂w = −8 and ∂L/∂b = −5\n3:59 One step: loss 6.5 → 0.65\n4:36 Quick quiz\n5:04 Cheat sheet\n5:23 Next episode: Gradients (Simulation)\n\n#AI #Calculus #MachineLearning #GradientDescent #RVAI",
     "long_tags": [
@@ -1202,7 +1204,9 @@
     ],
     "short_drive_id": "1J2Gk-8buhp8HPYdnnALRG3ZjAXqoE7eC",
     "thumb_drive_id": "1WTyl8rmOPe3FxhcJ0VFMCtylGMn_A4Bc",
-    "note": "Short uploaded private 16 Dec 12:18 Dubai. Long video (5:34, 12.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 16 Dec 12:18 Dubai. Long video (5:34, 12.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public 16 Dec 15:52 Dubai. Reel posted.",
+    "instagram_id": "18105559799077603",
+    "instagram_url": "https://www.instagram.com/reel/DhAiiOthQjE/"
   },
   "35": {
     "title": "Gradients (Simulation)",
