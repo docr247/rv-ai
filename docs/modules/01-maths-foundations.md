@@ -31,7 +31,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 31 | [Derivatives & Partial Derivatives (Theory)](../episodes/ep-031.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 32 | [Derivatives & Partial Derivatives (Maths by Hand)](../episodes/ep-032.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 33 | [Gradients (Theory)](../episodes/ep-033.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 34 | Gradients (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 34 | [Gradients (Maths by Hand)](../episodes/ep-034.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 35 | Gradients (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
 | 36 | The Chain Rule (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 37 | The Chain Rule (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |

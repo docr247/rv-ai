@@ -1159,5 +1159,49 @@
     "short_drive_id": "10Iih2Lyi_o_72zQbJtpU7u30n3CZXIjB",
     "thumb_drive_id": "16oEuN96mapEfkK7v-PE_SyxEscTNYZtI",
     "note": "Short uploaded private 15 Dec 12:27 Dubai. Long video (4:18, 12.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "34": {
+    "title": "Gradients (Maths by Hand)",
+    "release_at": "2026-12-16T15:50:00+04:00",
+    "drive_folder_id": "1JiP-Hx_GU_8dvEC9GsQjnqhyvsqEpqoP",
+    "short_id": "-9bXdkc1wyU",
+    "long_id": null,
+    "long_file": "RV.AI Episode 34 - Gradients Maths by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 34: Gradients (Maths by Hand) | Loss 6.5 → 0.65 With a Pencil",
+    "long_description": "This model's loss is 6.5. One gradient step later it is 0.65, and every number is worked with pencil and paper. The three-step recipe for a gradient, the worked example f = x² + xy at (3, −2) giving ∇f = (4, 3) with length 5, the slope in any direction with a dot product (4, 3, 5, 0 and −5), checking by nudging (4.001), two descent steps on x² + 4y² (20 → 10.4 → 6.56), and a real model ŷ = wx + b with ∂L/∂w = −8 and ∂L/∂b = −5. Episode 34 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the working): https://docr247.github.io/rv-ai/episodes/ep-034/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/-9bXdkc1wyU\n\nChapters\n0:00 Loss 6.5 to 0.65 with a pencil\n0:14 Welcome to Episode 34\n0:18 The three-step recipe\n0:37 Example 1: f = x² + xy\n1:03 Plug in (3, −2): ∇f = (4, 3)\n1:17 Length 5 and direction (0.8, 0.6)\n1:41 The slope in any direction\n2:07 Check it by nudging\n2:31 Two descent steps on x² + 4y²\n3:10 A real model: loss = 6.5\n3:33 ∂L/∂w = −8 and ∂L/∂b = −5\n3:59 One step: loss 6.5 → 0.65\n4:36 Quick quiz\n5:04 Cheat sheet\n5:23 Next episode: Gradients (Simulation)\n\n#AI #Calculus #MachineLearning #GradientDescent #RVAI",
+    "long_tags": [
+      "AI",
+      "gradient",
+      "gradients",
+      "gradient by hand",
+      "partial derivatives",
+      "directional derivative",
+      "gradient descent",
+      "loss function",
+      "learning rate",
+      "calculus for machine learning",
+      "AI maths",
+      "maths by hand",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "One step of AI learning by hand: loss 6.5 → 0.65 (the gradient) #Shorts",
+    "short_description": "One step of AI learning, worked by hand. Model ŷ = wx + b, data (1, 3) and (2, 5), start w = 1, b = 0. Predictions 1 and 2, errors −2 and −3, loss (4 + 9) / 2 = 6.5. The gradient of the loss: ∂L/∂w = −8, ∂L/∂b = −5. Step against it with learning rate 0.1: w = 1.8, b = 0.5. New loss: 0.65. Ten times smaller in one step. Full breakdown in RV.AI Episode 34.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-034/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #MachineLearning #GradientDescent #RVAI",
+    "short_tags": [
+      "gradient",
+      "gradients by hand",
+      "gradient descent",
+      "loss function",
+      "partial derivatives",
+      "machine learning maths",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1J2Gk-8buhp8HPYdnnALRG3ZjAXqoE7eC",
+    "thumb_drive_id": "1WTyl8rmOPe3FxhcJ0VFMCtylGMn_A4Bc",
+    "note": "Short uploaded private 16 Dec 12:18 Dubai. Long video (5:34, 12.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
