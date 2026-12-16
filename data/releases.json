@@ -1246,5 +1246,49 @@
     "short_drive_id": "11DC0jcRGViJSXYDIVKwgOTOZ18W8AGJT",
     "thumb_drive_id": "1dKzTHoY3BaH726DgAI0ToetAhXc5xkxc",
     "note": "Short uploaded private 16 Dec 12:27 Dubai. Long video (4:23, 11.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "36": {
+    "title": "The Chain Rule (Theory)",
+    "release_at": "2026-12-16T21:50:00+04:00",
+    "drive_folder_id": "1HOxRHkYflI4ICpPwPmMx26WEVGvnF2Gl",
+    "short_id": "V9k_CNHw1mY",
+    "long_id": null,
+    "long_file": "RV.AI Episode 36 - The Chain Rule.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 36: The Chain Rule (Theory) | How Every Neural Network Learns",
+    "long_description": "How does a network with millions of weights know which way to nudge each one? It multiplies slopes along a chain. Gears that show why rates multiply (3 × 2 = 6), a function inside a function, (3x + 1)², with slope 8 × 3 = 24 at x = 1 (checked by nudging: 24.009), a climbing plane where the air cools about 6.5 °C per km × 0.5 km per minute = 3.25 °C per minute, longer chains, a single neuron as a chain (∂L/∂w = 2 × 1 × 3 = 6), backpropagation as the chain rule run backwards, and why 0.25 multiplied ten times (about one millionth) causes vanishing gradients. Episode 36 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-036/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/V9k_CNHw1mY\n\nChapters\n0:00 How does a network know which way to nudge?\n0:13 Welcome to Episode 36\n0:17 Gears: rates multiply\n0:37 Functions inside functions\n0:53 The chain rule: dy/dx = dy/du · du/dx\n1:15 Check by nudging: 24\n1:31 Real life: a climbing plane\n1:54 Longer chains: keep multiplying\n2:12 A neuron is a chain: ∂L/∂w = 6\n2:44 Backpropagation: the chain rule backwards\n3:05 Long chains and vanishing gradients\n3:30 Myth vs reality\n3:41 Quick quiz\n4:05 Recap\n4:25 Next episode: The Chain Rule by hand\n\n#AI #Calculus #MachineLearning #Backpropagation #RVAI",
+    "long_tags": [
+      "AI",
+      "chain rule",
+      "chain rule calculus",
+      "backpropagation",
+      "derivatives",
+      "calculus for machine learning",
+      "neural networks",
+      "vanishing gradients",
+      "ReLU",
+      "sigmoid",
+      "machine learning maths",
+      "AI maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Every AI learns with a rule that's 300+ years old (the chain rule) #Shorts",
+    "short_description": "Every AI you've ever used learns with a rule that's over 300 years old. Gear A turns gear B 3 times as fast, and B turns C twice as fast, so C spins 3 × 2 = 6 times as fast as A. That's the chain rule: when things are linked, their rates multiply. A neural network is one long chain, and to learn it multiplies the slopes backwards, link by link. That's backpropagation. Full breakdown in RV.AI Episode 36.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-036/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Calculus #MachineLearning #RVAI",
+    "short_tags": [
+      "chain rule",
+      "backpropagation",
+      "calculus for AI",
+      "neural networks",
+      "derivatives",
+      "machine learning maths",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "15ElmZbRAMFz-TwmorbEgClPHs4Be2yif",
+    "thumb_drive_id": "1mmWMwFHxIGgdEmSgiTM4NPd21UqIkHED",
+    "note": "Short uploaded private 16 Dec 12:35 Dubai. Long video (4:36, 16.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }

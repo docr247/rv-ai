@@ -33,7 +33,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 33 | [Gradients (Theory)](../episodes/ep-033.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 34 | [Gradients (Maths by Hand)](../episodes/ep-034.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 35 | [Gradients (Simulation)](../episodes/ep-035.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
-| 36 | The Chain Rule (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 36 | [The Chain Rule (Theory)](../episodes/ep-036.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 37 | The Chain Rule (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 38 | Computational Graphs & Autodiff (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 39 | Computational Graphs & Autodiff (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
