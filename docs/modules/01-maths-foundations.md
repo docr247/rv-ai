@@ -35,7 +35,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 35 | [Gradients (Simulation)](../episodes/ep-035.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 36 | [The Chain Rule (Theory)](../episodes/ep-036.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 37 | [The Chain Rule (Maths by Hand)](../episodes/ep-037.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 38 | Computational Graphs & Autodiff (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 38 | [Computational Graphs & Autodiff (Theory)](../episodes/ep-038.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 39 | Computational Graphs & Autodiff (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 40 | Computational Graphs & Autodiff (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 41 | Computational Graphs & Autodiff (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |

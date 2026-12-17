@@ -1341,5 +1341,48 @@
     "short_drive_id": "1Jix4Skm_V1xk6FGBTd3p90m4dg0DeSYM",
     "thumb_drive_id": "1pI-LVSoCe3mqpa-y6ufME8Yv7SzA6ODJ",
     "note": "Short uploaded private 17 Dec 12:15 Dubai. Long video (5:46, 13.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "38": {
+    "title": "Computational Graphs & Autodiff (Theory)",
+    "release_at": "2026-12-17T18:50:00+04:00",
+    "drive_folder_id": "1HJvyli260DVcSUt00ObkOegmuIwfH1NK",
+    "short_id": "eTSTLDNN5hI",
+    "long_id": null,
+    "long_file": "RV.AI Episode 38 - Computational Graphs and Autodiff Theory.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 38: Computational Graphs & Autodiff (Theory) | How PyTorch Gets Every Gradient",
+    "long_description": "How does PyTorch hand you the exact gradient of every weight without a calculus formula for your model? A computational graph. f = (x + y) · z as two nodes, a spreadsheet as a graph you already use, a forward pass (3 + 1 = 4, × 2 = 8), local slopes, a backward pass that gives 2, 2 and 4, the four patterns (add copies, multiply swaps, max routes, branches add), symbolic vs numerical vs automatic differentiation, why reverse mode beats forward mode for a million weights and one loss, the memory cost and gradient checkpointing, the same example in PyTorch, and a little history (1970 and 1986). Episode 38 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-038/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/eTSTLDNN5hI\n\nChapters\n0:00 Exact gradients with no calculus formula?\n0:15 Welcome to Episode 38\n0:21 What a computational graph is\n0:37 You already use one: a spreadsheet\n0:48 Forward pass: 3 + 1 = 4, × 2 = 8\n0:59 Each node only knows its own slope\n1:17 Backward pass: gradients 2, 2 and 4\n1:35 4 patterns: add, multiply, max, branch\n1:50 Symbolic vs numerical vs automatic\n2:14 Forward mode vs reverse mode\n2:37 The catch: memory (and checkpointing)\n2:55 The same graph in PyTorch\n3:09 From 1970 to every framework\n3:27 Myth vs reality\n3:41 Quick quiz\n4:08 Recap\n4:23 Next episode: Graphs & Autodiff by hand\n\n#AI #PyTorch #MachineLearning #Backpropagation #RVAI",
+    "long_tags": [
+      "AI",
+      "computational graph",
+      "automatic differentiation",
+      "autodiff",
+      "reverse mode autodiff",
+      "backpropagation",
+      "PyTorch autograd",
+      "loss.backward",
+      "chain rule",
+      "machine learning maths",
+      "AI maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Your AI's code secretly draws a graph (how autodiff works) #Shorts",
+    "short_description": "Every time you train an AI, your code secretly draws a graph. Take f = (x + y) × z with x = 3, y = 1, z = 2. Forward: 3 + 1 = 4, 4 × 2 = 8. Backward: start with 1 at the output. The times node swaps (z gets 4, the plus side gets 2) and the plus node copies that 2 to both x and y. That's autodiff, and it's exactly what loss.backward() does, for millions of weights at once. Full breakdown in RV.AI Episode 38.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-038/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #PyTorch #MachineLearning #RVAI",
+    "short_tags": [
+      "autodiff",
+      "automatic differentiation",
+      "computational graph",
+      "backpropagation",
+      "PyTorch autograd",
+      "loss.backward",
+      "machine learning maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1NLn-FJh8-QNsAdjAZRHTGWpVSI4K3pcD",
+    "thumb_drive_id": "1QGbPxSoMAayFnKZDhYGCi3kWkws27NqC",
+    "note": "Short uploaded private 17 Dec 12:21 Dubai. Long video (4:32, 11.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
