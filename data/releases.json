@@ -1396,7 +1396,7 @@
     "short_id": "ytVv48JrM8Q",
     "long_id": null,
     "long_file": "RV.AI Episode 39 - Computational Graphs and Autodiff Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 39: Computational Graphs & Autodiff (Maths by Hand) | It All Cancels to a − y",
     "long_description": "Computational graphs and autodiff, worked on paper. Four rules, f = x·y + y² at x = 2, y = 3 where y is used twice so its gradients add (2 + 6 = 8, checked by formula and by nudging: 8.001), a classifier neuron with a sigmoid and cross-entropy loss (∂L/∂w = −1, checked: −0.9995; one update takes the loss from 0.693 to 0.079), why the gradient at z always cancels to a − y, forward-mode autodiff with dual numbers (x³ + 2x at x = 2 gives (12, 14)), and why reverse mode needs fewer passes. Episode 39 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-039/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/ytVv48JrM8Q\n\nChapters\n0:00 The messiest derivative cancels to a − y\n0:15 Welcome to Episode 39\n0:22 The method in 4 rules\n0:38 Problem 1: f = x·y + y², forward\n0:57 Backward: two paths into y add to 8\n1:17 Check: formula and nudge\n1:38 Problem 2: sigmoid + cross-entropy neuron\n2:02 Backward: ∂L/∂w = −1\n2:28 Why it cancels to a − y\n2:56 Check and update: loss 0.693 → 0.079\n3:15 Forward mode with dual numbers\n3:38 Forward vs reverse: counting passes\n3:52 Quick quiz\n4:21 Recap\n4:35 Next episode: a tiny autograd in NumPy\n\n#AI #Calculus #MachineLearning #Backpropagation #RVAI",
     "long_tags": [
@@ -1430,6 +1430,8 @@
     ],
     "short_drive_id": "1JFHVGQUejw2iQeKW4ek-_AyFUTbt6Dsk",
     "thumb_drive_id": "1aiv5I_Jy41T5KoUK5OEW2UoCsAULbAdI",
-    "note": "Short uploaded private 17 Dec 12:26 Dubai. Long video (4:46, 11.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 17 Dec 12:26 Dubai. Long video (4:46, 11.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "18099925481270117",
+    "instagram_url": "https://www.instagram.com/reel/DhDwfhrMYY_/"
   }
 }
