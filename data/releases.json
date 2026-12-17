@@ -1306,7 +1306,7 @@
     "short_id": "pCjOR1GLm4A",
     "long_id": null,
     "long_file": "RV.AI Episode 37 - The Chain Rule Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 37: The Chain Rule (Maths by Hand) | Loss 9 → 0.0036 in One Step",
     "long_description": "Episode 36 gave the idea; this one is pen and paper. A four-step chain rule recipe, (x² + 1)³ with slope 24 at x = 1 (checked by nudging: 24.04), the slope of the sigmoid derived from scratch, σ(1 − σ), which is 0.25 at z = 0 and about 0.105 at z = 2, one sigmoid neuron taken forwards and backwards (∂L/∂w = −1 × 0.25 × 2 = −0.5, loss 0.25 → about 0.05 after one update), and a full backward pass through a two-layer ReLU network: gradients −6, −18, +6 and 6, and one update with learning rate 0.05 takes the loss from 9 to 0.0036. Episode 37 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-037/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/pCjOR1GLm4A\n\nChapters\n0:00 One learning step by hand: loss 9 → 0.0036\n0:16 Welcome to Episode 37\n0:22 The chain rule recipe in 4 steps\n0:37 Problem 1: (x² + 1)³ at x = 1\n1:02 Check by nudging: 24\n1:20 Problem 2: the slope of the sigmoid\n1:51 σ(1 − σ): slope 0.25 at z = 0\n2:10 Problem 3: one neuron, forward pass\n2:33 Backward: ∂L/∂w = −0.5\n3:03 Update and check: loss 0.25 → 0.05\n3:24 A two-layer network: loss 9\n3:50 Full backward pass, layer by layer\n4:24 Update all weights: loss 9 → 0.0036\n4:56 Quick quiz\n5:20 Recap\n5:35 Next episode: Computational Graphs & Autodiff\n\n#AI #Calculus #MachineLearning #Backpropagation #RVAI",
     "long_tags": [
@@ -1340,7 +1340,9 @@
     ],
     "short_drive_id": "1Jix4Skm_V1xk6FGBTd3p90m4dg0DeSYM",
     "thumb_drive_id": "1pI-LVSoCe3mqpa-y6ufME8Yv7SzA6ODJ",
-    "note": "Short uploaded private 17 Dec 12:15 Dubai. Long video (5:46, 13.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 17 Dec 12:15 Dubai. Long video (5:46, 13.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "18124734557101182",
+    "instagram_url": "https://www.instagram.com/reel/DhDHTuNhFVG/"
   },
   "38": {
     "title": "Computational Graphs & Autodiff (Theory)",
