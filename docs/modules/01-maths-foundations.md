@@ -37,7 +37,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 37 | [The Chain Rule (Maths by Hand)](../episodes/ep-037.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 38 | [Computational Graphs & Autodiff (Theory)](../episodes/ep-038.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 39 | [Computational Graphs & Autodiff (Maths by Hand)](../episodes/ep-039.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 40 | Computational Graphs & Autodiff (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 40 | [Computational Graphs & Autodiff (From Scratch in NumPy)](../episodes/ep-040.md) | :material-language-python: From Scratch | Notes ready |
 | 41 | Computational Graphs & Autodiff (In Python Libraries) | :material-layers-triple-outline: Framework | Coming soon |
 | 42 | Jacobians & Hessians (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 43 | Jacobians & Hessians (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
