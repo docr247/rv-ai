@@ -39,7 +39,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 39 | [Computational Graphs & Autodiff (Maths by Hand)](../episodes/ep-039.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 40 | [Computational Graphs & Autodiff (From Scratch in NumPy)](../episodes/ep-040.md) | :material-language-python: From Scratch | Notes ready |
 | 41 | [Computational Graphs & Autodiff (In Python Libraries)](../episodes/ep-041.md) | :material-layers-triple-outline: Framework | Notes ready |
-| 42 | Jacobians & Hessians (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 42 | [Jacobians & Hessians (Maths by Hand)](../episodes/ep-042.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 43 | Jacobians & Hessians (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 44 | Convexity, Minima & Saddle Points (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 45 | Convexity, Minima & Saddle Points (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
