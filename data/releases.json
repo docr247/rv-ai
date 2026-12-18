@@ -1441,7 +1441,7 @@
     "short_id": "w0KAwrW2qP0",
     "long_id": null,
     "long_file": "RV.AI Episode 40 - Computational Graphs and Autodiff From Scratch in NumPy.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 40: Computational Graphs & Autodiff (From Scratch in NumPy) | Autograd in 40 Lines",
     "long_description": "Build the engine behind loss.backward() yourself, in about 40 lines of plain Python. A Value class that stores data, grad and a _backward function; local rules where add copies and multiply swaps; backward() with a topological sort; a test on f = x·y + y² (gradients 3 and 8, matching Episode 39); the one-character += bug that gives 2 instead of 8; a sigmoid + log neuron trained from loss 0.693 to 0.018; a gradient check that agrees to 1e-10; and the NumPy matrix-multiply rule. Episode 40 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-040/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/w0KAwrW2qP0\n\nChapters\n0:00 The engine behind loss.backward()\n0:13 Welcome to Episode 40\n0:17 Every node remembers 3 things\n0:33 The Value class\n0:47 Add: copy the gradient\n1:04 Multiply: swap the inputs\n1:18 backward(): topological order\n1:36 Test: gradients 3 and 8\n1:52 The += bug\n2:14 Sigmoid, log and a neuron\n2:45 Training loop: 0.693 → 0.018\n3:07 Gradient check\n3:26 NumPy: the matmul rule\n3:50 NumPy check\n4:11 How it maps onto PyTorch\n4:36 Quick quiz\n5:04 Recap\n5:23 Next episode: autodiff in PyTorch\n\n#AI #Python #NumPy #MachineLearning #RVAI",
     "long_tags": [
@@ -1475,7 +1475,9 @@
     ],
     "short_drive_id": "1J7Z4nKD4_mc6f05iA-yRkNjEbHA-IlDS",
     "thumb_drive_id": "1tJDXT18HEusb_V0pNVjH6EL4MqKtcMTT",
-    "note": "Short uploaded private 18 Dec 12:15 Dubai. Long video (5:35, 14.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 18 Dec 12:15 Dubai. Long video (5:35, 14.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "18146383975727577",
+    "instagram_url": "https://www.instagram.com/reel/DhFsE8aucLr/"
   },
   "41": {
     "title": "Computational Graphs & Autodiff (In Python Libraries)",
