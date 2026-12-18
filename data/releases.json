@@ -1476,5 +1476,48 @@
     "short_drive_id": "1J7Z4nKD4_mc6f05iA-yRkNjEbHA-IlDS",
     "thumb_drive_id": "1tJDXT18HEusb_V0pNVjH6EL4MqKtcMTT",
     "note": "Short uploaded private 18 Dec 12:15 Dubai. Long video (5:35, 14.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "41": {
+    "title": "Computational Graphs & Autodiff (In Python Libraries)",
+    "release_at": "2026-12-18T18:50:00+04:00",
+    "drive_folder_id": "1nq3X7lkCQlZwTt7JdUNpO8MJ0TcDAJcX",
+    "short_id": "wjPK4AzQonQ",
+    "long_id": null,
+    "long_file": "RV.AI Episode 41 - Computational Graphs and Autodiff In Python Libraries.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 41: Computational Graphs & Autodiff (In Python Libraries) | The zero_grad Bug",
+    "long_description": "Autodiff in PyTorch, TensorFlow and JAX, with every output produced by running the code. requires_grad and .backward() on f = x·y + y² (gradients 3 and 8), the grad_fn graph, the Episode 39 neuron with binary_cross_entropy_with_logits (−1 and −0.5), why gradients accumulate (−1 becomes −2), the silent bug when a training loop forgets zero_grad() (the weight runs to 11.94 instead of settling at 2.14), no_grad() and detach(), second derivatives with torch.autograd.grad, TensorFlow's GradientTape and jax.grad. Episode 41 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-041/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/wjPK4AzQonQ\n\nChapters\n0:00 Forget one line and the weights run away\n0:11 Welcome to Episode 41\n0:15 requires_grad and backward()\n0:37 The graph: grad_fn\n0:57 The neuron with BCE with logits\n1:20 Gradients accumulate\n1:39 Forgetting zero_grad()\n2:03 The correct training loop\n2:19 no_grad() and detach()\n2:34 Second derivatives\n2:54 TensorFlow GradientTape\n3:05 JAX grad\n3:19 Three libraries, one idea\n3:41 Quick quiz\n4:05 Recap\n4:20 Next episode: Jacobians & Hessians\n\n#AI #PyTorch #TensorFlow #JAX #RVAI",
+    "long_tags": [
+      "AI",
+      "pytorch autograd",
+      "zero_grad",
+      "requires_grad",
+      "loss.backward",
+      "gradient accumulation",
+      "torch.no_grad",
+      "tensorflow gradienttape",
+      "jax grad",
+      "automatic differentiation",
+      "computational graph",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Forget zero_grad() and your weights run away (silently) #Shorts",
+    "short_description": "Forget one line in a PyTorch training loop and nothing crashes, but your model is wrong. PyTorch adds every new gradient into .grad and never resets it on its own: call backward twice and a gradient of −1 becomes −2. Train ten steps without zero_grad and old gradients pile up: the stored gradient stays at −1.16 while the true gradient is practically zero, so the weight climbs to almost 12. With zero_grad it settles at 2.14. Zero grad, backward, step: in that order, every time. Full breakdown in RV.AI Episode 41.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-041/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #PyTorch #MachineLearning #RVAI",
+    "short_tags": [
+      "zero_grad",
+      "pytorch autograd",
+      "pytorch training loop",
+      "gradient accumulation",
+      "backpropagation",
+      "automatic differentiation",
+      "machine learning",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1Scb4Iai1WWHMSc-Hg5QvYnz2knxPXqbU",
+    "thumb_drive_id": "1FA0TDc6GeuOwZO8Dwa_EZ5a4wgsSO3Rc",
+    "note": "Short uploaded private 18 Dec 12:23 Dubai. Long video (4:34, 11.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
