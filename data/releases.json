@@ -1531,7 +1531,7 @@
     "short_id": "4uh27P_ZDDw",
     "long_id": null,
     "long_file": "RV.AI Episode 42 - Jacobians and Hessians Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 42: Jacobians & Hessians (Maths by Hand) | Valley or Saddle?",
     "long_description": "Jacobians and Hessians, worked by hand with every number checked. The Jacobian of F = (x²y, x + 3y) at (1, 2) is [4 1; 1 3], checked by nudging (4.002, 1) and used as a linear approximation ((2.5, 7.4) against the true (2.541, 7.4)); a linear layer's Jacobian is its weight matrix, and the chain rule multiplies Jacobians. The Hessian of g = x³ − 3x + y² is [6x 0; 0 2]: a minimum at (1, 0) and a saddle at (−1, 0). The 2×2 determinant test, a saddle hiding behind a positive diagonal (det = 8 − 9 = −1), and Newton's method (2 → 1.25 → 1.025 → 1.0003). Episode 42 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-042/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/4uh27P_ZDDw\n\nChapters\n0:00 Valley or saddle?\n0:10 Welcome to Episode 42\n0:13 From gradient to Jacobian\n0:29 Worked Jacobian: [4 1; 1 3]\n0:52 Check by nudging\n1:09 The best linear approximation\n1:31 Jacobians in neural networks\n1:49 The Hessian\n2:08 Finding the flat points\n2:23 Worked Hessian: [6x 0; 0 2]\n2:38 A minimum at (1, 0)\n2:50 A saddle at (−1, 0)\n3:03 The 2×2 determinant test\n3:35 Newton's method\n4:09 Quick quiz\n4:34 Recap\n4:56 Next episode: Jacobians & Hessians in NumPy\n\n#AI #Calculus #MachineLearning #Maths #RVAI",
     "long_tags": [
@@ -1565,6 +1565,8 @@
     ],
     "short_drive_id": "1Hu0-enhrw1TwAJcdl-THA7uI-QLKdsCq",
     "thumb_drive_id": "11CuyET-iln7EdmuiJX2DNFfBgTz-Kd1g",
-    "note": "Short uploaded private 18 Dec 12:33 Dubai. Long video (5:09, 13.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 18 Dec 12:33 Dubai. Long video (5:09, 13.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "17949604713378147",
+    "instagram_url": "https://www.instagram.com/reel/DhGVRF8heuH/"
   }
 }
