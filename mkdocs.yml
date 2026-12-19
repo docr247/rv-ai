@@ -142,3 +142,4 @@ nav:
       - "Episode 41: Computational Graphs & Autodiff": episodes/ep-041.md
       - "Episode 42: Jacobians & Hessians": episodes/ep-042.md
       - "Episode 43: Jacobians & Hessians": episodes/ep-043.md
+      - "Episode 44: Convexity, Minima & Saddle Points": episodes/ep-044.md

@@ -1613,5 +1613,48 @@
     "short_drive_id": "11igveHPgXMSWeBIR0R8Rb_WpalATWA1P",
     "thumb_drive_id": "1kf6v379oVaGrKe3kRWk944uj6LhHXr_5",
     "note": "Short uploaded private 19 Dec 12:15 Dubai. Long video (5:22, 12.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "44": {
+    "title": "Convexity, Minima & Saddle Points (Theory)",
+    "release_at": "2026-12-19T18:50:00+04:00",
+    "drive_folder_id": "13wTlQyHp_i5qHVdrdblgCPEOlw_fnlOw",
+    "short_id": "jgud6UfekPw",
+    "long_id": null,
+    "long_file": "RV.AI Episode 44 - Convexity Minima and Saddle Points Theory.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 44: Convexity, Minima & Saddle Points (Theory) | Not a Valley. A Saddle.",
+    "long_description": "Convexity, minima and saddle points, explained without heavy maths. The three kinds of flat point (minimum, maximum, saddle), the chord test for convexity, why convex losses such as linear and logistic regression are easy (every local minimum is global), why neural networks trade convexity for power, the saddle x² − y² and the Hessian eigenvalue test. Then the big idea: in a coin-flip toy model a true minimum needs every direction to curve up, 1 in 4 for two directions, 1 in 1,024 for ten, practically never for a million, and research (Dauphin and colleagues, 2014) points the same way: in high dimensions saddles, not bad local minima, are the main obstacle, and noise and momentum help training roll off them. Episode 44 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-044/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/jgud6UfekPw\n\nChapters\n0:00 Stuck in a valley, or on a saddle?\n0:13 Welcome to Episode 44\n0:16 Three kinds of flat point\n0:33 Convex: the chord test\n0:54 Why convex is easy\n1:15 Non-convex: local vs global minima\n1:38 The trade: power vs a bumpier surface\n2:01 The saddle x² − y²\n2:20 Which one? Ask the Hessian\n2:34 Coin flips in a million dimensions\n2:58 What research found\n3:18 Escaping saddles: noise and momentum\n3:39 Myth vs reality\n3:58 Quick quiz\n4:22 Recap\n4:37 Next episode: Convexity & Saddles, Simulation\n\n#AI #MachineLearning #DeepLearning #Maths #RVAI",
+    "long_tags": [
+      "AI",
+      "convexity",
+      "convex function",
+      "local minimum",
+      "global minimum",
+      "saddle point",
+      "loss landscape",
+      "hessian",
+      "gradient descent",
+      "neural network training",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Your neural network isn't stuck in a valley. It's on a saddle #Shorts",
+    "short_description": "When training stalls, most people picture a ball stuck in a valley. In a space with millions of directions it is far more likely sitting on a saddle: up one way, down another. Toy model: at a flat point each direction curves up or down like a coin flip, and a true valley needs all of them to curve up. Two directions: 1 in 4. Ten: 1 in 1,024. A million weights: practically zero. So almost every flat point is a saddle, and a little noise is enough to roll off it. Full breakdown in RV.AI Episode 44.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-044/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #MachineLearning #DeepLearning #RVAI",
+    "short_tags": [
+      "saddle point",
+      "local minimum",
+      "convexity",
+      "loss landscape",
+      "neural network training",
+      "gradient descent",
+      "machine learning maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1ZM8RDZJzNMmzL_s_NWm7qg-8EoXCaNPo",
+    "thumb_drive_id": "1AL5x1PbCWMRYHr9ZNvt7wK9d2qCYRHoZ",
+    "note": "Short uploaded private 19 Dec 12:24 Dubai. Long video (4:49, 38.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
