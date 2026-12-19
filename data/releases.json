@@ -1568,5 +1568,50 @@
     "note": "Short uploaded private 18 Dec 12:33 Dubai. Long video (5:09, 13.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
     "instagram_id": "17949604713378147",
     "instagram_url": "https://www.instagram.com/reel/DhGVRF8heuH/"
+  },
+  "43": {
+    "title": "Jacobians & Hessians (From Scratch in NumPy)",
+    "release_at": "2026-12-19T15:50:00+04:00",
+    "drive_folder_id": "1E2zetoz8NkPoeZmrNi4_VP6251Ly3t8W",
+    "short_id": "Q40H_1h9PKw",
+    "long_id": null,
+    "long_file": "RV.AI Episode 43 - Jacobians and Hessians From Scratch in NumPy.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 43: Jacobians & Hessians (From Scratch in NumPy) | No Calculus, 15 Lines",
+    "long_description": "Jacobians and Hessians in about 15 lines of NumPy, with every output produced by running the code. Finite differences (nudge, measure, divide): the central difference [f(x+h) − f(x−h)] / 2h gives 3.01 for the slope of x³ at 1 where the forward difference gives 3.31. We build jacobian(), grad() and hessian() (the Hessian is the Jacobian of the gradient), reproduce Episode 42's answers [4 1; 1 3], [6 0; 0 2] and [−6 0; 0 2.00000001], pick the step size h (sweet spot about 1e-5), classify flat points with eigvalsh, run Newton's method (2 → 1.25 → 1.025 → 1.0003 → 1), count the cost (about 4 trillion calls for one Hessian of a million weights) and finish with the gradient check (relative error 8e-12). Episode 43 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-043/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/Q40H_1h9PKw\n\nChapters\n0:00 Nudge, measure, divide\n0:12 Welcome to Episode 43\n0:16 Finite differences: forward vs central\n0:46 jacobian() in 10 lines\n1:15 Testing it: Episode 42 and a linear layer\n1:38 Choosing h: maths error vs rounding error\n2:07 hessian() = Jacobian of the gradient\n2:29 Testing the Hessian\n2:54 Minimum, maximum or saddle? eigvalsh\n3:24 Newton's method in NumPy\n3:45 The catch: cost\n4:06 The gradient check\n4:27 Quick quiz\n4:54 Recap\n5:09 Next episode: Convexity, Minima & Saddle Points\n\n#AI #Python #NumPy #MachineLearning #RVAI",
+    "long_tags": [
+      "AI",
+      "jacobian numpy",
+      "hessian numpy",
+      "finite differences",
+      "central difference",
+      "numerical differentiation",
+      "gradient check",
+      "newton's method",
+      "eigvalsh",
+      "saddle point",
+      "machine learning maths",
+      "python",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "No calculus needed: any derivative in one line of code (nudge, measure, divide) #Shorts",
+    "short_description": "You don't need calculus to find a derivative. Nudge the input a tiny step h both ways, measure how much the output changed, and divide by 2h: [f(x+h) − f(x−h)] / 2h. For x³ at x = 1 with h = 0.01 that gives 3.0001 (the true slope is 3). Too big a nudge gives a maths error, too tiny a nudge gives rounding error; about 1e-5 is the sweet spot. Do it for every input and you have the Jacobian; do it to the gradient and you have the Hessian. It is how AI engineers check their gradients. Full breakdown in RV.AI Episode 43.\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-043/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Python #NumPy #RVAI",
+    "short_tags": [
+      "finite differences",
+      "central difference",
+      "numerical derivative",
+      "jacobian",
+      "hessian",
+      "gradient check",
+      "numpy",
+      "machine learning maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "11igveHPgXMSWeBIR0R8Rb_WpalATWA1P",
+    "thumb_drive_id": "1kf6v379oVaGrKe3kRWk944uj6LhHXr_5",
+    "note": "Short uploaded private 19 Dec 12:15 Dubai. Long video (5:22, 12.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
