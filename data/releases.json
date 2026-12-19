@@ -1576,7 +1576,7 @@
     "short_id": "Q40H_1h9PKw",
     "long_id": null,
     "long_file": "RV.AI Episode 43 - Jacobians and Hessians From Scratch in NumPy.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 43: Jacobians & Hessians (From Scratch in NumPy) | No Calculus, 15 Lines",
     "long_description": "Jacobians and Hessians in about 15 lines of NumPy, with every output produced by running the code. Finite differences (nudge, measure, divide): the central difference [f(x+h) − f(x−h)] / 2h gives 3.01 for the slope of x³ at 1 where the forward difference gives 3.31. We build jacobian(), grad() and hessian() (the Hessian is the Jacobian of the gradient), reproduce Episode 42's answers [4 1; 1 3], [6 0; 0 2] and [−6 0; 0 2.00000001], pick the step size h (sweet spot about 1e-5), classify flat points with eigvalsh, run Newton's method (2 → 1.25 → 1.025 → 1.0003 → 1), count the cost (about 4 trillion calls for one Hessian of a million weights) and finish with the gradient check (relative error 8e-12). Episode 43 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-043/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/Q40H_1h9PKw\n\nChapters\n0:00 Nudge, measure, divide\n0:12 Welcome to Episode 43\n0:16 Finite differences: forward vs central\n0:46 jacobian() in 10 lines\n1:15 Testing it: Episode 42 and a linear layer\n1:38 Choosing h: maths error vs rounding error\n2:07 hessian() = Jacobian of the gradient\n2:29 Testing the Hessian\n2:54 Minimum, maximum or saddle? eigvalsh\n3:24 Newton's method in NumPy\n3:45 The catch: cost\n4:06 The gradient check\n4:27 Quick quiz\n4:54 Recap\n5:09 Next episode: Convexity, Minima & Saddle Points\n\n#AI #Python #NumPy #MachineLearning #RVAI",
     "long_tags": [
@@ -1612,7 +1612,9 @@
     ],
     "short_drive_id": "11igveHPgXMSWeBIR0R8Rb_WpalATWA1P",
     "thumb_drive_id": "1kf6v379oVaGrKe3kRWk944uj6LhHXr_5",
-    "note": "Short uploaded private 19 Dec 12:15 Dubai. Long video (5:22, 12.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 19 Dec 12:15 Dubai. Long video (5:22, 12.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "17980897986176496",
+    "instagram_url": "https://www.instagram.com/reel/DhIRATThRjf/"
   },
   "44": {
     "title": "Convexity, Minima & Saddle Points (Theory)",
