@@ -1668,7 +1668,7 @@
     "short_id": "go3JolFpynY",
     "long_id": null,
     "long_file": "RV.AI Episode 45 - Convexity Minima and Saddle Points Simulation.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 45: Convexity, Minima & Saddle Points (Simulation) | Watch the Ball Escape",
     "long_description": "Gradient descent simulated on four surfaces, every number from running the code. A convex bowl x² + 3y²: four starts, one bottom (loss 21 → 7.68 → 4 → …). The same bowl with learning rates 0.1, 0.3 and 0.34: smooth, zig-zag (y × −0.8 each step) and explosion (y × −1.04). Two valleys: nine balls, five reach the deep valley at x = −1.484, four stop in the shallow one at 1.332, decided only by which side of the hilltop at 0.15 they start. The saddle x² − y²: exactly on the ridge it parks forever; a nudge of 0.001 escapes after a plateau at step 38; gradient noise escapes in 26 to 36 steps; momentum 0.9 in 19. Finally 20,000 random Hessians per size: 15% are minima with 2 directions, 0.27% with 4, none of 20,000 with 6. Episode 45 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-045/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/go3JolFpynY\n\nChapters\n0:00 A bowl, a saddle and two valleys\n0:11 Welcome to Episode 45\n0:15 The convex bowl: every start, one bottom\n0:39 Learning rate: smooth, zig-zag, explode\n1:06 Two valleys: the start decides\n1:41 The saddle: stuck on the ridge\n2:01 A tiny nudge: plateau, then escape\n2:22 Race: noise and momentum\n2:50 20,000 random Hessians\n3:20 Quick quiz\n3:55 Recap\n4:10 Next episode: Probability & Distributions\n\n#AI #MachineLearning #Simulation #Python #RVAI",
     "long_tags": [
@@ -1702,6 +1702,8 @@
     ],
     "short_drive_id": "1nYxlO0oDsv_Jnd2NmqFeJlt7zsDkD6hI",
     "thumb_drive_id": "1eytla-laz90-QLIokSxaB1BUu8mffBZI",
-    "note": "Short uploaded private 19 Dec 12:29 Dubai. Long video (4:22, 12.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 19 Dec 12:29 Dubai. Long video (4:22, 12.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "18167751118491264",
+    "instagram_url": "https://www.instagram.com/reel/DhI6FZ7qRIN/"
   }
 }
