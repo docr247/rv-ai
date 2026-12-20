@@ -1746,5 +1746,47 @@
     "short_drive_id": "1p8wWpCYZgcVg4_MzfnjQb_-aEHprmeBn",
     "thumb_drive_id": "1l0113bvbYQOX8FC-m_JTBB4AL9j5cboh",
     "note": "Short uploaded private 20 Dec 12:15 Dubai. Long video (4:54, 13.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "47": {
+    "title": "Probability & Distributions (Simulation)",
+    "release_at": "2026-12-20T18:50:00+04:00",
+    "drive_folder_id": "1CdiOYHvwNhJE3cd5mE4od9bSftVlH9Wq",
+    "short_id": "ROAOh8U1h2U",
+    "long_id": null,
+    "long_file": "RV.AI Episode 47 - Probability and Distributions Simulation.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 47: Probability & Distributions (Simulation) | Watch the Bell Curve Build Itself",
+    "long_description": "Probability, simulated, with every number from running the code. A die rolled 10,000 times (the average settles at 3.501), 1,000 balls through a 12-row Galton board (middle slot 224 vs 225.6 predicted by C(12, k)/4096), the central limit theorem as averages of uniform numbers turn into a bell, the 68-95-99.7 rule checked with 10,000 samples, pi estimated with a million random darts (3.1413), why error shrinks like 1/sqrt(n), and what that means for mini-batch gradient noise in AI training (4x the batch, half the noise). Episode 47 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-047/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/ROAOh8U1h2U\n\nChapters\n0:00 1,000 balls, 12 rows of pegs\n0:11 Welcome to Episode 47\n0:19 Law of large numbers: 10,000 die rolls\n0:42 The Galton board: 1,000 balls\n1:05 Why a bell? Counting paths (binomial)\n1:27 Central limit theorem: averages become normal\n1:50 Checking the 68-95-99.7 rule\n2:15 Monte Carlo: estimating pi with darts\n2:36 Error shrinks like 1/sqrt(n)\n2:58 Why AI cares: mini-batch noise\n3:19 Quick quiz\n3:50 Recap\n4:09 Next episode: Probability & Distributions (From Scratch in NumPy)\n\n#AI #MachineLearning #Probability #Simulation #RVAI",
+    "long_tags": [
+      "AI",
+      "probability simulation",
+      "Galton board",
+      "central limit theorem",
+      "law of large numbers",
+      "Monte Carlo",
+      "normal distribution",
+      "binomial distribution",
+      "mini-batch",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "1,000 random balls. One perfect bell curve. Watch it build #Shorts",
+    "short_description": "1,000 balls fall through 12 rows of pegs (a Galton board). At every peg it's a 50/50 coin flip: left or right. No ball knows where it's going, yet together they build a bell curve. The red dots are the binomial formula 1000 × C(12, k) / 4096: the middle slot got 224 balls, the maths predicts 225.6. Every number is from running the simulation. Full breakdown in RV.AI Episode 47: Probability & Distributions (Simulation).\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-047/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Probability #Simulation #RVAI",
+    "short_tags": [
+      "Galton board",
+      "bell curve",
+      "binomial distribution",
+      "normal distribution",
+      "probability simulation",
+      "central limit theorem",
+      "randomness",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_drive_id": "1xsI3MuTu2I_u4ShnQLDjKFxAbyAuzkE4",
+    "thumb_drive_id": "1Y7FamIXnx4Ey0Hth7F8XZPRDq-KiwNSV",
+    "note": "Short uploaded private 20 Dec 12:23 Dubai. Long video (4:18, 17.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
