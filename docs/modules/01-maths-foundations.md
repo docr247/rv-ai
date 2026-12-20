@@ -43,7 +43,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 43 | [Jacobians & Hessians (From Scratch in NumPy)](../episodes/ep-043.md) | :material-language-python: From Scratch | Notes ready |
 | 44 | [Convexity, Minima & Saddle Points (Theory)](../episodes/ep-044.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 45 | [Convexity, Minima & Saddle Points (Simulation)](../episodes/ep-045.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
-| 46 | Probability & Distributions (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 46 | [Probability & Distributions (Theory)](../episodes/ep-046.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 47 | Probability & Distributions (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
 | 48 | Probability & Distributions (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 49 | Bayes' Theorem (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
