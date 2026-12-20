@@ -1788,5 +1788,48 @@
     "short_drive_id": "1xsI3MuTu2I_u4ShnQLDjKFxAbyAuzkE4",
     "thumb_drive_id": "1Y7FamIXnx4Ey0Hth7F8XZPRDq-KiwNSV",
     "note": "Short uploaded private 20 Dec 12:23 Dubai. Long video (4:18, 17.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "48": {
+    "title": "Probability & Distributions (From Scratch in NumPy)",
+    "release_at": "2026-12-20T21:50:00+04:00",
+    "drive_folder_id": "1Zz_PzkQg0zQQConvc-mODcWhdfPb_uwx",
+    "short_id": "l4e3gaeK1iY",
+    "long_id": null,
+    "long_file": "RV.AI Episode 48 - Probability and Distributions From Scratch in NumPy.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 48: Probability & Distributions (From Scratch in NumPy) | 6 Tools, No Stats Library",
+    "long_description": "Six probability tools written from scratch in NumPy, with the real output of every line. 10,000 dice rolls with bincount (each face about 0.167, mean 3.504), the binomial formula C(n, k) p^k (1 - p)^(n - k) (sums to 1, mean 5), the normal density and its area by adding height x width (1.0 in total, 0.6827 within one sigma), the Box-Muller transform that turns flat random numbers into normal ones (100,000 samples: mean 0.004, std 1.0), mean / variance / standard deviation by hand (5, 4, 2), and a categorical sampler from softmax, cumsum and searchsorted (10,000 picks: 0.6545, 0.2438, 0.1017 vs 0.659, 0.242, 0.099). Episode 48 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes and all the code: https://docr247.github.io/rv-ai/episodes/ep-048/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/l4e3gaeK1iY\n\nChapters\n0:00 Six probability tools, built from scratch\n0:14 Welcome to Episode 48\n0:21 Dice: an empirical distribution with bincount\n0:47 The binomial formula, checked\n1:17 The normal density and its area\n1:43 Box-Muller: flat numbers to a bell curve\n2:11 Mean, variance and standard deviation\n2:31 Softmax + cumsum + searchsorted: a categorical sampler\n3:06 Quick quiz\n3:42 Recap\n4:04 Next episode: Bayes' Theorem (Theory)\n\n#AI #Python #NumPy #Probability #RVAI",
+    "long_tags": [
+      "AI",
+      "NumPy",
+      "Python",
+      "probability from scratch",
+      "normal distribution",
+      "binomial distribution",
+      "Box-Muller",
+      "softmax",
+      "random sampling",
+      "variance",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Flat random numbers to a perfect bell curve in 3 lines of NumPy #Shorts",
+    "short_description": "Uniform random numbers are flat: every value from 0 to 1 is equally likely. The Box-Muller transform turns them into a normal bell curve in three lines of NumPy: r = sqrt(-2 log u1), then r cos(2 pi u2) and r sin(2 pi u2). 100,000 samples: mean 0.004, standard deviation 1.0, 68.3% within one standard deviation. Full breakdown in RV.AI Episode 48: Probability & Distributions (From Scratch in NumPy).\n\nFree notes for this episode: https://docr247.github.io/rv-ai/episodes/ep-048/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Python #NumPy #Probability #RVAI",
+    "short_tags": [
+      "Box-Muller",
+      "normal distribution",
+      "bell curve",
+      "NumPy",
+      "Python",
+      "random numbers",
+      "probability from scratch",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_drive_id": "1_Vy8kJZsWVam2VpghB7x-PHPlAJzVtjD",
+    "thumb_drive_id": "1Kah1RrVpEj2I6HlUeWsGLxzLhtABHoWK",
+    "note": "Short uploaded private 20 Dec 12:28 Dubai. Long video (4:15, 10.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }

@@ -45,7 +45,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 45 | [Convexity, Minima & Saddle Points (Simulation)](../episodes/ep-045.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 46 | [Probability & Distributions (Theory)](../episodes/ep-046.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 47 | [Probability & Distributions (Simulation)](../episodes/ep-047.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
-| 48 | Probability & Distributions (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 48 | [Probability & Distributions (From Scratch in NumPy)](../episodes/ep-048.md) | :material-language-python: From Scratch | Notes ready |
 | 49 | Bayes' Theorem (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 50 | Bayes' Theorem (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 51 | Bayes' Theorem (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
