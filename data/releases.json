@@ -1887,7 +1887,7 @@
     "short_id": "zR8O9z-yIEQ",
     "long_id": null,
     "long_file": "RV.AI Episode 50 - Bayes Theorem Maths by Hand.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 50: Bayes' Theorem (Maths by Hand) | 4 Problems, One Table",
     "long_description": "Bayes' theorem worked by hand with one method, the Bayes table (prior, likelihood, prior x likelihood, divide by the total). Four problems, every step shown: a faulty factory (machine B made the defective part with probability 0.020 / 0.032 = 62.5%, checked with 1,000 parts), a spam word ('free': 0.120 / 0.132 = 91% spam), a positive medical test (0.019 / 0.117 = 16%, checked with the odds form: 2:98 x 9.5 = 19:98), and a mystery coin updated flip by flip (2/3, 4/5, 8/9 after three heads, and zero after one tails). Episode 50 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-050/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/zR8O9z-yIEQ\n\nChapters\n0:00 Three heads: fair coin or trick coin?\n0:10 Welcome to Episode 50\n0:15 The Bayes table: 4 steps\n0:42 Example 1: the faulty factory (62.5%)\n1:20 Check it with 1,000 parts\n1:39 Example 2: the spam word (91%)\n2:04 Example 3: a positive test (16%)\n2:36 Shortcut: the odds form\n3:02 Example 4: the mystery coin, flip by flip\n3:33 One tails changes everything\n3:48 Quick quiz\n4:24 Recap\n4:39 Next episode: Bayes' Theorem (From Scratch in NumPy)\n\n#AI #MachineLearning #Probability #BayesTheorem #RVAI",
     "long_tags": [
@@ -1918,7 +1918,9 @@
     ],
     "short_drive_id": "1TRCXOexFtCtZePZa9ZWQbirClfEC4WQM",
     "thumb_drive_id": "1yroyHWwkI4_GQhrot8dftu5Hz0im_eif",
-    "note": "Short uploaded private 21 Dec 12:25 Dubai. Long video (4:51, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 21 Dec 12:25 Dubai. Long video (4:51, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "18106304351455044",
+    "instagram_url": "https://www.instagram.com/reel/DhNvB7juzhx/"
   },
   "51": {
     "title": "Bayes' Theorem (From Scratch in NumPy)",
