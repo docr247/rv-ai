@@ -1929,7 +1929,7 @@
     "short_id": "HYR3xLhLMSg",
     "long_id": null,
     "long_file": "RV.AI Episode 51 - Bayes Theorem From Scratch in NumPy.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 51: Bayes' Theorem (From Scratch in NumPy) | 1 Million Patients, Checked",
     "long_description": "Bayes' theorem from scratch in NumPy, with the real output of every line. A four-line bayes() function (prior x likelihood, divided by the sum: 1 in 1,000 sick + a 99% test gives 0.0902), many hypotheses as longer arrays (three machines: 0.208, 0.375, 0.417), sequential updates in a loop (9%, 90.75%, 99.9%), a million simulated patients that check the formula (0.0922 vs 0.0902), a grid of hypotheses that learns a coin's bias (7 heads in 10: peak 0.7, mean 0.667), more data narrowing the posterior (sd 0.131 to 0.045), and the log trick that stops 10,000 flips underflowing to 0.0. Episode 51 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-051/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/HYR3xLhLMSg\n\nChapters\n0:00 A million patients in NumPy\n0:09 Welcome to Episode 51\n0:15 bayes() in four lines\n0:47 Many hypotheses: just longer arrays\n1:14 Sequential updates in a loop\n1:34 Check it: simulate a million patients\n2:10 A grid of hypotheses: learning a coin's bias\n2:43 More data, narrower posterior\n3:11 Gotcha: underflow, and the log trick\n3:35 Quick quiz\n4:04 Recap\n4:22 Next episode: Expectation, Variance & Covariance (Maths by Hand)\n\n#AI #Python #NumPy #BayesTheorem #RVAI",
     "long_tags": [
@@ -1963,6 +1963,8 @@
     ],
     "short_drive_id": "18-j7-d46bIKUDVBlv9E4Vj-ZthRLIBu_",
     "thumb_drive_id": "1H0Y1KLV-NYmGLOJwYw0klxa4dvt141iv",
-    "note": "Short uploaded private 21 Dec 12:29 Dubai. Long video (4:31, 10.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 21 Dec 12:29 Dubai. Long video (4:31, 10.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "18102880823655250",
+    "instagram_url": "https://www.instagram.com/reel/DhODsephaZ-/"
   }
 }
