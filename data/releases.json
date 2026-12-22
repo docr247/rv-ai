@@ -1966,5 +1966,48 @@
     "note": "Short uploaded private 21 Dec 12:29 Dubai. Long video (4:31, 10.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
     "instagram_id": "18102880823655250",
     "instagram_url": "https://www.instagram.com/reel/DhODsephaZ-/"
+  },
+  "52": {
+    "title": "Expectation, Variance & Covariance (Maths by Hand)",
+    "release_at": "2026-12-22T15:50:00+04:00",
+    "drive_folder_id": "16WrZFFNZIh5sSa3cSyc54R7AaXAAQWkC",
+    "short_id": "anv3T_dljW0",
+    "long_id": null,
+    "long_file": "RV.AI Episode 52 - Expectation Variance and Covariance Maths by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 52: Expectation, Variance & Covariance (Maths by Hand) | Same Average, Different Risk",
+    "long_description": "Expectation, variance and covariance worked by hand with small numbers, every step shown. Two games with the same $5 average (variance 0 vs 25), a fair die's expectation (21/6 = 3.5), the value of a ticket (+$0.40), variance two ways (0.49 from the definition and from E[X²] - (E[X])² = 4.9 - 4.41), the rules for aX + b (mean 7.2, variance 1.96), covariance from four data points (+2.0 and -2.5), correlation (0.99 and exactly -1) and the covariance matrix, with Var(X + Y) = 8.5 checked directly. Episode 52 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-052/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/anv3T_dljW0\n\nChapters\n0:00 Two games, same average, different risk\n0:12 Welcome to Episode 52\n0:19 Expectation: the balance point (a die = 3.5)\n0:43 Worked example: the value of a ticket\n1:02 Variance: step 1, the mean\n1:23 Variance: step 2, squared distances (0.49)\n1:56 The shortcut: E[X²] − (E[X])²\n2:14 Back to the two games: variance 0 vs 25\n2:36 Rules for aX + b\n2:58 Covariance: do two things move together?\n3:20 Covariance by hand: +2.0\n3:38 Negative covariance: −2.5\n4:06 Correlation: 0.99 and −1\n4:36 The covariance matrix and Var(X + Y)\n4:57 Quick quiz\n5:16 Recap\n5:31 Next episode: From Scratch in NumPy\n\n#AI #MachineLearning #Probability #Statistics #RVAI",
+    "long_tags": [
+      "AI",
+      "expectation",
+      "expected value",
+      "variance",
+      "covariance",
+      "correlation",
+      "covariance matrix",
+      "standard deviation",
+      "probability",
+      "statistics by hand",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Two games, same average payout. One is way riskier #Shorts",
+    "short_description": "Game A always pays $5. Game B flips a coin: $0 or $10. Both average $5, so how do you measure the risk? Variance: Var = E[X²] - (E[X])². Game A: 25 - 25 = 0, no risk. Game B: half of 100 is 50, 50 - 25 = 25, so it swings $5 either way (standard deviation $5). Full breakdown in RV.AI Episode 52: Expectation, Variance & Covariance (Maths by Hand).\n\nFree notes with every step: https://docr247.github.io/rv-ai/episodes/ep-052/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Maths #Probability #Variance #RVAI",
+    "short_tags": [
+      "variance",
+      "expected value",
+      "expectation",
+      "standard deviation",
+      "probability",
+      "risk",
+      "maths by hand",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_drive_id": "17V8cBbxttNVxxk1PgOEfb46TsySjNp2O",
+    "thumb_drive_id": "1hzknSyGONGcI7YoKp6U32xJAiH_byYsl",
+    "note": "Short uploaded private 22 Dec 12:15 Dubai. Long video (5:43, 12.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
