@@ -2019,7 +2019,7 @@
     "short_id": "ohTDShwUcoo",
     "long_id": null,
     "long_file": "RV.AI Episode 53 - Expectation Variance and Covariance From Scratch in NumPy.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 53: Expectation, Variance & Covariance (From Scratch in NumPy) | The np.cov Trap",
     "long_description": "Expectation, variance and covariance written from scratch in NumPy, with the real output of every line. A die's expectation and variance in one line each (3.5 and 2.9167 = 35/12), 100,000 simulated rolls (mean 3.498), var() and cov() from scratch (4.0 and 2.0, matching NumPy and Episode 52), the gotcha: np.var divides by n but np.cov by n - 1 (1.25 vs 1.6667; fix with ddof or bias), the whole covariance matrix as Xc.T @ Xc / n, the correlation matrix (0.9923, matching np.corrcoef), 1,000 points measured against theory (1.947 vs 2, 0.889 vs 0.894), and why zero covariance is not independence (v = u squared: cov 0.0003). Episode 53 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes and all the code: https://docr247.github.io/rv-ai/episodes/ep-053/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/ohTDShwUcoo\n\nChapters\n0:00 np.var says 1.25, np.cov says 1.667\n0:14 Welcome to Episode 53\n0:22 Expectation and variance of a die in one line\n0:45 Check it: 100,000 simulated dice\n1:04 var() from scratch\n1:22 cov() from scratch\n1:39 The gotcha: n vs n − 1 (ddof and bias)\n2:10 The covariance matrix: Xc.T @ Xc / n\n2:29 The correlation matrix\n2:46 1,000 points: measured vs theory\n3:13 Gotcha 2: zero covariance is not independence\n3:34 Quick quiz\n3:59 Recap\n4:15 Next episode: The Gaussian Distribution (Theory)\n\n#AI #Python #NumPy #Statistics #RVAI",
     "long_tags": [
@@ -2055,7 +2055,9 @@
     ],
     "short_drive_id": "1orN4sCQ5Zprn0Kp4_6Z0y5Hpl4XIGIzl",
     "thumb_drive_id": "1-XM5gbN4Qig9iAt4taAAbYiydeOeHhI8",
-    "note": "Short uploaded private 22 Dec 12:21 Dubai. Long video (4:25, 10.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 22 Dec 12:21 Dubai. Long video (4:25, 10.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "18114682790213433",
+    "instagram_url": "https://www.instagram.com/reel/DhQT38bSZhs/"
   },
   "54": {
     "title": "The Gaussian Distribution (Theory)",
