@@ -2054,5 +2054,48 @@
     "short_drive_id": "1orN4sCQ5Zprn0Kp4_6Z0y5Hpl4XIGIzl",
     "thumb_drive_id": "1-XM5gbN4Qig9iAt4taAAbYiydeOeHhI8",
     "note": "Short uploaded private 22 Dec 12:21 Dubai. Long video (4:25, 10.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "54": {
+    "title": "The Gaussian Distribution (Theory)",
+    "release_at": "2026-12-22T21:50:00+04:00",
+    "drive_folder_id": "1GijVsvtlC8qN92IDeCadQlWmehK9VpAB",
+    "short_id": "01_skDooYqI",
+    "long_id": null,
+    "long_file": "RV.AI Episode 54 - The Gaussian Distribution Theory.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 54: The Gaussian Distribution (Theory) | Why the Bell Curve Is Everywhere",
+    "long_description": "Why the bell curve shows up everywhere: heights, exam scores, sensor noise and a neural network's starting weights. Add up dice (flat, then a triangle, then a smooth bell centred on 35 for ten dice), the central limit theorem (many small independent pushes, added up), the two knobs mu and sigma, the formula piece by piece (peak 1/sqrt(2 pi) = 0.399), the 68-95-99.7 rule, z-scores (85 with mean 70 and SD 10 is z = 1.5, about the top 6.7%), de Moivre (1733) and Gauss (1809), where Gaussians live inside AI, and when the bell curve is the wrong model. Episode 54 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-054/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/01_skDooYqI\n\nChapters\n0:00 One curve keeps showing up\n0:11 Welcome to Episode 54\n0:17 Add up dice: flat, triangle, bell\n0:42 Why: the central limit theorem\n1:02 Two knobs: μ and σ\n1:17 The formula, piece by piece\n1:39 The 68-95-99.7 rule\n2:00 z-scores: top 6.7% with z = 1.5\n2:21 History: de Moivre (1733) and Gauss (1809)\n2:39 Where Gaussians live inside AI\n3:05 Myth: everything is a bell curve\n3:20 Quick quiz\n3:47 Recap\n4:05 Next episode: The Gaussian Distribution (Maths by Hand)\n\n#AI #MachineLearning #Probability #Statistics #RVAI",
+    "long_tags": [
+      "AI",
+      "Gaussian distribution",
+      "normal distribution",
+      "bell curve",
+      "central limit theorem",
+      "68-95-99.7 rule",
+      "z-score",
+      "standard deviation",
+      "probability",
+      "statistics",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Add up 10 dice and a bell curve appears out of nowhere #Shorts",
+    "short_description": "One die is flat: every number is equally likely. Add two dice and 7 becomes the most common total: a triangle. Three dice, five, ten... and a bell curve appears (mean 35, standard deviation about 5.4). Nobody put it there. That's the central limit theorem: add up lots of small random things and you get a Gaussian. It's why heights, exam scores and sensor noise all look like this. Full breakdown in RV.AI Episode 54: The Gaussian Distribution (Theory).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-054/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Maths #Probability #BellCurve #RVAI",
+    "short_tags": [
+      "Gaussian distribution",
+      "normal distribution",
+      "bell curve",
+      "central limit theorem",
+      "dice",
+      "probability",
+      "statistics",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_drive_id": "1ywQAwdzV5eTJbBzwAASUTN0ptIPw71yV",
+    "thumb_drive_id": "1g6CvHojPnRX44P2BBKkjREY-d2RMe7-H",
+    "note": "Short uploaded private 22 Dec 12:29 Dubai. Long video (4:16, 11.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
