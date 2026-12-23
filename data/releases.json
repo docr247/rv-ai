@@ -2194,5 +2194,52 @@
     "short_drive_id": "1dpzx4Z-LHIPg6s1R9mnCcyMykz2Pvqi2",
     "thumb_drive_id": "1qSEXCFhxesV69twn0-bc9y6sntWY0jZS",
     "note": "Short uploaded private 23 Dec 12:21 Dubai. Long video (4:25, 14.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "57": {
+    "title": "MLE & MAP (Theory)",
+    "release_at": "2026-12-23T21:50:00+04:00",
+    "drive_folder_id": "17pBH00LWJZ_ZlScUo1QXKw-kgZFYPpA_",
+    "short_id": "vPKRj3BzBEU",
+    "long_id": null,
+    "long_file": "RV.AI Episode 57 - MLE and MAP Theory.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 57: MLE & MAP (Theory) | 3 Heads in a Row = Always Heads?",
+    "long_description": "Three heads in three flips, and maximum likelihood says the coin lands heads 100% of the time. Why? Probability vs likelihood, MLE for a coin (7 heads in 10 gives p = 0.7), the log-likelihood (why 0.5^1100 underflows to 0), MLE for a Gaussian, why minimising MSE and cross-entropy is MLE in disguise, and MAP: multiply in a prior and 3 heads in 3 gives 7/11 = 0.64 instead of 1. Plus why the prior fades with more data, and why weight decay is MAP with a Gaussian prior. Episode 57 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-057/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/vPKRj3BzBEU\n\nChapters\n0:00 3 heads = 100% heads?\n0:12 Welcome to Episode 57\n0:16 Probability vs likelihood\n0:39 MLE for a coin: 7 heads in 10\n1:10 Why we use the log-likelihood\n1:35 MLE for a Gaussian: the sample mean\n2:01 You've been doing MLE all along (MSE, cross-entropy)\n2:26 The problem: too little data\n2:42 MAP: likelihood × prior\n3:10 More data: the prior fades\n3:36 MAP inside neural networks: L2 and L1\n3:59 Myth: MAP is the full Bayesian answer\n4:15 Quick quiz\n4:37 Recap\n4:52 Next episode: MLE & MAP (Maths by Hand)\n\n#AI #MachineLearning #Statistics #Bayesian #RVAI",
+    "long_tags": [
+      "AI",
+      "maximum likelihood",
+      "MLE",
+      "MAP",
+      "maximum a posteriori",
+      "likelihood",
+      "log-likelihood",
+      "prior",
+      "Bayes",
+      "regularisation",
+      "weight decay",
+      "overfitting",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "3 heads in 3 flips. Maximum likelihood says: ALWAYS heads. The fix #Shorts",
+    "short_description": "Flip a coin three times: heads, heads, heads. Maximum likelihood (MLE), the idea behind most AI training, now says the coin lands heads 100% of the time, because the likelihood p³ is biggest at p = 1. The fix is MAP: multiply in a prior (most coins are roughly fair), take the peak, and you get 7/11, about 64%. Full breakdown in RV.AI Episode 57: MLE & MAP (Theory).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-057/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Maths #Statistics #MachineLearning #RVAI",
+    "short_tags": [
+      "maximum likelihood",
+      "MLE",
+      "MAP",
+      "maximum a posteriori",
+      "prior",
+      "Bayesian",
+      "overfitting",
+      "coin flip",
+      "statistics",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_drive_id": "16Om_NPkqqCR4Nhx4WQ9pHf-N7Bq-JjXs",
+    "thumb_drive_id": "1R9YBn0JLoCSyuh8pX1ZDUf04BEetpndO",
+    "note": "Short uploaded private 23 Dec 12:26 Dubai. Long video (5:02, 14.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
