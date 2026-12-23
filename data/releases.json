@@ -2157,7 +2157,7 @@
     "short_id": "3ZzpQezidYY",
     "long_id": null,
     "long_file": "RV.AI Episode 56 - The Gaussian Distribution Simulation.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 56: The Gaussian Distribution (Simulation) | Watch the Bell Curve Appear",
     "long_description": "Stop trusting the formulas and watch the Gaussian happen: histograms of 10 to 10,000 samples turning into the bell curve, mu and sigma turned live, the 68-95-99.7 rule checked by counting (6,822 / 9,537 / 9,974 of 10,000), the central limit theorem turning lopsided exponential data into a bell, 2-D Gaussians and the covariance matrix, the standard error sigma/sqrt(n), a 3-sigma anomaly detector for a sensor, and the Cauchy distribution, where averaging never settles. Episode 56 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-056/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/3ZzpQezidYY\n\nChapters\n0:00 10,000 random numbers make a bell\n0:11 Welcome to Episode 56\n0:15 Sampling: 10 to 10,000 samples\n0:44 Turning the knobs: μ and σ live\n1:03 68-95-99.7, checked by counting\n1:34 The central limit theorem, live\n2:04 Gaussians in 2-D: the covariance matrix\n2:29 Standard error: σ / √n\n2:47 A 3σ anomaly detector\n3:12 When the bell breaks: Cauchy\n3:34 Quick quiz\n3:59 Recap\n4:15 Next episode: MLE & MAP (Theory)\n\n#AI #MachineLearning #Statistics #Simulation #RVAI",
     "long_tags": [
@@ -2195,7 +2195,9 @@
     ],
     "short_drive_id": "1dpzx4Z-LHIPg6s1R9mnCcyMykz2Pvqi2",
     "thumb_drive_id": "1qSEXCFhxesV69twn0-bc9y6sntWY0jZS",
-    "note": "Short uploaded private 23 Dec 12:21 Dubai. Long video (4:25, 14.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 23 Dec 12:21 Dubai. Long video (4:25, 14.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "instagram_id": "17959292670342368",
+    "instagram_url": "https://www.instagram.com/reel/DhS4sLmw7Q7/"
   },
   "57": {
     "title": "MLE & MAP (Theory)",
