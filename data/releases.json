@@ -2103,5 +2103,49 @@
     "note": "Short uploaded private 22 Dec 12:29 Dubai. Long video (4:16, 11.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
     "instagram_id": "17925301710495716",
     "instagram_url": "https://www.instagram.com/reel/DhQofbVBvqG/"
+  },
+  "55": {
+    "title": "The Gaussian Distribution (Maths by Hand)",
+    "release_at": "2026-12-23T15:50:00+04:00",
+    "drive_folder_id": "1XVU2y6B0NE7ycq9dioHAxiU2CWKwoWAi",
+    "short_id": "u6LXgVV3WY0",
+    "long_id": null,
+    "long_file": "RV.AI Episode 55 - The Gaussian Distribution Maths by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 55: The Gaussian Distribution (Maths by Hand) | Who Beat Your 85?",
+    "long_description": "Mean 70, standard deviation 10, and you scored 85: how many people beat you? Work it out with a pencil: the Gaussian formula piece by piece, heights by hand (0.399, 0.242, 0.054), density vs probability, z-scores, the z-table (top 6.7%, between 60 and 85 is 77.5%), working backwards (top 10% needs 82.8), fitting mu and sigma to data (mean 5, sigma 2), and why independent noise of 3 and 4 adds up to 5, not 7. Episode 55 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-055/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/u6LXgVV3WY0\n\nChapters\n0:00 You scored 85: how many beat you?\n0:11 Welcome to Episode 55\n0:15 The formula, piece by piece\n0:35 Evaluating it by hand: 0.399, 0.242, 0.054\n1:11 Height at 80 = 0.0242 (density, not probability)\n1:36 z-scores: 85 becomes z = 1.5\n1:57 The z-table: top 6.7%\n2:24 Between 60 and 85: 77.5%\n2:55 Backwards: top 10% needs 82.8\n3:18 Fitting μ and σ to data by hand\n3:48 Adding noise: 3 and 4 make 5\n4:09 Quick quiz\n4:43 Recap: the toolkit\n4:57 Next episode: The Gaussian Distribution (Simulation)\n\n#AI #MachineLearning #Statistics #Probability #RVAI",
+    "long_tags": [
+      "AI",
+      "Gaussian distribution",
+      "normal distribution",
+      "bell curve",
+      "z-score",
+      "z table",
+      "standard deviation",
+      "variance",
+      "probability",
+      "statistics",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "You scored 85. Average 70, spread 10. How many beat you? One formula #Shorts",
+    "short_description": "You scored 85. The class average is 70 and the spread (standard deviation) is 10. How many people beat you? One formula: z = (x − μ) / σ = (85 − 70) / 10 = 1.5. A z-table says 0.9332 of scores are below z = 1.5, so 1 − 0.9332 = 0.067: about 7 people in 100 beat you. Full breakdown in RV.AI Episode 55: The Gaussian Distribution (Maths by Hand).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-055/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Maths #Statistics #BellCurve #RVAI",
+    "short_tags": [
+      "Gaussian distribution",
+      "normal distribution",
+      "z-score",
+      "z table",
+      "bell curve",
+      "standard deviation",
+      "statistics",
+      "probability",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_drive_id": "17hDq-8RLypTyYX-y1MVnCRF2pG0ZlJOb",
+    "thumb_drive_id": "1_I46OSs27CpqRwfJofZPrDif4tUHGYh-",
+    "note": "Short uploaded private 23 Dec 12:13 Dubai. Long video (5:07, 11.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
