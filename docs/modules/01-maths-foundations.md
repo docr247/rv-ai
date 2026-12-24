@@ -56,7 +56,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 56 | [The Gaussian Distribution (Simulation)](../episodes/ep-056.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 57 | [MLE & MAP (Theory)](../episodes/ep-057.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 58 | [MLE & MAP (Maths by Hand)](../episodes/ep-058.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 59 | MLE & MAP (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 59 | [MLE & MAP (From Scratch in NumPy)](../episodes/ep-059.md) | :material-language-python: From Scratch | Notes ready |
 | 60 | Entropy, Cross-Entropy & KL Divergence (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 61 | Entropy, Cross-Entropy & KL Divergence (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 62 | Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
