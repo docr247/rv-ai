@@ -2247,5 +2247,53 @@
     "note": "Short uploaded private 23 Dec 12:26 Dubai. Long video (5:02, 14.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
     "instagram_id": "17973562398227382",
     "instagram_url": "https://www.instagram.com/reel/DhTNR_HS8O-/"
+  },
+  "58": {
+    "title": "MLE & MAP (Maths by Hand)",
+    "release_at": "2026-12-24T15:50:00+04:00",
+    "drive_folder_id": "1ZfmthGSQdyIWEZ-IUvhxwutIEpMYt4ye",
+    "short_id": "YeLasGZLL5Y",
+    "long_id": null,
+    "long_file": "RV.AI Episode 58 - MLE and MAP Maths by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 58: MLE & MAP (Maths by Hand) | Prove p = 0.7 With a Pencil",
+    "long_description": "Seven heads in ten flips, and everyone guesses 0.7. Prove it with pencil and paper. The five-step recipe for any maximum likelihood estimate: write the likelihood p⁷(1 − p)³, take the log, differentiate (7/p − 3/(1 − p)), set the slope to zero (p = 0.7) and check it's a peak (second derivative −47.6). Then the Gaussian (readings 2, 4, 9 give μ = 5 and σ² = 26/3), MAP with a fair-coin prior ((h + 4)/(n + 8): 3 heads in 3 gives 7/11, not 1) and the formula behind weight decay, μ = Σx/(n + λ). Episode 58 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes (all the working): https://docr247.github.io/rv-ai/episodes/ep-058/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/YeLasGZLL5Y\n\nChapters\n0:00 7 heads in 10: prove p = 0.7\n0:10 Welcome to Episode 58\n0:13 The five-step recipe\n0:24 Step 1: the likelihood p⁷(1 − p)³\n0:47 Step 2: take the log\n1:04 Step 3: differentiate\n1:27 Step 4: slope = 0, so p = 0.7\n1:48 Step 5: peak or valley?\n2:07 In general: heads / flips\n2:29 A Gaussian: readings 2, 4, 9\n2:48 μ = the mean, σ² = 26/3\n3:12 MAP: likelihood × prior\n3:43 Gaussian prior = weight decay\n4:13 Quick quiz\n4:38 Cheat sheet\n4:54 Next episode: MLE & MAP in NumPy\n\n#AI #Maths #Statistics #MachineLearning #RVAI",
+    "long_tags": [
+      "AI",
+      "maximum likelihood",
+      "MLE",
+      "MLE by hand",
+      "MAP",
+      "maximum a posteriori",
+      "log-likelihood",
+      "likelihood",
+      "derivative",
+      "prior",
+      "weight decay",
+      "regularisation",
+      "maths by hand",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "7 heads in 10 flips. Prove the best guess is 0.7 in 30 seconds #Shorts",
+    "short_description": "7 heads in 10 coin flips: why is the best guess for the chance of heads exactly 0.7? Prove it with a pencil. Likelihood L = p⁷(1 − p)³. Take the log: 7 ln p + 3 ln(1 − p). Differentiate and set it to zero: 7/p = 3/(1 − p). Cross-multiply: 7 − 7p = 3p, so p = 0.7. That's maximum likelihood (MLE), the idea behind training almost every AI model. Full breakdown in RV.AI Episode 58: MLE & MAP (Maths by Hand).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-058/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Maths #Statistics #MachineLearning #RVAI",
+    "short_tags": [
+      "maximum likelihood",
+      "MLE",
+      "MLE by hand",
+      "log-likelihood",
+      "derivative",
+      "coin flip",
+      "statistics",
+      "maths by hand",
+      "machine learning maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1pI9YwNGNyrou6BY6sQ5h6YcGcBsrIwjl",
+    "thumb_drive_id": "1Q5FEDzfcv6QFXSy02LgOacp25OVpTuHf",
+    "note": "Short uploaded private 24 Dec 12:12 Dubai. Long video (5:07, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
