@@ -2344,5 +2344,51 @@
     "short_drive_id": "1Cq4glJS0d6Sj6SCHMuvdoi2GNSZa_h2q",
     "thumb_drive_id": "1_ce9rG8qk9JQGknSaNOn6xERlJH2Y7GE",
     "note": "Short uploaded private 24 Dec 12:21 Dubai. Long video (4:26, 9.8 MB; Drive connector refused it) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "60": {
+    "title": "Entropy, Cross-Entropy & KL Divergence (Theory)",
+    "release_at": "2026-12-24T21:50:00+04:00",
+    "drive_folder_id": "1tlkzvmZfmjGj80Dhewm7mS-Reoe_mJei",
+    "short_id": "dSypG6Q4tH0",
+    "long_id": null,
+    "long_file": "RV.AI Episode 60 - Entropy Cross-Entropy and KL Divergence.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 60: Entropy, Cross-Entropy & KL Divergence (Theory) | Your AI's Loss Is Surprise",
+    "long_description": "90% sure and right: loss 0.105. 99% sure and wrong: loss 4.6, about 44 times worse. Why? Because a classifier's loss is measured in surprise. Build the intuition step by step: surprise (−log₂ p: a coin flip is 1 bit, a 1-in-1,024 chance is 10 bits), why the log makes surprises add, entropy as average surprise (fair coin 1 bit, 90/10 coin 0.47 bits), entropy as yes/no questions and the limit for compression (Shannon, 1948), cross-entropy when you believe the wrong model (1 bit vs 0.72), KL divergence as the extra cost (0.278 bits) and why it is not a distance, the cross-entropy loss −ln q(correct class), and why minimising it is maximum likelihood. Episode 60 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-060/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/dSypG6Q4tH0\n\nChapters\n0:00 99% sure and wrong: 44x worse\n0:16 Welcome to Episode 60\n0:19 Surprise: −log₂ p\n0:39 Why a log? Surprises add up\n0:55 Entropy: average surprise\n1:15 Entropy as yes/no questions\n1:34 Entropy and compression (Shannon, 1948)\n1:56 Cross-entropy: the wrong model\n2:15 KL divergence: the extra cost\n2:37 Myth: KL is a distance\n2:53 Cross-entropy loss in a classifier\n3:23 Cross-entropy = maximum likelihood\n3:40 Where KL shows up in AI\n4:00 Quick quiz\n4:23 The one picture\n4:39 Next episode: Entropy & KL by hand\n\n#AI #MachineLearning #InformationTheory #DeepLearning #RVAI",
+    "long_tags": [
+      "AI",
+      "entropy",
+      "cross-entropy",
+      "cross-entropy loss",
+      "KL divergence",
+      "Kullback-Leibler divergence",
+      "information theory",
+      "Shannon entropy",
+      "bits",
+      "log loss",
+      "maximum likelihood",
+      "classification",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "99% sure, and wrong: why AI gets punished 44x harder #Shorts",
+    "short_description": "This AI is 99% sure the photo is a dog. It's a cat. Its loss is minus the log of the probability it gave the right answer: 90% on cat gives a loss of 0.1, fifty-fifty gives 0.7, but 1% on cat gives 4.6, about 44 times worse. That loss is cross-entropy: it measures surprise, and being confidently wrong is the biggest surprise of all. Full breakdown in RV.AI Episode 60: Entropy, Cross-Entropy & KL Divergence (Theory).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-060/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #MachineLearning #DeepLearning #RVAI",
+    "short_tags": [
+      "cross-entropy",
+      "cross-entropy loss",
+      "entropy",
+      "log loss",
+      "classification",
+      "deep learning",
+      "machine learning",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1YE8QY6zAidPTRjJK2oobomRLG7lpn723",
+    "thumb_drive_id": "126bgM0QX42OXX9bWvJ9cRM6nztDyhTFG",
+    "note": "Short uploaded private 24 Dec 12:27 Dubai. Long video (4:48, 11.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
