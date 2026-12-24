@@ -31,9 +31,9 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 31 | [Derivatives & Partial Derivatives (Theory)](../episodes/ep-031.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 32 | [Derivatives & Partial Derivatives (Maths by Hand)](../episodes/ep-032.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 33 | [Gradients (Theory)](../episodes/ep-033.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 34 | [Gradients (Maths by Hand)](../episodes/ep-034.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 35 | [Gradients (Simulation)](../episodes/ep-035.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
-| 36 | [The Chain Rule (Theory)](../episodes/ep-036.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
+| 34 | [Gradients (Maths by Hand)](../episodes/ep-034.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=_F1B45I5zuQ) |
+| 35 | [Gradients (Simulation)](../episodes/ep-035.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=ty15hzCLNF0) |
+| 36 | [The Chain Rule (Theory)](../episodes/ep-036.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=RnxGUFYXlHI) |
 | 37 | [The Chain Rule (Maths by Hand)](../episodes/ep-037.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 38 | [Computational Graphs & Autodiff (Theory)](../episodes/ep-038.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 39 | [Computational Graphs & Autodiff (Maths by Hand)](../episodes/ep-039.md) | :material-pencil-outline: Maths by Hand | Notes ready |
@@ -52,12 +52,12 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 52 | [Expectation, Variance & Covariance (Maths by Hand)](../episodes/ep-052.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 53 | [Expectation, Variance & Covariance (From Scratch in NumPy)](../episodes/ep-053.md) | :material-language-python: From Scratch | Notes ready |
 | 54 | [The Gaussian Distribution (Theory)](../episodes/ep-054.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 55 | [The Gaussian Distribution (Maths by Hand)](../episodes/ep-055.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 56 | [The Gaussian Distribution (Simulation)](../episodes/ep-056.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
-| 57 | [MLE & MAP (Theory)](../episodes/ep-057.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 58 | [MLE & MAP (Maths by Hand)](../episodes/ep-058.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 59 | [MLE & MAP (From Scratch in NumPy)](../episodes/ep-059.md) | :material-language-python: From Scratch | Notes ready |
-| 60 | [Entropy, Cross-Entropy & KL Divergence (Theory)](../episodes/ep-060.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
+| 55 | [The Gaussian Distribution (Maths by Hand)](../episodes/ep-055.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=tx9QUCzAfG8) |
+| 56 | [The Gaussian Distribution (Simulation)](../episodes/ep-056.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=92PGOY5Cdn8) |
+| 57 | [MLE & MAP (Theory)](../episodes/ep-057.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=nlYtVQTWavs) |
+| 58 | [MLE & MAP (Maths by Hand)](../episodes/ep-058.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=n64hOmxNCks) |
+| 59 | [MLE & MAP (From Scratch in NumPy)](../episodes/ep-059.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=W0mqRevzRgo) |
+| 60 | [Entropy, Cross-Entropy & KL Divergence (Theory)](../episodes/ep-060.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=hYEKnMX6NOk) |
 | 61 | Entropy, Cross-Entropy & KL Divergence (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 62 | Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 63 | Monte Carlo Sampling (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
