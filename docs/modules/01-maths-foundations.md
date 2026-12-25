@@ -28,30 +28,30 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 28 | [Tensors & Broadcasting (Theory)](../episodes/ep-028.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=ibfoHk_hkC0) |
 | 29 | [Tensors & Broadcasting (From Scratch in NumPy)](../episodes/ep-029.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=4nPmFpG6ScI) |
 | 30 | [Tensors & Broadcasting (In Python Libraries)](../episodes/ep-030.md) | :material-layers-triple-outline: Framework | [:material-youtube: Watch](https://www.youtube.com/watch?v=4pBhXOqB3Rs) |
-| 31 | [Derivatives & Partial Derivatives (Theory)](../episodes/ep-031.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 32 | [Derivatives & Partial Derivatives (Maths by Hand)](../episodes/ep-032.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 33 | [Gradients (Theory)](../episodes/ep-033.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
+| 31 | [Derivatives & Partial Derivatives (Theory)](../episodes/ep-031.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=gr5p6GdE4Ig) |
+| 32 | [Derivatives & Partial Derivatives (Maths by Hand)](../episodes/ep-032.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=BP-8J30h6sc) |
+| 33 | [Gradients (Theory)](../episodes/ep-033.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=xSFTN52IOnc) |
 | 34 | [Gradients (Maths by Hand)](../episodes/ep-034.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=_F1B45I5zuQ) |
 | 35 | [Gradients (Simulation)](../episodes/ep-035.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=ty15hzCLNF0) |
 | 36 | [The Chain Rule (Theory)](../episodes/ep-036.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=RnxGUFYXlHI) |
-| 37 | [The Chain Rule (Maths by Hand)](../episodes/ep-037.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 38 | [Computational Graphs & Autodiff (Theory)](../episodes/ep-038.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 39 | [Computational Graphs & Autodiff (Maths by Hand)](../episodes/ep-039.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 40 | [Computational Graphs & Autodiff (From Scratch in NumPy)](../episodes/ep-040.md) | :material-language-python: From Scratch | Notes ready |
-| 41 | [Computational Graphs & Autodiff (In Python Libraries)](../episodes/ep-041.md) | :material-layers-triple-outline: Framework | Notes ready |
-| 42 | [Jacobians & Hessians (Maths by Hand)](../episodes/ep-042.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 43 | [Jacobians & Hessians (From Scratch in NumPy)](../episodes/ep-043.md) | :material-language-python: From Scratch | Notes ready |
-| 44 | [Convexity, Minima & Saddle Points (Theory)](../episodes/ep-044.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 45 | [Convexity, Minima & Saddle Points (Simulation)](../episodes/ep-045.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
-| 46 | [Probability & Distributions (Theory)](../episodes/ep-046.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 47 | [Probability & Distributions (Simulation)](../episodes/ep-047.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
-| 48 | [Probability & Distributions (From Scratch in NumPy)](../episodes/ep-048.md) | :material-language-python: From Scratch | Notes ready |
-| 49 | [Bayes' Theorem (Theory)](../episodes/ep-049.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 50 | [Bayes' Theorem (Maths by Hand)](../episodes/ep-050.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 51 | [Bayes' Theorem (From Scratch in NumPy)](../episodes/ep-051.md) | :material-language-python: From Scratch | Notes ready |
-| 52 | [Expectation, Variance & Covariance (Maths by Hand)](../episodes/ep-052.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 53 | [Expectation, Variance & Covariance (From Scratch in NumPy)](../episodes/ep-053.md) | :material-language-python: From Scratch | Notes ready |
-| 54 | [The Gaussian Distribution (Theory)](../episodes/ep-054.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
+| 37 | [The Chain Rule (Maths by Hand)](../episodes/ep-037.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=0uixKEebRUo) |
+| 38 | [Computational Graphs & Autodiff (Theory)](../episodes/ep-038.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=7G0aY2C5PEE) |
+| 39 | [Computational Graphs & Autodiff (Maths by Hand)](../episodes/ep-039.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=Vvh2Tj9I7Bs) |
+| 40 | [Computational Graphs & Autodiff (From Scratch in NumPy)](../episodes/ep-040.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=jcKcstA4nvw) |
+| 41 | [Computational Graphs & Autodiff (In Python Libraries)](../episodes/ep-041.md) | :material-layers-triple-outline: Framework | [:material-youtube: Watch](https://www.youtube.com/watch?v=9l0bUP6EsDM) |
+| 42 | [Jacobians & Hessians (Maths by Hand)](../episodes/ep-042.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=SoqwlbtP5lo) |
+| 43 | [Jacobians & Hessians (From Scratch in NumPy)](../episodes/ep-043.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=mSwtmFGa9bM) |
+| 44 | [Convexity, Minima & Saddle Points (Theory)](../episodes/ep-044.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=o_Xb4lQ6ZO0) |
+| 45 | [Convexity, Minima & Saddle Points (Simulation)](../episodes/ep-045.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=GWzH8kEJ2c4) |
+| 46 | [Probability & Distributions (Theory)](../episodes/ep-046.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=dyAxLLf4a-o) |
+| 47 | [Probability & Distributions (Simulation)](../episodes/ep-047.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=PNqaJrl_bqM) |
+| 48 | [Probability & Distributions (From Scratch in NumPy)](../episodes/ep-048.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=Xz4-sNkx7NQ) |
+| 49 | [Bayes' Theorem (Theory)](../episodes/ep-049.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=y0rGzjLWjbw) |
+| 50 | [Bayes' Theorem (Maths by Hand)](../episodes/ep-050.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=lA66-oS2R4o) |
+| 51 | [Bayes' Theorem (From Scratch in NumPy)](../episodes/ep-051.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=465sJQQ6NAI) |
+| 52 | [Expectation, Variance & Covariance (Maths by Hand)](../episodes/ep-052.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=KSzEr8hx2ww) |
+| 53 | [Expectation, Variance & Covariance (From Scratch in NumPy)](../episodes/ep-053.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=27d7IjvxzR0) |
+| 54 | [The Gaussian Distribution (Theory)](../episodes/ep-054.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=jafQrKeWR8g) |
 | 55 | [The Gaussian Distribution (Maths by Hand)](../episodes/ep-055.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=tx9QUCzAfG8) |
 | 56 | [The Gaussian Distribution (Simulation)](../episodes/ep-056.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=92PGOY5Cdn8) |
 | 57 | [MLE & MAP (Theory)](../episodes/ep-057.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=nlYtVQTWavs) |
