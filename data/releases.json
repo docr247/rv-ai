@@ -2453,7 +2453,7 @@
     "short_id": "vPVDnL0wUQY",
     "long_id": null,
     "long_file": "RV.AI Episode 62 - Entropy Cross-Entropy and KL Divergence From Scratch in NumPy.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 62: Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy)",
     "long_description": "Behind almost every classifier is one line of NumPy. Build everything behind it from scratch: entropy() (and the zero-probability bug that returns nan), cross_entropy() and kl() (2.0, 0.25 and 0.0 bits; 0.208 vs 0.189 when you swap), a check against scipy.stats.entropy, a softmax that doesn't overflow on logits of 1000, log-softmax and the log-sum-exp trick, a batch loss with fancy indexing (0.948), a numerical gradient check of q − y (agreement to about 1e-11), and a real training loop on 150 points that takes the loss from 1.099 (= ln 3) to 0.064 and gets 96.7% right. Episode 62 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes and all the code: https://docr247.github.io/rv-ai/episodes/ep-062/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/vPVDnL0wUQY\n\nChapters\n0:00 The one line behind every classifier\n0:14 Welcome to Episode 62\n0:17 entropy() in NumPy\n0:36 Bug: zero probabilities give nan\n0:56 cross_entropy() and kl()\n1:18 Check against SciPy\n1:38 Softmax overflow and the max trick\n2:07 Log-softmax and log-sum-exp\n2:29 Batch loss with fancy indexing\n2:51 Gradient check: q − y\n3:15 The training loop\n3:37 Watch it train: 96.7% accuracy\n3:56 Sanity check: first loss = ln K\n4:16 Quick quiz\n4:39 Recap\n4:54 Next: Monte Carlo Sampling\n\n#AI #Python #NumPy #MachineLearning #RVAI",
     "long_tags": [
@@ -2491,7 +2491,9 @@
     ],
     "short_drive_id": "1ifE88XPl9-Ph0_hqIMGBxRW-w4zMOiGe",
     "thumb_drive_id": "1C14surTf7-zThj4T2Qn6QaPUmcUv9Tf1",
-    "note": "Short uploaded private 25 Dec 12:24 Dubai. Long video (5:06, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 25 Dec 12:24 Dubai. Long video (5:06, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 25 Dec 18:50 Dubai; long video still waiting for Drive.",
+    "instagram_id": "17889658536652250",
+    "instagram_url": "https://www.instagram.com/reel/DhYCNc6FEAN/"
   },
   "63": {
     "title": "Monte Carlo Sampling (Theory)",
