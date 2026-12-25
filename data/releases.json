@@ -2502,7 +2502,7 @@
     "short_id": "nzUX_fkdeP4",
     "long_id": null,
     "long_file": "RV.AI Episode 63 - Monte Carlo Sampling.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 63: Monte Carlo Sampling (Theory) | Calculate π With Random Darts",
     "long_description": "You can calculate π by throwing darts at random, without even aiming. Build the intuition for Monte Carlo sampling: darts in a square (π/4 of them land in the circle), a real run from 100 to 100,000 darts (3.000, 3.156, 3.137, 3.143), why the error shrinks like 1/√N (100× the darts for 10× the accuracy), Ulam, solitaire and the Monte Carlo casino (1946) and the first runs on ENIAC (1948), the recipe (sample, compute, average), the birthday problem by simulation (50.7%), the curse of dimensionality, why every mini-batch is a Monte Carlo estimate, and where Monte Carlo hides in chatbots, reinforcement learning and AlphaGo. Episode 63 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-063/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/nzUX_fkdeP4\n\nChapters\n0:00 Calculate π with random darts\n0:11 Welcome to Episode 63\n0:15 Darts in a square: π/4\n0:38 A real run: 100 to 100,000 darts\n0:58 Error ∝ 1/√N\n1:13 Ulam, solitaire and the casino (1946)\n1:43 The recipe: sample, compute, average\n2:06 The birthday problem by simulation\n2:24 Why not a grid? The curse of dimensionality\n2:47 Mini-batches are Monte Carlo\n3:06 Monte Carlo inside modern AI\n3:30 Myth: random means unreliable\n3:46 Quick quiz\n4:13 The one picture\n4:24 Next: Monte Carlo Sampling (Simulation)\n\n#AI #MachineLearning #MonteCarlo #Probability #RVAI",
     "long_tags": [
@@ -2539,6 +2539,8 @@
     ],
     "short_drive_id": "1qgFeDElB1G8rfsJDClAwYrUUA8NBSKav",
     "thumb_drive_id": "1TNf-ST0VTQcluX_iwu-H9wiKGguXJEze",
-    "note": "Short uploaded private 25 Dec 12:28 Dubai (two-pass re-encode to 2.5 MB). Long video (4:34, 14.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 25 Dec 12:28 Dubai (two-pass re-encode to 2.5 MB). Long video (4:34, 14.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 25 Dec 21:50 Dubai; long video still waiting for Drive.",
+    "instagram_id": "17954189166370691",
+    "instagram_url": "https://www.instagram.com/reel/DhYW4TBgWut/"
   }
 }
