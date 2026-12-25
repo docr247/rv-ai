@@ -2396,5 +2396,52 @@
     "note": "Short uploaded private 24 Dec 12:27 Dubai. Long video (4:48, 11.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Long video uploaded private from Drive 24 Dec 21:59 Dubai (hYEKnMX6NOk). Released public 24 Dec 21:51 Dubai (Short), long video public 22:01; Reel posted 21:53.",
     "instagram_id": "18083896055429905",
     "instagram_url": "https://www.instagram.com/reel/DhVyEYJAnIT/"
+  },
+  "61": {
+    "title": "Entropy, Cross-Entropy & KL Divergence (Maths by Hand)",
+    "release_at": "2026-12-25T15:50:00+04:00",
+    "drive_folder_id": "1swONXbyudfaMo3arbG4pr7XwLEaT5Cpp",
+    "short_id": "l0hczfLl0LU",
+    "long_id": null,
+    "long_file": "RV.AI Episode 61 - Entropy Cross-Entropy and KL Divergence by Hand.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 61: Entropy, Cross-Entropy & KL Divergence (Maths by Hand) | Every Number Worked",
+    "long_description": "Cat 67%, dog 24%, bird 9%, and it really is a cat. What is the loss, exactly? Work out every number with a pencil: the log toolkit, surprise (1/8 is 3 bits, 3/4 is 0.415 bits), entropy of (1/2, 1/4, 1/8, 1/8) = 1.75 bits, cross-entropy (2 bits for a uniform guess, 2.625 for a backwards one), KL divergence (0.25 and 0.875 bits, checked two ways), why KL is not symmetric (0.208 vs 0.189), softmax of logits (2, 1, 0) by hand, the cross-entropy loss (0.408 nats), a batch average (0.742) and the gradient q − y. Episode 61 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-061/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/l0hczfLl0LU\n\nChapters\n0:00 What is this model's loss, exactly?\n0:13 Welcome to Episode 61\n0:17 Your log toolkit\n0:39 Surprise by hand: 3 bits and 0.415 bits\n0:58 The example: (1/2, 1/4, 1/8, 1/8)\n1:08 Entropy by hand: 1.75 bits\n1:30 Maximum and minimum entropy\n1:48 Cross-entropy by hand: 2 and 2.625 bits\n2:15 KL divergence by hand (and a check)\n2:40 KL is not symmetric: 0.208 vs 0.189\n3:05 Softmax by hand\n3:35 Cross-entropy loss: 0.408 nats\n4:04 Batch loss: 0.742\n4:25 The gradient: q − y\n4:50 Quick quiz\n5:16 Recap card\n5:31 Next: Entropy & KL in NumPy\n\n#AI #MachineLearning #InformationTheory #Maths #RVAI",
+    "long_tags": [
+      "AI",
+      "entropy",
+      "cross-entropy",
+      "cross-entropy loss",
+      "KL divergence",
+      "Kullback-Leibler divergence",
+      "information theory",
+      "softmax",
+      "log loss",
+      "gradient",
+      "bits and nats",
+      "maths by hand",
+      "machine learning maths",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "One formula trains almost every AI classifier #Shorts",
+    "short_description": "loss = −ln q(correct): minus the log of the probability your model gives the right answer. 67% on the right answer gives a loss of 0.4, 9% gives 2.4, 1% gives 4.6: being confidently wrong hurts the most. And its gradient is simply q − y, prediction minus truth. Full breakdown in RV.AI Episode 61: Entropy, Cross-Entropy & KL Divergence (Maths by Hand).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-061/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #MachineLearning #DeepLearning #RVAI",
+    "short_tags": [
+      "cross-entropy",
+      "cross-entropy loss",
+      "log loss",
+      "softmax",
+      "gradient",
+      "classification",
+      "deep learning",
+      "machine learning",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1jjliW-SPcNEMJl7OvBVHKwKxkuMFIism",
+    "thumb_drive_id": "1zw60FJhF5UynAs-I3FEp0h_nE5JvzGpu",
+    "note": "Short uploaded private 25 Dec 12:16 Dubai. Long video (5:41, 12.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
