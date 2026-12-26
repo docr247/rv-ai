@@ -63,7 +63,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 63 | [Monte Carlo Sampling (Theory)](../episodes/ep-063.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 64 | [Monte Carlo Sampling (Simulation)](../episodes/ep-064.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 65 | [Monte Carlo Sampling (From Scratch in NumPy)](../episodes/ep-065.md) | :material-language-python: From Scratch | Notes ready |
-| 66 | Fixed-Point vs Floating-Point for Embedded AI (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 66 | [Fixed-Point vs Floating-Point for Embedded AI (Theory)](../episodes/ep-066.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 67 | Fixed-Point vs Floating-Point for Embedded AI (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 68 | Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware) | :material-chip: Hardware | Coming soon |
 
