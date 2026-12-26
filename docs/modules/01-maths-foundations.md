@@ -61,7 +61,7 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 61 | [Entropy, Cross-Entropy & KL Divergence (Maths by Hand)](../episodes/ep-061.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 62 | [Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy)](../episodes/ep-062.md) | :material-language-python: From Scratch | Notes ready |
 | 63 | [Monte Carlo Sampling (Theory)](../episodes/ep-063.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 64 | Monte Carlo Sampling (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
+| 64 | [Monte Carlo Sampling (Simulation)](../episodes/ep-064.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 65 | Monte Carlo Sampling (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 66 | Fixed-Point vs Floating-Point for Embedded AI (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 67 | Fixed-Point vs Floating-Point for Embedded AI (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |

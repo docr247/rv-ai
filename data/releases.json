@@ -2542,5 +2542,53 @@
     "note": "Short uploaded private 25 Dec 12:28 Dubai (two-pass re-encode to 2.5 MB). Long video (4:34, 14.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 25 Dec 21:50 Dubai; long video still waiting for Drive.",
     "instagram_id": "17954189166370691",
     "instagram_url": "https://www.instagram.com/reel/DhYW4TBgWut/"
+  },
+  "64": {
+    "title": "Monte Carlo Sampling (Simulation)",
+    "release_at": "2026-12-26T15:50:00+04:00",
+    "drive_folder_id": "1G5gnjZFPontviVZHd-ioUA5YiYLHyZoI",
+    "short_id": "5yxHlGZF2z0",
+    "long_id": null,
+    "long_file": "RV.AI Episode 64 - Monte Carlo Sampling Simulation.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 64: Monte Carlo Sampling (Simulation) | Watch π Converge Live",
+    "long_description": "Watch random darts calculate π live, then learn to predict how wrong the answer will be before you throw a single dart. A real run from 10 to 100,000 darts (3.2, 3.0, 3.156, 3.137, 3.143), five runs squeezed into a ±2σ funnel, 1,000 runs stacking into a bell curve (mean 3.143, spread 0.053 vs the formula's 0.052), the log-log plot where error falls with slope −½ (100× the darts for 10× the accuracy), Monte Carlo integration of sin x (1.995 vs exactly 2), and why mini-batch noise in AI training follows the same 1/√N law (batch 8: 0.28, batch 64: 0.10, batch 512: 0.035). Episode 64 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-064/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/5yxHlGZF2z0\n\nChapters\n0:00 Calculate π with random darts, live\n0:14 Welcome to Episode 64\n0:20 The dart game: π ≈ 4 × inside / N\n0:39 A live run: 10 to 100,000 darts\n1:08 Five runs inside one funnel\n1:36 1,000 runs make a bell curve\n2:03 Error ∝ 1/√N on a log-log plot\n2:31 Monte Carlo integration: area under sin x\n2:58 Mini-batches: the same law in AI training\n3:27 Quick quiz\n3:53 The one picture: error ≈ σ/√N\n4:09 Next: Monte Carlo from scratch in NumPy\n\n#AI #MachineLearning #MonteCarlo #Simulation #RVAI",
+    "long_tags": [
+      "AI",
+      "Monte Carlo",
+      "Monte Carlo simulation",
+      "Monte Carlo sampling",
+      "estimate pi",
+      "convergence",
+      "standard error",
+      "central limit theorem",
+      "log-log plot",
+      "Monte Carlo integration",
+      "mini-batch",
+      "stochastic gradient descent",
+      "simulation",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "Random darts find π. Here's how wrong they'll be #Shorts",
+    "short_description": "Throw random darts at a square: 4 times the fraction inside the circle estimates π. One real run: 10 darts gave 3.2, 1,000 gave 3.156, 100,000 gave 3.143. Run it again and again and every run stays inside a funnel whose width shrinks like 1/√N: 100 times the darts, 10 times the accuracy. Full breakdown in RV.AI Episode 64: Monte Carlo Sampling (Simulation).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-064/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Maths #MonteCarlo #RVAI",
+    "short_tags": [
+      "Monte Carlo",
+      "Monte Carlo simulation",
+      "estimate pi",
+      "random sampling",
+      "standard error",
+      "law of large numbers",
+      "probability",
+      "simulation",
+      "machine learning",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "17R_LCY_X4Lb0D-XQAbbDLOkCaHAjSd98",
+    "thumb_drive_id": "1NYHqfNQrVzGeNa5ieJIucOzJ2HHX3Ycc",
+    "note": "Short uploaded private 26 Dec 12:11 Dubai (two-pass re-encode to 2.5 MB). Long video (4:19, 18.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
