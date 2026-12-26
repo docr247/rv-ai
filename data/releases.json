@@ -2402,9 +2402,9 @@
     "release_at": "2026-12-25T15:50:00+04:00",
     "drive_folder_id": "1swONXbyudfaMo3arbG4pr7XwLEaT5Cpp",
     "short_id": "l0hczfLl0LU",
-    "long_id": null,
+    "long_id": "gO0JsZpJ5Fc",
     "long_file": "RV.AI Episode 61 - Entropy Cross-Entropy and KL Divergence by Hand.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 61: Entropy, Cross-Entropy & KL Divergence (Maths by Hand) | Every Number Worked",
     "long_description": "Cat 67%, dog 24%, bird 9%, and it really is a cat. What is the loss, exactly? Work out every number with a pencil: the log toolkit, surprise (1/8 is 3 bits, 3/4 is 0.415 bits), entropy of (1/2, 1/4, 1/8, 1/8) = 1.75 bits, cross-entropy (2 bits for a uniform guess, 2.625 for a backwards one), KL divergence (0.25 and 0.875 bits, checked two ways), why KL is not symmetric (0.208 vs 0.189), softmax of logits (2, 1, 0) by hand, the cross-entropy loss (0.408 nats), a batch average (0.742) and the gradient q − y. Episode 61 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-061/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/l0hczfLl0LU\n\nChapters\n0:00 What is this model's loss, exactly?\n0:13 Welcome to Episode 61\n0:17 Your log toolkit\n0:39 Surprise by hand: 3 bits and 0.415 bits\n0:58 The example: (1/2, 1/4, 1/8, 1/8)\n1:08 Entropy by hand: 1.75 bits\n1:30 Maximum and minimum entropy\n1:48 Cross-entropy by hand: 2 and 2.625 bits\n2:15 KL divergence by hand (and a check)\n2:40 KL is not symmetric: 0.208 vs 0.189\n3:05 Softmax by hand\n3:35 Cross-entropy loss: 0.408 nats\n4:04 Batch loss: 0.742\n4:25 The gradient: q − y\n4:50 Quick quiz\n5:16 Recap card\n5:31 Next: Entropy & KL in NumPy\n\n#AI #MachineLearning #InformationTheory #Maths #RVAI",
     "long_tags": [
@@ -2442,7 +2442,7 @@
     ],
     "short_drive_id": "1jjliW-SPcNEMJl7OvBVHKwKxkuMFIism",
     "thumb_drive_id": "1zw60FJhF5UynAs-I3FEp0h_nE5JvzGpu",
-    "note": "Short uploaded private 25 Dec 12:16 Dubai. Long video (5:41, 12.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+    "note": "Short uploaded private 25 Dec 12:16 Dubai. Long video (5:41, 12.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Long video found in Drive and uploaded private 26 Dec 15:52 Dubai, switched public at once (release time had passed); Short description now links it.",
     "instagram_id": "17926139490538609",
     "instagram_url": "https://www.instagram.com/reel/DhXtvEqFu2a/"
   },
@@ -2451,9 +2451,9 @@
     "release_at": "2026-12-25T18:50:00+04:00",
     "drive_folder_id": "1oObZCQ6PkGObIlWDddIt-Ez3slJ1049r",
     "short_id": "vPVDnL0wUQY",
-    "long_id": null,
+    "long_id": "Bfq9aZkfgjQ",
     "long_file": "RV.AI Episode 62 - Entropy Cross-Entropy and KL Divergence From Scratch in NumPy.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 62: Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy)",
     "long_description": "Behind almost every classifier is one line of NumPy. Build everything behind it from scratch: entropy() (and the zero-probability bug that returns nan), cross_entropy() and kl() (2.0, 0.25 and 0.0 bits; 0.208 vs 0.189 when you swap), a check against scipy.stats.entropy, a softmax that doesn't overflow on logits of 1000, log-softmax and the log-sum-exp trick, a batch loss with fancy indexing (0.948), a numerical gradient check of q − y (agreement to about 1e-11), and a real training loop on 150 points that takes the loss from 1.099 (= ln 3) to 0.064 and gets 96.7% right. Episode 62 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes and all the code: https://docr247.github.io/rv-ai/episodes/ep-062/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/vPVDnL0wUQY\n\nChapters\n0:00 The one line behind every classifier\n0:14 Welcome to Episode 62\n0:17 entropy() in NumPy\n0:36 Bug: zero probabilities give nan\n0:56 cross_entropy() and kl()\n1:18 Check against SciPy\n1:38 Softmax overflow and the max trick\n2:07 Log-softmax and log-sum-exp\n2:29 Batch loss with fancy indexing\n2:51 Gradient check: q − y\n3:15 The training loop\n3:37 Watch it train: 96.7% accuracy\n3:56 Sanity check: first loss = ln K\n4:16 Quick quiz\n4:39 Recap\n4:54 Next: Monte Carlo Sampling\n\n#AI #Python #NumPy #MachineLearning #RVAI",
     "long_tags": [
@@ -2491,7 +2491,7 @@
     ],
     "short_drive_id": "1ifE88XPl9-Ph0_hqIMGBxRW-w4zMOiGe",
     "thumb_drive_id": "1C14surTf7-zThj4T2Qn6QaPUmcUv9Tf1",
-    "note": "Short uploaded private 25 Dec 12:24 Dubai. Long video (5:06, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 25 Dec 18:50 Dubai; long video still waiting for Drive.",
+    "note": "Short uploaded private 25 Dec 12:24 Dubai. Long video (5:06, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 25 Dec 18:50 Dubai; long video still waiting for Drive. Long video found in Drive and uploaded private 26 Dec 15:52 Dubai, switched public at once (release time had passed); Short description now links it.",
     "instagram_id": "17889658536652250",
     "instagram_url": "https://www.instagram.com/reel/DhYCNc6FEAN/"
   },
@@ -2500,9 +2500,9 @@
     "release_at": "2026-12-25T21:50:00+04:00",
     "drive_folder_id": "1YMNnbZSIvMt1O2YjveThDjxB6RwotBiy",
     "short_id": "nzUX_fkdeP4",
-    "long_id": null,
+    "long_id": "cMAAM6M5ts8",
     "long_file": "RV.AI Episode 63 - Monte Carlo Sampling.mp4",
-    "status": "waiting_long",
+    "status": "public",
     "long_title": "RV.AI Episode 63: Monte Carlo Sampling (Theory) | Calculate π With Random Darts",
     "long_description": "You can calculate π by throwing darts at random, without even aiming. Build the intuition for Monte Carlo sampling: darts in a square (π/4 of them land in the circle), a real run from 100 to 100,000 darts (3.000, 3.156, 3.137, 3.143), why the error shrinks like 1/√N (100× the darts for 10× the accuracy), Ulam, solitaire and the Monte Carlo casino (1946) and the first runs on ENIAC (1948), the recipe (sample, compute, average), the birthday problem by simulation (50.7%), the curse of dimensionality, why every mini-batch is a Monte Carlo estimate, and where Monte Carlo hides in chatbots, reinforcement learning and AlphaGo. Episode 63 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-063/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/nzUX_fkdeP4\n\nChapters\n0:00 Calculate π with random darts\n0:11 Welcome to Episode 63\n0:15 Darts in a square: π/4\n0:38 A real run: 100 to 100,000 darts\n0:58 Error ∝ 1/√N\n1:13 Ulam, solitaire and the casino (1946)\n1:43 The recipe: sample, compute, average\n2:06 The birthday problem by simulation\n2:24 Why not a grid? The curse of dimensionality\n2:47 Mini-batches are Monte Carlo\n3:06 Monte Carlo inside modern AI\n3:30 Myth: random means unreliable\n3:46 Quick quiz\n4:13 The one picture\n4:24 Next: Monte Carlo Sampling (Simulation)\n\n#AI #MachineLearning #MonteCarlo #Probability #RVAI",
     "long_tags": [
@@ -2539,7 +2539,7 @@
     ],
     "short_drive_id": "1qgFeDElB1G8rfsJDClAwYrUUA8NBSKav",
     "thumb_drive_id": "1TNf-ST0VTQcluX_iwu-H9wiKGguXJEze",
-    "note": "Short uploaded private 25 Dec 12:28 Dubai (two-pass re-encode to 2.5 MB). Long video (4:34, 14.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 25 Dec 21:50 Dubai; long video still waiting for Drive.",
+    "note": "Short uploaded private 25 Dec 12:28 Dubai (two-pass re-encode to 2.5 MB). Long video (4:34, 14.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 25 Dec 21:50 Dubai; long video still waiting for Drive. Long video found in Drive and uploaded private 26 Dec 15:52 Dubai, switched public at once (release time had passed); Short description now links it.",
     "instagram_id": "17954189166370691",
     "instagram_url": "https://www.instagram.com/reel/DhYW4TBgWut/"
   },
@@ -2550,7 +2550,7 @@
     "short_id": "5yxHlGZF2z0",
     "long_id": null,
     "long_file": "RV.AI Episode 64 - Monte Carlo Sampling Simulation.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 64: Monte Carlo Sampling (Simulation) | Watch π Converge Live",
     "long_description": "Watch random darts calculate π live, then learn to predict how wrong the answer will be before you throw a single dart. A real run from 10 to 100,000 darts (3.2, 3.0, 3.156, 3.137, 3.143), five runs squeezed into a ±2σ funnel, 1,000 runs stacking into a bell curve (mean 3.143, spread 0.053 vs the formula's 0.052), the log-log plot where error falls with slope −½ (100× the darts for 10× the accuracy), Monte Carlo integration of sin x (1.995 vs exactly 2), and why mini-batch noise in AI training follows the same 1/√N law (batch 8: 0.28, batch 64: 0.10, batch 512: 0.035). Episode 64 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-064/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/5yxHlGZF2z0\n\nChapters\n0:00 Calculate π with random darts, live\n0:14 Welcome to Episode 64\n0:20 The dart game: π ≈ 4 × inside / N\n0:39 A live run: 10 to 100,000 darts\n1:08 Five runs inside one funnel\n1:36 1,000 runs make a bell curve\n2:03 Error ∝ 1/√N on a log-log plot\n2:31 Monte Carlo integration: area under sin x\n2:58 Mini-batches: the same law in AI training\n3:27 Quick quiz\n3:53 The one picture: error ≈ σ/√N\n4:09 Next: Monte Carlo from scratch in NumPy\n\n#AI #MachineLearning #MonteCarlo #Simulation #RVAI",
     "long_tags": [
@@ -2589,7 +2589,9 @@
     ],
     "short_drive_id": "17R_LCY_X4Lb0D-XQAbbDLOkCaHAjSd98",
     "thumb_drive_id": "1NYHqfNQrVzGeNa5ieJIucOzJ2HHX3Ycc",
-    "note": "Short uploaded private 26 Dec 12:11 Dubai (two-pass re-encode to 2.5 MB). Long video (4:19, 18.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 26 Dec 12:11 Dubai (two-pass re-encode to 2.5 MB). Long video (4:19, 18.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 26 Dec 15:58 Dubai; long video still waiting for Drive.",
+    "instagram_id": "18086078177383096",
+    "instagram_url": "https://www.instagram.com/reel/DhaS1moyLFS/"
   },
   "65": {
     "title": "Monte Carlo Sampling (From Scratch in NumPy)",

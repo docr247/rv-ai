@@ -58,9 +58,9 @@ The linear algebra, calculus and probability that every AI model is built on, wo
 | 58 | [MLE & MAP (Maths by Hand)](../episodes/ep-058.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=n64hOmxNCks) |
 | 59 | [MLE & MAP (From Scratch in NumPy)](../episodes/ep-059.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=W0mqRevzRgo) |
 | 60 | [Entropy, Cross-Entropy & KL Divergence (Theory)](../episodes/ep-060.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=hYEKnMX6NOk) |
-| 61 | [Entropy, Cross-Entropy & KL Divergence (Maths by Hand)](../episodes/ep-061.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 62 | [Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy)](../episodes/ep-062.md) | :material-language-python: From Scratch | Notes ready |
-| 63 | [Monte Carlo Sampling (Theory)](../episodes/ep-063.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
+| 61 | [Entropy, Cross-Entropy & KL Divergence (Maths by Hand)](../episodes/ep-061.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=gO0JsZpJ5Fc) |
+| 62 | [Entropy, Cross-Entropy & KL Divergence (From Scratch in NumPy)](../episodes/ep-062.md) | :material-language-python: From Scratch | [:material-youtube: Watch](https://www.youtube.com/watch?v=Bfq9aZkfgjQ) |
+| 63 | [Monte Carlo Sampling (Theory)](../episodes/ep-063.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=cMAAM6M5ts8) |
 | 64 | [Monte Carlo Sampling (Simulation)](../episodes/ep-064.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 65 | [Monte Carlo Sampling (From Scratch in NumPy)](../episodes/ep-065.md) | :material-language-python: From Scratch | Notes ready |
 | 66 | [Fixed-Point vs Floating-Point for Embedded AI (Theory)](../episodes/ep-066.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
