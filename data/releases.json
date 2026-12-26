@@ -2590,5 +2590,53 @@
     "short_drive_id": "17R_LCY_X4Lb0D-XQAbbDLOkCaHAjSd98",
     "thumb_drive_id": "1NYHqfNQrVzGeNa5ieJIucOzJ2HHX3Ycc",
     "note": "Short uploaded private 26 Dec 12:11 Dubai (two-pass re-encode to 2.5 MB). Long video (4:19, 18.6 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  },
+  "65": {
+    "title": "Monte Carlo Sampling (From Scratch in NumPy)",
+    "release_at": "2026-12-26T18:50:00+04:00",
+    "drive_folder_id": "17qSGYxKl_ma5g6BntlrfOXnx1sXTAiOE",
+    "short_id": "aF45gpnLUjQ",
+    "long_id": null,
+    "long_file": "RV.AI Episode 65 - Monte Carlo Sampling From Scratch in NumPy.mp4",
+    "status": "private",
+    "long_title": "RV.AI Episode 65: Monte Carlo Sampling (From Scratch in NumPy) | π ± Error Bar in 7 Lines",
+    "long_description": "Seven lines of NumPy, 100,000 random darts, and out comes π (3.14288), with a real error bar (± 0.0052). Build Monte Carlo from scratch: vectorised darts with rng.uniform and boolean means, why NumPy beat a Python loop by about 15× here, every running estimate from one np.cumsum (3.2, 3.0, 3.156, 3.1368, 3.1429), the standard error and a 95% range that contains π, a reusable mc_integrate() (sin x: 1.9947 ± 0.0031; e^(−x²): 0.7462 vs 0.7468), the birthday problem in four lines (about 51%), and a mini-batch gradient as a Monte Carlo estimate (full −6.005, batches −7.2, −6.5, −5.45). Episode 65 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes and all the code: https://docr247.github.io/rv-ai/episodes/ep-065/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/aF45gpnLUjQ\n\nChapters\n0:00 π with an error bar in 7 lines of NumPy\n0:16 Welcome to Episode 65\n0:23 Estimating π: rng, darts, inside, mean\n0:51 Why vectorise: loop vs NumPy\n1:15 The running estimate with np.cumsum\n1:40 The error bar: 3.1429 ± 0.0052\n2:12 mc_integrate(): any function, any interval\n2:46 The birthday problem in 4 lines\n3:15 A mini-batch gradient is a Monte Carlo estimate\n3:48 Quick quiz\n4:14 The whole recipe in four lines\n4:25 Next: Fixed-Point vs Floating-Point for Embedded AI\n\n#AI #Python #NumPy #MonteCarlo #RVAI",
+    "long_tags": [
+      "AI",
+      "Monte Carlo",
+      "Monte Carlo simulation",
+      "NumPy",
+      "Python",
+      "estimate pi",
+      "vectorization",
+      "np.cumsum",
+      "standard error",
+      "Monte Carlo integration",
+      "birthday problem",
+      "mini-batch gradient",
+      "stochastic gradient descent",
+      "AI course",
+      "RV.AI"
+    ],
+    "short_title": "7 lines of Python calculate π #Shorts",
+    "short_description": "Make 100,000 random points in a square with NumPy, keep the ones inside the circle, and 4 times their fraction is π: 3.14288. One more line gives the error bar: 3.1429 ± 0.0052. Want 10 times more accuracy? Use 100 times more points. That's Monte Carlo: sample at random, compute, average. Full breakdown in RV.AI Episode 65: Monte Carlo Sampling (From Scratch in NumPy).\n\nFree notes and all the code: https://docr247.github.io/rv-ai/episodes/ep-065/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #Python #NumPy #MonteCarlo #RVAI",
+    "short_tags": [
+      "Monte Carlo",
+      "NumPy",
+      "Python",
+      "estimate pi",
+      "random sampling",
+      "error bar",
+      "standard error",
+      "coding",
+      "machine learning",
+      "AI maths",
+      "AI course",
+      "Shorts",
+      "RV.AI"
+    ],
+    "short_drive_id": "1yiyGISoUZ_fG_jDk9nmAo5bbxmWsmh9f",
+    "thumb_drive_id": "1gLNTebTBrEe1pXXtyfKCcdudJIJ-sRqQ",
+    "note": "Short uploaded private 26 Dec 12:23 Dubai (2.3 MB, no re-encode needed). Long video (4:37, 10.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
   }
 }
