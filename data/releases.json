@@ -2650,7 +2650,7 @@
     "short_id": "gtYHAuX1cxI",
     "long_id": null,
     "long_file": "RV.AI Episode 66 - Fixed-Point vs Floating-Point for Embedded AI.mp4",
-    "status": "private",
+    "status": "waiting_long",
     "long_title": "RV.AI Episode 66: Fixed-Point vs Floating-Point for Embedded AI (Theory) | Why 0.1 + 0.2 ≠ 0.3",
     "long_description": "Ask a computer for 0.1 + 0.2 and you get 0.30000000000000004. Now imagine a tiny chip with no floating-point hardware at all, running a neural network. Build the intuition for floating point vs fixed point: 32 bits and two ways to spend them, inside a float32 (sign, exponent, fraction; 0.15625 decoded), range ±3.4×10^38 and about 7 digits, why 0.1 is really 0.100000001490116 and 16,777,216 + 1 = 16,777,216, Q15 fixed point (0.75 = 24,576), 0.5 × 0.75 with one integer multiply and a shift, overflow (0.75 + 0.5 wraps to −0.75) and saturation, which chips have an FPU (Cortex-M0/M3: none; Cortex-M4F, ESP32: single precision; ESP32-C3: none), the 3.14 vs 3.14f trap in C, and int8 quantization (4× smaller, with an accuracy check). Episode 66 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-066/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/gtYHAuX1cxI\n\nChapters\n0:00 0.1 + 0.2 ≠ 0.3\n0:18 Welcome to Episode 66\n0:22 32 bits, two ways to spend them\n0:39 Inside a float32: sign, exponent, fraction\n1:04 Range, precision and the gaps\n1:34 Fixed point: Q15\n2:03 Multiplying with integers only\n2:37 The catch: overflow and saturation\n3:02 Which chips have a floating-point unit\n3:29 The double-precision trap in C\n3:46 int8 quantization: 4× smaller models\n4:21 Gains and costs of quantizing\n4:39 Quick quiz\n5:09 Myth: AI needs floating point\n5:21 The one picture\n5:40 Next: Fixed vs Floating-Point (Maths by Hand)\n\n#AI #EmbeddedSystems #TinyML #FloatingPoint #RVAI",
     "long_tags": [
@@ -2690,6 +2690,8 @@
     ],
     "short_drive_id": "141Z-vLDnJMsfH2rmwI4bJQowmMkzUnZL",
     "thumb_drive_id": "1C_6Ik9jorxCUo4kTo-HmtlmgPhHuXk2y",
-    "note": "Short uploaded private 26 Dec 12:31 Dubai (1.4 MB, no re-encode needed). Long video (5:51, 13.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+    "note": "Short uploaded private 26 Dec 12:31 Dubai (1.4 MB, no re-encode needed). Long video (5:51, 13.8 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 26 Dec 21:55 Dubai; long video still waiting for Drive.",
+    "instagram_id": "18035117882942140",
+    "instagram_url": "https://www.instagram.com/reel/Dha7o0Ypywo/"
   }
 }
