@@ -6,7 +6,7 @@ Search, planning, fuzzy logic and evolutionary algorithms: intelligence before m
 
 | Ep | Episode | Track | Status |
 |---:|---|---|---|
-| 69 | Intelligent Agents (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 69 | [Intelligent Agents (Theory)](../episodes/ep-069.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 70 | BFS & DFS (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 71 | BFS & DFS (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 72 | BFS & DFS (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |

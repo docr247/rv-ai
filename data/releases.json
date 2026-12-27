@@ -2751,7 +2751,7 @@
   "long_id": null,
   "long_file": "RV.AI Episode 68 - Fixed-Point vs Floating-Point for Embedded AI On Real Hardware.mp4",
   "status": "private",
-  "long_title": "RV.AI Episode 68: Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware) | Count the Cycles",
+  "long_title": "RV.AI Episode 68: Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware) | Count Cycles",
   "long_description": "The same C code for a neural network layer runs on a floating-point unit on one chip and as slow software routines on another. Take fixed point and floating point onto real microcontrollers: which cores have an FPU (Cortex-M0/M0+/M3, ESP32-C3: none; Cortex-M4F, ESP32: single precision), switching the FPU on for an STM32, counting clock cycles with the DWT counter and esp_cpu_get_cycle_count(), a float dot product (VMLA.F32) next to a Q15 one with rounding and saturation, Cortex-M4F cycle counts (VDIV.F32 is 14 cycles, VMUL.F32 is 1), CMSIS-DSP's arm_dot_prod_q15 and SMLALD, an accuracy check (Q15 within 0.000027 of float32) and the memory saved by Q15 and int8. Episode 68 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-068/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/HLcO-xaDPwA\n\nChapters\n0:00 Same code, two chips\n0:17 Welcome to Episode 68\n0:21 Which cores have an FPU\n0:44 Switching the FPU on\n1:08 Counting cycles with DWT\n1:37 Float dot product, with and without an FPU\n2:01 Cortex-M4F cycle counts\n2:22 The Q15 dot product in C\n2:47 CMSIS-DSP and SMLALD\n3:14 Accuracy check on your PC\n3:35 Memory: float32 vs Q15 vs int8\n3:55 Timing on the ESP32\n4:18 Quick quiz\n4:48 Recap: the decision\n5:09 Next: Intelligent Agents\n\n#AI #EmbeddedSystems #STM32 #ESP32 #TinyML #RVAI",
   "long_tags": [
    "AI",
@@ -2791,5 +2791,52 @@
   "short_drive_id": "1wUl1lnpcuWDv_Y9G11iSAztFMrXB07Tb",
   "thumb_drive_id": "1kjanU3ozeeKPKa8HGSPyNFm_qc_Tx3AH",
   "note": "Short uploaded private 27 Dec 12:23 Dubai (1.4 MB, no re-encode needed). Long video (5:20, 13.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+ },
+ "69": {
+  "title": "Intelligent Agents (Theory)",
+  "release_at": "2026-12-27T21:50:00+04:00",
+  "drive_folder_id": "1-J29H5fpbCdutrCWdIK1nYCvH5qJb5tx",
+  "short_id": "qTKMO8ZpIWw",
+  "long_id": null,
+  "long_file": "RV.AI Episode 69 - Intelligent Agents.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 69: Intelligent Agents (Theory) | Is Your Thermostat an AI Agent?",
+  "long_description": "A thermostat, a robot vacuum, a self-driving car and a chatbot that books flights are all agents. Start Module 2, Classical AI, with the big picture behind them: the sense, decide, act loop (percepts, sensors, actuators), agent function vs agent program (why a lookup table needs 1,398,100 rows after just 10 percepts), what makes an agent rational and why the performance measure matters, PEAS for an automated taxi, six questions about any environment (crossword vs taxi), and the five classic designs: simple reflex, model-based, goal-based, utility-based and learning agents. Plus why today's AI agents built on language models run the same loop. Episode 69 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-069/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/qTKMO8ZpIWw\n\nChapters\n0:00 Which of these are agents?\n0:14 Welcome to Episode 69\n0:20 The agent loop: sense, decide, act\n0:36 Sensors and actuators in real agents\n0:59 Agent function vs agent program\n1:23 What makes an agent rational\n1:48 PEAS: describing the task\n2:10 Six properties of environments\n2:36 Simple reflex and model-based agents\n3:05 Goal-based and utility-based agents\n3:30 The learning agent\n3:45 AI agents today: the same loop\n4:01 Quick quiz\n4:27 Recap: one loop, five designs\n4:40 Next: BFS & DFS\n\n#AI #ArtificialIntelligence #AIAgents #ClassicalAI #RVAI",
+  "long_tags": [
+   "AI",
+   "intelligent agents",
+   "AI agents",
+   "rational agent",
+   "PEAS",
+   "agent environment",
+   "simple reflex agent",
+   "model-based agent",
+   "goal-based agent",
+   "utility-based agent",
+   "learning agent",
+   "classical AI",
+   "artificial intelligence",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "Your thermostat is an AI agent. Technically #Shorts",
+  "short_description": "An agent is anything that senses its world and acts on it. A thermostat is the simplest kind: a simple reflex agent with one rule and no memory. A robot vacuum that remembers where it's been is model-based. A sat-nav that plans a route to a goal is goal-based. A self-driving car weighing speed against safety is utility-based. Same loop every time: sense, decide, act. Full breakdown in RV.AI Episode 69: Intelligent Agents (Theory).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-069/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #ArtificialIntelligence #AIAgents #RVAI",
+  "short_tags": [
+   "intelligent agents",
+   "AI agents",
+   "simple reflex agent",
+   "model-based agent",
+   "goal-based agent",
+   "utility-based agent",
+   "artificial intelligence",
+   "classical AI",
+   "robotics",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "1CLN78G2CRk7Q9oh5xOWn5vfZUCnTlPvz",
+  "thumb_drive_id": "15kw2ZXs-UrCUhXB1zsSHl62-AxBpVj-Z",
+  "note": "Short uploaded private 27 Dec 12:25 Dubai (1.7 MB, no re-encode needed). Long video (4:50, 12.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
