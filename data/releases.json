@@ -2701,7 +2701,7 @@
   "short_id": "9MIvQxge5Ew",
   "long_id": null,
   "long_file": "RV.AI Episode 67 - Fixed-Point vs Floating-Point for Embedded AI Maths by Hand.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 67: Fixed-Point vs Floating-Point for Embedded AI (Maths by Hand) | 0.1 Into Bits",
   "long_description": "Grab a pencil and do the maths a microcontroller does with real numbers. Store π and 0.1 in Q12 fixed point (12,868 and 410), multiply 1.5 × 2.25 with one integer multiply and a 12-bit shift (exactly 3.375), round before the shift (0.7 × 0.7 → 0.48999, not 0.48975), spot overflow (π × π = 40,426 does not fit in 16 bits), turn 0.1 into binary by repeated doubling, build its exact float32 bits (0x3DCCCCCD = 0.100000001490116) and quantize 0.5 to int8 with a scale and a zero point. Episode 67 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-067/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/9MIvQxge5Ew\n\nChapters\n0:00 Turn 0.1 into bits with a pencil\n0:14 Welcome to Episode 67\n0:19 Fixed point: Q12 format\n0:49 Worked example: π in Q12\n1:22 Worked example: 0.1 in Q12\n1:43 Multiplying in fixed point\n2:19 Rounding before the shift\n2:54 Overflow: π × π\n3:20 0.1 in binary, by hand\n3:41 Building the float32 bits\n4:24 int8 quantization by hand\n5:02 Quick quiz\n5:35 Recap: three formulas\n5:49 Next: on real hardware\n\n#AI #EmbeddedSystems #TinyML #FixedPoint #RVAI",
   "long_tags": [
@@ -2741,7 +2741,9 @@
   ],
   "short_drive_id": "1aR_1YzK8JXzZj7nosldHLFN8yAnj07j8",
   "thumb_drive_id": "1C0UYRKviE9G71XvcoAYPD80BjSCrk1BY",
-  "note": "Short uploaded private 27 Dec 12:12 Dubai (1.9 MB, no re-encode needed). Long video (5:58, 13.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. A first copy sent at 12:11 had broken narration and was replaced at 12:22; use the second file."
+  "note": "Short uploaded private 27 Dec 12:12 Dubai (1.9 MB, no re-encode needed). Long video (5:58, 13.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. A first copy sent at 12:11 had broken narration and was replaced at 12:22; use the second file. Short public and Reel posted 27 Dec 15:57 Dubai; long video still waiting for Drive.",
+  "instagram_id": "18038538023677399",
+  "instagram_url": "https://www.instagram.com/reel/Dhc3WDLtMlx/"
  },
  "68": {
   "title": "Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware)",
