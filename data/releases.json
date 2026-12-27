@@ -2741,6 +2741,55 @@
   ],
   "short_drive_id": "1aR_1YzK8JXzZj7nosldHLFN8yAnj07j8",
   "thumb_drive_id": "1C0UYRKviE9G71XvcoAYPD80BjSCrk1BY",
-  "note": "Short uploaded private 27 Dec 12:12 Dubai (1.9 MB, no re-encode needed). Long video (5:48, 8.4 MB, over the Drive connector's per-call limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 27 Dec 12:12 Dubai (1.9 MB, no re-encode needed). Long video (5:58, 13.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. A first copy sent at 12:11 had broken narration and was replaced at 12:22; use the second file."
+ },
+ "68": {
+  "title": "Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware)",
+  "release_at": "2026-12-27T18:50:00+04:00",
+  "drive_folder_id": "1r8ZESVzrAVqtNOg0DVbeMPUIviNJu9d9",
+  "short_id": "HLcO-xaDPwA",
+  "long_id": null,
+  "long_file": "RV.AI Episode 68 - Fixed-Point vs Floating-Point for Embedded AI On Real Hardware.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 68: Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware) | Count the Cycles",
+  "long_description": "The same C code for a neural network layer runs on a floating-point unit on one chip and as slow software routines on another. Take fixed point and floating point onto real microcontrollers: which cores have an FPU (Cortex-M0/M0+/M3, ESP32-C3: none; Cortex-M4F, ESP32: single precision), switching the FPU on for an STM32, counting clock cycles with the DWT counter and esp_cpu_get_cycle_count(), a float dot product (VMLA.F32) next to a Q15 one with rounding and saturation, Cortex-M4F cycle counts (VDIV.F32 is 14 cycles, VMUL.F32 is 1), CMSIS-DSP's arm_dot_prod_q15 and SMLALD, an accuracy check (Q15 within 0.000027 of float32) and the memory saved by Q15 and int8. Episode 68 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-068/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/HLcO-xaDPwA\n\nChapters\n0:00 Same code, two chips\n0:17 Welcome to Episode 68\n0:21 Which cores have an FPU\n0:44 Switching the FPU on\n1:08 Counting cycles with DWT\n1:37 Float dot product, with and without an FPU\n2:01 Cortex-M4F cycle counts\n2:22 The Q15 dot product in C\n2:47 CMSIS-DSP and SMLALD\n3:14 Accuracy check on your PC\n3:35 Memory: float32 vs Q15 vs int8\n3:55 Timing on the ESP32\n4:18 Quick quiz\n4:48 Recap: the decision\n5:09 Next: Intelligent Agents\n\n#AI #EmbeddedSystems #STM32 #ESP32 #TinyML #RVAI",
+  "long_tags": [
+   "AI",
+   "fixed point",
+   "floating point",
+   "FPU",
+   "Cortex-M4",
+   "Cortex-M0",
+   "STM32",
+   "ESP32",
+   "DWT cycle counter",
+   "CMSIS-DSP",
+   "Q15",
+   "embedded C",
+   "embedded systems",
+   "TinyML",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "This one line of C makes your microcontroller slow #Shorts",
+  "short_description": "y = x / 3.0f on a Cortex-M4F: the floating-point unit lists a divide (VDIV.F32) at 14 cycles, but a multiply (VMUL.F32) at just 1. So multiply by (1.0f / 3.0f) instead. And drop the f, and 3.0 becomes a double, which runs in software, not on the FPU. Full breakdown in RV.AI Episode 68: Fixed-Point vs Floating-Point for Embedded AI (On Real Hardware).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-068/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #EmbeddedSystems #STM32 #CProgramming #RVAI",
+  "short_tags": [
+   "Cortex-M4",
+   "STM32",
+   "FPU",
+   "floating point",
+   "C programming",
+   "embedded systems",
+   "microcontroller",
+   "optimization",
+   "cycle count",
+   "TinyML",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "1wUl1lnpcuWDv_Y9G11iSAztFMrXB07Tb",
+  "thumb_drive_id": "1kjanU3ozeeKPKa8HGSPyNFm_qc_Tx3AH",
+  "note": "Short uploaded private 27 Dec 12:23 Dubai (1.4 MB, no re-encode needed). Long video (5:20, 13.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
