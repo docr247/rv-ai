@@ -2889,7 +2889,7 @@
   ],
   "short_drive_id": "1DpkM1pXMCD1L3SfZhnqD3zBaBuZypCts",
   "thumb_drive_id": "12PHmqd_aov9H9qIY6zooksEBvsVIdrMV",
-  "note": "Short uploaded private 28 Dec 12:26 Dubai (1.6 MB, no re-encode needed). Long video (4:46, 13.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 15:55 Dubai; long video still waiting for Drive.",
+  "note": "Short uploaded private 28 Dec 12:26 Dubai (1.6 MB, no re-encode needed). Long video (4:46, 13.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 15:55 Dubai; long video still waiting for Drive. Long video appeared in Drive 28 Dec; upload refused by YouTube (429) at 21:55 Dubai, next run retries.",
   "instagram_id": "17998151601077312",
   "instagram_url": "https://www.instagram.com/reel/DhfcJSVgqnv/"
  },
@@ -2938,7 +2938,7 @@
   ],
   "short_drive_id": "1g8uXbymIuERVycJML4A6mtm1BQ9di0yV",
   "thumb_drive_id": "1mvHQpLEtpeoD7K1lVtuNh1qwL16IzbZ1",
-  "note": "Short uploaded private 28 Dec 12:28 Dubai (1.5 MB, no re-encode needed). Long video (4:50, 12.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 18:55 Dubai; long video still waiting for Drive.",
+  "note": "Short uploaded private 28 Dec 12:28 Dubai (1.5 MB, no re-encode needed). Long video (4:50, 12.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 18:55 Dubai; long video still waiting for Drive. Long video appeared in Drive 28 Dec; upload refused by YouTube (429) at 21:55 Dubai, next run retries.",
   "instagram_id": "18231336001345327",
   "instagram_url": "https://www.instagram.com/reel/Dhfwo-ExbZY/"
  },
@@ -2949,7 +2949,7 @@
   "short_id": "XbFKn9Lwhs0",
   "long_id": null,
   "long_file": "RV.AI Episode 72 - BFS and DFS Simulation.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 72: BFS & DFS (Simulation) | Which Search Wins the Maze?",
   "long_description": "Watch breadth-first search and depth-first search run on real grids: the BFS ripple spreading ring by ring, the DFS snake charging down one path and backtracking, live counters and a plot of the queue vs the stack. On an open 20 x 12 grid DFS finds the goal after 55 squares (BFS needs 213), but its path is 54 steps against the shortest possible 18. Move the goal three steps away and DFS wanders over 184 squares; in a maze with loops BFS again finds the shortest way through (58 steps). Episode 72 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-072/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/XbFKn9Lwhs0\n\nChapters\n0:00 Same grid, two searches, very different results\n0:14 Welcome to Episode 72\n0:20 The grid world: start, goal, four moves\n0:41 Breadth-first: the ripple\n1:08 Depth-first: the snake\n1:31 Scoreboard: explored vs path length\n1:45 Goal nearby: DFS gets unlucky\n2:10 Memory: queue size vs stack size\n2:38 A real maze with loops\n3:02 Why BFS always finds the shortest path\n3:27 Quick quiz\n3:53 Recap: queue or stack\n4:08 Next: BFS & DFS from scratch in NumPy\n\n#AI #ArtificialIntelligence #BFS #DFS #Algorithms #RVAI",
   "long_tags": [
@@ -2987,6 +2987,8 @@
   ],
   "short_drive_id": "19wmw5x1wnGhBFjYTl2ZBXqVv--vq1Roj",
   "thumb_drive_id": "1aVLlWJuN0c21hpbqoJm6CS2b7lwHSPW0",
-  "note": "Short uploaded private 28 Dec 12:28 Dubai (2.0 MB, no re-encode needed). Long video (4:19, 11.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 28 Dec 12:28 Dubai (2.0 MB, no re-encode needed). Long video (4:19, 11.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 21:57 Dubai; long video now in Drive but YouTube refused the upload (429), next run retries.",
+  "instagram_id": "18108492338533300",
+  "instagram_url": "https://www.instagram.com/reel/DhgFfgGuhIf/"
  }
 }
