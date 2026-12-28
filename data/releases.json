@@ -2900,7 +2900,7 @@
   "short_id": "oZwB8fm1Sg8",
   "long_id": null,
   "long_file": "RV.AI Episode 71 - BFS and DFS Maths by Hand.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 71: BFS & DFS (Maths by Hand) | Same Graph, Two Different Paths",
   "long_description": "Grab a pencil and trace breadth-first search and depth-first search by hand on the same 8-node graph. Step by step we fill in the queue (first in, first out) and the stack (last in, first out), read each path back from the parent pointers, and see why BFS finds A → C → G (2 edges) while DFS finds A → B → D → H → G (4 edges) after fewer pops. Then the maths: counting nodes in a search tree with (b^(d+1) − 1)/(b − 1) (121 nodes for b = 3, d = 4), BFS memory b^d vs DFS b·m (a million vs about 60), and checking O(V + E) with the handshake rule: the degrees add up to 18 = 2 × 9 edges. Episode 71 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-071/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/oZwB8fm1Sg8\n\nChapters\n0:00 Same graph, two different answers\n0:12 Welcome to Episode 71\n0:19 Our example graph\n0:33 One loop, two frontiers\n0:51 BFS trace: step by step\n1:23 Reading the BFS path\n1:40 DFS trace: step by step\n2:16 Reading the DFS path\n2:33 Counting nodes in a search tree\n3:05 Memory: a layer vs a path\n3:30 Time: O(V + E) and the handshake check\n3:50 Quick quiz\n4:19 Recap\n4:39 Next: BFS & DFS (Simulation)\n\n#AI #ArtificialIntelligence #BFS #DFS #Algorithms #RVAI",
   "long_tags": [
@@ -2938,7 +2938,9 @@
   ],
   "short_drive_id": "1g8uXbymIuERVycJML4A6mtm1BQ9di0yV",
   "thumb_drive_id": "1mvHQpLEtpeoD7K1lVtuNh1qwL16IzbZ1",
-  "note": "Short uploaded private 28 Dec 12:28 Dubai (1.5 MB, no re-encode needed). Long video (4:50, 12.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 28 Dec 12:28 Dubai (1.5 MB, no re-encode needed). Long video (4:50, 12.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 18:55 Dubai; long video still waiting for Drive.",
+  "instagram_id": "18231336001345327",
+  "instagram_url": "https://www.instagram.com/reel/Dhfwo-ExbZY/"
  },
  "72": {
   "title": "BFS & DFS (Simulation)",
