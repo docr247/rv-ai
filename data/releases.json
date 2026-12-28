@@ -2852,7 +2852,7 @@
   "short_id": "_ot-jMMeUo4",
   "long_id": null,
   "long_file": "RV.AI Episode 70 - BFS and DFS.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 70: BFS & DFS (Theory) | Two Ways to Search, One Line Apart",
   "long_description": "Two explorers in the same maze: one spreads out and checks every nearby corridor first, the other runs down one corridor as far as it goes. That is breadth-first search and depth-first search, the two most basic ways an AI agent searches. We cover what a search problem is (start, goal, actions as a graph), the frontier and the visited set, BFS with a queue (first in, first out) and DFS with a stack (last in, first out) traced on the same 8-node graph, why they are one line of code apart, why BFS finds A → C → G (2 steps) while DFS finds A → B → D → H → G (4 steps), the memory trade-off (about a million nodes vs about 60 for 10 choices, 6 steps deep), the DFS trap and iterative deepening, and where you meet both in real life. Episode 70 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-070/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/_ot-jMMeUo4\n\nChapters\n0:00 Two ways out of a maze\n0:16 Welcome to Episode 70\n0:19 What is a search problem?\n0:45 The frontier\n1:09 Breadth-first search: the queue\n1:36 Depth-first search: the stack\n2:05 One line apart: queue vs stack\n2:20 Which path is better?\n2:38 The memory trade-off\n3:02 The DFS trap and the fix\n3:24 BFS and DFS in real life\n3:55 Quick quiz\n4:21 Recap: queue vs stack\n4:36 Next: BFS & DFS (Maths by Hand)\n\n#AI #ArtificialIntelligence #BFS #DFS #SearchAlgorithms #RVAI",
   "long_tags": [
@@ -2889,7 +2889,9 @@
   ],
   "short_drive_id": "1DpkM1pXMCD1L3SfZhnqD3zBaBuZypCts",
   "thumb_drive_id": "12PHmqd_aov9H9qIY6zooksEBvsVIdrMV",
-  "note": "Short uploaded private 28 Dec 12:26 Dubai (1.6 MB, no re-encode needed). Long video (4:46, 13.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 28 Dec 12:26 Dubai (1.6 MB, no re-encode needed). Long video (4:46, 13.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 15:55 Dubai; long video still waiting for Drive.",
+  "instagram_id": "17998151601077312",
+  "instagram_url": "https://www.instagram.com/reel/DhfcJSVgqnv/"
  },
  "71": {
   "title": "BFS & DFS (Maths by Hand)",
