@@ -7,9 +7,9 @@ Search, planning, fuzzy logic and evolutionary algorithms: intelligence before m
 | Ep | Episode | Track | Status |
 |---:|---|---|---|
 | 69 | [Intelligent Agents (Theory)](../episodes/ep-069.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 70 | [BFS & DFS (Theory)](../episodes/ep-070.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 71 | [BFS & DFS (Maths by Hand)](../episodes/ep-071.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 72 | [BFS & DFS (Simulation)](../episodes/ep-072.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
+| 70 | [BFS & DFS (Theory)](../episodes/ep-070.md) | :material-lightbulb-on-outline: Theory & Intuition | [:material-youtube: Watch](https://www.youtube.com/watch?v=VcWARR5cwCY) |
+| 71 | [BFS & DFS (Maths by Hand)](../episodes/ep-071.md) | :material-pencil-outline: Maths by Hand | [:material-youtube: Watch](https://www.youtube.com/watch?v=Y_ccY2UoBco) |
+| 72 | [BFS & DFS (Simulation)](../episodes/ep-072.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | [:material-youtube: Watch](https://www.youtube.com/watch?v=RVKS5wj2FJ4) |
 | 73 | [BFS & DFS (From Scratch in NumPy)](../episodes/ep-073.md) | :material-language-python: From Scratch | Notes ready |
 | 74 | [Dijkstra & Uniform-Cost Search (Theory)](../episodes/ep-074.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 75 | [Dijkstra & Uniform-Cost Search (Maths by Hand)](../episodes/ep-075.md) | :material-pencil-outline: Maths by Hand | Notes ready |
