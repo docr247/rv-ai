@@ -2990,5 +2990,53 @@
   "note": "Short uploaded private 28 Dec 12:28 Dubai (2.0 MB, no re-encode needed). Long video (4:19, 11.7 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 28 Dec 21:57 Dubai; long video now in Drive but YouTube refused the upload (429), next run retries.",
   "instagram_id": "18108492338533300",
   "instagram_url": "https://www.instagram.com/reel/DhgFfgGuhIf/"
+ },
+ "73": {
+  "title": "BFS & DFS (From Scratch in NumPy)",
+  "release_at": "2026-12-29T15:50:00+04:00",
+  "drive_folder_id": "14mYaMR3QLKEQkxjdBMIZO2kFSzHOkcCL",
+  "short_id": "6TKXc0bY39M",
+  "long_id": null,
+  "long_file": "RV.AI Episode 73 - BFS and DFS From Scratch in NumPy.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 73: BFS & DFS (From Scratch in NumPy) | Two Maze Solvers, Under 20 Lines Each",
+  "long_description": "We type breadth-first search and depth-first search from scratch, line by line, and race them through a 6 x 8 maze stored as a NumPy array. BFS explores 31 of the 32 free squares and returns a 12-step path, the shortest possible; DFS explores only 17 but its path is 14 steps. Same neighbours function, one line different. Bonus: a vectorised NumPy wavefront that computes the same distances one ring at a time, with no queue. Episode 73 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes and all the code: https://docr247.github.io/rv-ai/episodes/ep-073/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/6TKXc0bY39M\n\nChapters\n0:00 Two searches, typed from scratch\n0:12 Welcome to Episode 73\n0:16 The maze as a NumPy array\n0:36 The neighbours function\n0:56 Breadth-first search, line by line\n1:23 Running BFS: the distance ripple\n1:40 Following the parents back: 12 steps\n1:58 Depth-first search with a stack\n2:19 Running DFS: 17 squares, 14 steps\n2:34 Side by side: one line different\n2:52 NumPy bonus: the wavefront\n3:23 Quick quiz\n3:52 Recap: queue or stack\n4:08 Next: Dijkstra & uniform-cost search\n\n#AI #Python #NumPy #BFS #DFS #Algorithms #RVAI",
+  "long_tags": [
+   "AI",
+   "BFS",
+   "DFS",
+   "breadth-first search",
+   "depth-first search",
+   "Python",
+   "NumPy",
+   "from scratch",
+   "maze solver",
+   "shortest path",
+   "graph search",
+   "queue vs stack",
+   "classical AI",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "BFS in a dozen lines of Python #Shorts",
+  "short_description": "Breadth-first search is a dozen lines of Python: a queue, a distance array full of -1, and one popleft(). On a 6 x 8 maze it finds a 12-step path, the shortest possible, because it grows in rings. Swap the queue for a stack and depth-first search takes 14 steps. Full breakdown in RV.AI Episode 73: BFS & DFS (From Scratch in NumPy).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-073/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Python #BFS #DFS #RVAI",
+  "short_tags": [
+   "BFS",
+   "DFS",
+   "breadth-first search",
+   "depth-first search",
+   "Python",
+   "NumPy",
+   "maze solver",
+   "shortest path",
+   "algorithms",
+   "coding",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "1maW3sRSuTPpeVU9sRXxg_Boeo4DArNl0",
+  "thumb_drive_id": "1-S5lch0uSLt9kk6X2GFxjvQyZ5tN5bLU",
+  "note": "Short uploaded private 29 Dec 12:14 Dubai (1.4 MB, no re-encode needed). Long video (4:17, 11.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
