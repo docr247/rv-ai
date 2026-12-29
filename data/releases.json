@@ -3086,5 +3086,53 @@
   "short_drive_id": "1gOE2ZbmEkSoZFTAvvkXoBmDJk9WSfych",
   "thumb_drive_id": "1Z4SPPpNNPtvYE2Gxmh9kHaVjjsnEStj9",
   "note": "Short uploaded private 29 Dec 12:26 Dubai (1.5 MB, no re-encode needed). Long video (4:12, 11.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+ },
+ "75": {
+  "title": "Dijkstra & Uniform-Cost Search (Maths by Hand)",
+  "release_at": "2026-12-29T21:50:00+04:00",
+  "drive_folder_id": "1IScs_N9Y8cD-yjZyjeqp3qjDqo6xr3o-",
+  "short_id": "6OAMANuciIg",
+  "long_id": null,
+  "long_file": "RV.AI Episode 75 - Dijkstra and Uniform-Cost Search Maths by Hand.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 75: Dijkstra & Uniform-Cost Search (Maths by Hand) | One Table, Every Step",
+  "long_description": "Grab a pencil and run Dijkstra's algorithm by hand on a map with 6 places and 9 roads. One table, one row per step: pick the smallest cost, add the road, keep the smaller number. Four costs get cheaper along the way (B 4 to 3, D 10 to 8, E 12 to 10, F 14 to 13), and the cheapest route to F, cost 13, uses five roads. We read the routes backwards, check 13 against every other route, look at the classic mistake, stop early like uniform-cost search, and count the work. Episode 75 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes with the full table: https://docr247.github.io/rv-ai/episodes/ep-075/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/6OAMANuciIg\n\nChapters\n0:00 Six places, nine roads, one pencil\n0:13 Welcome to Episode 75\n0:17 The map, the table and the rule\n0:40 Step 1: pick A\n0:53 Step 2: pick C, B improves\n1:09 Step 3: pick B, D improves\n1:20 Step 4: pick D, E improves\n1:32 Step 5: pick E, F improves\n1:40 Step 6: pick F, all final\n1:49 Reading the routes backwards\n2:07 The classic mistake\n2:24 Stopping early: uniform-cost search\n2:38 Check: is 13 really the cheapest?\n3:02 How much work was that?\n3:28 Quick quiz\n3:50 Recap\n3:59 Next: Dijkstra simulation\n\n#AI #Dijkstra #ShortestPath #Maths #Algorithms #RVAI",
+  "long_tags": [
+   "AI",
+   "Dijkstra",
+   "Dijkstra's algorithm",
+   "uniform-cost search",
+   "shortest path",
+   "maths by hand",
+   "worked example",
+   "edge relaxation",
+   "weighted graph",
+   "graph algorithms",
+   "priority queue",
+   "classical AI",
+   "algorithms",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "Dijkstra's algorithm is one line of maths #Shorts",
+  "short_description": "new = min(old, d(u) + w). That one line is the heart of Dijkstra's algorithm. B was 4; through C it's 2 + 1 = 3. D: min(10, 3 + 5) = 8. E: min(12, 8 + 2) = 10. F: min(14, 10 + 3) = 13. Pick the cheapest place, apply the rule, repeat. Full breakdown, with every step in one table, in RV.AI Episode 75: Dijkstra & Uniform-Cost Search (Maths by Hand).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-075/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Dijkstra #Maths #ShortestPath #RVAI",
+  "short_tags": [
+   "Dijkstra",
+   "Dijkstra's algorithm",
+   "shortest path",
+   "uniform-cost search",
+   "graph algorithms",
+   "maths by hand",
+   "edge relaxation",
+   "algorithms",
+   "computer science",
+   "artificial intelligence",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "10PXsYQ355_URsq-fJSkTaV5kFwG35MkJ",
+  "thumb_drive_id": "1FoNmRMFPOFOKiI2zd74cJCJtKraVR8ne",
+  "note": "Short uploaded private 29 Dec 12:29 Dubai (1.5 MB, no re-encode needed). Long video (4:10, 11.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
