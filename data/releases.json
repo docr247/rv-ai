@@ -3038,5 +3038,53 @@
   "short_drive_id": "1maW3sRSuTPpeVU9sRXxg_Boeo4DArNl0",
   "thumb_drive_id": "1-S5lch0uSLt9kk6X2GFxjvQyZ5tN5bLU",
   "note": "Short uploaded private 29 Dec 12:14 Dubai (1.4 MB, no re-encode needed). Long video (4:17, 11.1 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+ },
+ "74": {
+  "title": "Dijkstra & Uniform-Cost Search (Theory)",
+  "release_at": "2026-12-29T18:50:00+04:00",
+  "drive_folder_id": "1ljHKWlNrSA9AsGoEyS2jKF2ODW51UzCb",
+  "short_id": "aXkLpzYlNBg",
+  "long_id": null,
+  "long_file": "RV.AI Episode 74 - Dijkstra and Uniform-Cost Search.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 74: Dijkstra & Uniform-Cost Search (Theory) | Fewest Roads Isn't Fastest",
+  "long_description": "Breadth-first search finds the route with the fewest roads, but real roads have costs. On our map the two-road route takes 1 + 9 = 10 minutes and a three-road route takes 6. Dijkstra's algorithm finds it with one rule: always expand the cheapest place found so far. We picture it as paint flowing along the roads, run it one pop at a time with a priority queue, see why a popped cost is final, why one negative road breaks it, and how uniform-cost search is the same idea in AI. Episode 74 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-074/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/aXkLpzYlNBg\n\nChapters\n0:00 Fewest roads or fastest route?\n0:12 Welcome to Episode 74\n0:16 Every road has a cost\n0:33 Why breadth-first search gets it wrong\n0:46 The paint picture\n1:10 The rule: cheapest first, with a priority queue\n1:33 Dijkstra, one pop at a time\n1:57 Why a popped cost is final\n2:16 The one rule: no negative costs\n2:32 Dijkstra vs uniform-cost search\n2:57 1956: twenty minutes over coffee\n3:26 Quick quiz\n3:49 Recap\n4:03 Next: Dijkstra, maths by hand\n\n#AI #Dijkstra #ShortestPath #Algorithms #ArtificialIntelligence #RVAI",
+  "long_tags": [
+   "AI",
+   "Dijkstra",
+   "Dijkstra's algorithm",
+   "uniform-cost search",
+   "shortest path",
+   "weighted graph",
+   "priority queue",
+   "graph search",
+   "BFS",
+   "Bellman-Ford",
+   "route planning",
+   "OSPF",
+   "classical AI",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "The route with the fewest roads isn't the fastest #Shorts",
+  "short_description": "On this map, breadth-first search takes the route with the fewest roads: 1 + 9 = 10 minutes. Dijkstra's algorithm always expands the cheapest place found so far, and watches G's cost fall from 10 to 8 to 6: three roads, six minutes, the cheapest route, guaranteed as long as no road has a negative cost. Edsger Dijkstra designed it in about twenty minutes over coffee, in 1956. Full breakdown in RV.AI Episode 74: Dijkstra & Uniform-Cost Search (Theory).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-074/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Dijkstra #Algorithms #ShortestPath #RVAI",
+  "short_tags": [
+   "Dijkstra",
+   "Dijkstra's algorithm",
+   "shortest path",
+   "uniform-cost search",
+   "BFS",
+   "graph algorithms",
+   "route planning",
+   "algorithms",
+   "computer science",
+   "artificial intelligence",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "1gOE2ZbmEkSoZFTAvvkXoBmDJk9WSfych",
+  "thumb_drive_id": "1Z4SPPpNNPtvYE2Gxmh9kHaVjjsnEStj9",
+  "note": "Short uploaded private 29 Dec 12:26 Dubai (1.5 MB, no re-encode needed). Long video (4:12, 11.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
