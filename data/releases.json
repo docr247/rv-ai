@@ -3199,7 +3199,7 @@
   "short_id": "mYqEu7m6Bgg",
   "long_id": null,
   "long_file": "RV.AI Episode 77 - Dijkstra and Uniform-Cost Search From Scratch in NumPy.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 77: Dijkstra & Uniform-Cost Search (From Scratch in NumPy) | 20 Lines",
   "long_description": "We type Dijkstra's algorithm from scratch in about 20 lines of Python, with a NumPy array for the map and heapq for the priority queue, and run it on the 12 x 20 mud map from Episode 76. It finds the cheapest route (cost 25, 25 steps) and the cost to every square, stops early as uniform-cost search (201 pops instead of 240), and we meet the classic 'done when pushed' bug that turns 13 into 16 on the Episode 75 road map. Then we see why the heap matters on a 40,000-square map. Episode 77 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes with the full code: https://docr247.github.io/rv-ai/episodes/ep-077/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/mYqEu7m6Bgg\n\nChapters\n0:00 Dijkstra in about 20 lines\n0:13 Welcome to Episode 77\n0:17 The map as a NumPy array\n0:42 Four things to keep track of\n1:04 The main loop: pop the cheapest\n1:22 Relaxing the neighbours\n1:44 Run it: costs to every square\n2:07 Following parents back: the route\n2:34 The classic bug\n2:58 Why the heap matters\n3:25 Quick quiz\n3:48 Recap\n4:03 Next: A* path planning\n\n#AI #Python #Dijkstra #NumPy #Algorithms #RVAI",
   "long_tags": [
@@ -3239,7 +3239,9 @@
   ],
   "short_drive_id": "1X2P0eod6KEGWE8iWYebd1AtB_qRkEDNh",
   "thumb_drive_id": "1tRIW2-aa__oJARYFIc0cxeSkCdIJvXqO",
-  "note": "Short uploaded private 30 Dec 12:23 Dubai (1.3 MB, no re-encode needed). Long video (4:12, 10.04 MB, over the 10 MB Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 30 Dec 12:23 Dubai (1.3 MB, no re-encode needed). Long video (4:12, 10.04 MB, over the 10 MB Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 30 Dec 18:55 Dubai; long video still waiting for Drive.",
+  "instagram_id": "17898156756447905",
+  "instagram_url": "https://www.instagram.com/reel/Dhk6NOFiPW1/"
  },
  "78": {
   "title": "A* Path Planning (Theory)",
