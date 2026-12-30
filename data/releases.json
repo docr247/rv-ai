@@ -3250,7 +3250,7 @@
   "short_id": "27VvCGEvCUY",
   "long_id": null,
   "long_file": "RV.AI Episode 78 - A Star Path Planning Theory.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 78: A* Path Planning (Theory) | Same Route, Half the Search",
   "long_description": "Dijkstra's algorithm searches blind, spreading out evenly in every direction. A* adds one smart guess, a heuristic h for the cost still to go, and always expands the square with the smallest f = g + h. On the same mud map as Episodes 76 and 77, A* finds a route of the same cost (25) after 92 squares instead of 202, and on open ground 16 instead of 175. We see why the guess must never overestimate (double it and A* returns 31 instead of 25), how h = 0 turns A* back into Dijkstra, and where A* came from: Hart, Nilsson and Raphael, 1968, for the Shakey robot. Episode 78 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes with every number: https://docr247.github.io/rv-ai/episodes/ep-078/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/27VvCGEvCUY\n\nChapters\n0:00 Same route, less than half the work\n0:13 Welcome to Episode 78\n0:17 Dijkstra searches blind\n0:39 The heuristic: a guess of the cost to go\n1:01 f = g + h\n1:28 Open map: 16 pops instead of 175\n1:43 Mud map: the guess meets an obstacle\n2:05 The one rule: never overestimate\n2:22 Overestimating: faster, but wrong\n2:44 From no guess to a perfect guess\n3:03 Where A* came from\n3:24 Myth vs reality\n3:43 Quick quiz\n4:03 Recap\n4:20 Next: A* maths by hand\n\n#AI #AStar #Pathfinding #Robotics #Algorithms #RVAI",
   "long_tags": [
@@ -3290,6 +3290,8 @@
   ],
   "short_drive_id": "1qY6W28X-twoAjOOlKO7Sj1CtffyxaVN6",
   "thumb_drive_id": "1m4agqmEAKeCGFNV1NMwMp6kp2p4jJR6a",
-  "note": "Short uploaded private 30 Dec 12:35 Dubai (1.5 MB, no re-encode needed). Long video (4:30, 11.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 30 Dec 12:35 Dubai (1.5 MB, no re-encode needed). Long video (4:30, 11.5 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it. Short public and Reel posted 30 Dec 21:55 Dubai; long video still waiting for Drive.",
+  "instagram_id": "18363686482270226",
+  "instagram_url": "https://www.instagram.com/reel/DhlO1S-xYc2/"
  }
 }
