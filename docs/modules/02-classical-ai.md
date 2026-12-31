@@ -16,7 +16,7 @@ Search, planning, fuzzy logic and evolutionary algorithms: intelligence before m
 | 76 | [Dijkstra & Uniform-Cost Search (Simulation)](../episodes/ep-076.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 77 | [Dijkstra & Uniform-Cost Search (From Scratch in NumPy)](../episodes/ep-077.md) | :material-language-python: From Scratch | Notes ready |
 | 78 | [A* Path Planning (Theory)](../episodes/ep-078.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
-| 79 | A* Path Planning (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
+| 79 | [A* Path Planning (Maths by Hand)](../episodes/ep-079.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 80 | A* Path Planning (Simulation) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Coming soon |
 | 81 | A* Path Planning (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 82 | A* Path Planning (On Real Hardware) | :material-chip: Hardware | Coming soon |
