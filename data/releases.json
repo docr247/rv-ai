@@ -3301,7 +3301,7 @@
   "short_id": "LBFFlTnHSEI",
   "long_id": null,
   "long_file": "RV.AI Episode 79 - A Star Path Planning Maths by Hand.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 79: A* Path Planning (Maths by Hand) | Seven Pops, Every Step",
   "long_description": "Grab a pencil: we run A* by hand on a 5 x 4 grid with two wall squares, writing g (cost so far), h (the Manhattan guess of the cost to go) and f = g + h for every square. A* finds the cheapest route, cost 6, in 7 pops, including a four-way tie; Dijkstra needs 15. We follow the parents back, check that h never overestimates, see why the popped f values never go down, and add a mud square (f = 9 vs 8) to watch A* switch routes: cost 8 in 12 pops. Episode 79 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes with every table: https://docr247.github.io/rv-ai/episodes/ep-079/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/LBFFlTnHSEI\n\nChapters\n0:00 Seven pops, every step by hand\n0:14 The grid and the three numbers\n0:38 Step 0: fill in h\n0:57 Pop 1: the start\n1:12 Pop 2: blocked by the wall\n1:24 Pop 3: a four-way tie\n1:39 Pops 4 to 7: along the top to the goal\n2:04 Following the parents back\n2:19 Dijkstra: 15 pops, same answer\n2:31 Why we can trust it: h never overestimates\n2:51 f never goes down\n3:11 Harder: a mud square\n3:33 Quick quiz\n3:52 Recap, and next: A* simulation\n\n#AI #AStar #Pathfinding #Maths #Algorithms #RVAI",
   "long_tags": [
@@ -3342,7 +3342,9 @@
   ],
   "short_drive_id": "1BJ0rFrz5uRHJSZScKLXUvJPrRzl5DC3y",
   "thumb_drive_id": "1DYZrUbzvpHkoS0Xj1HdQJ1Nd7pKue9ff",
-  "note": "Short uploaded private 31 Dec 12:16 Dubai (1.2 MB, no re-encode needed). Long video (4:17, 10.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 31 Dec 12:16 Dubai (1.2 MB, no re-encode needed). Long video (4:17, 10.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+  "instagram_id": "18102079046671064",
+  "instagram_url": "https://www.instagram.com/reel/DhnKdCBh-KO/"
  },
  "80": {
   "title": "A* Path Planning (Simulation)",
