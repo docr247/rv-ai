@@ -20,7 +20,7 @@ Search, planning, fuzzy logic and evolutionary algorithms: intelligence before m
 | 80 | [A* Path Planning (Simulation)](../episodes/ep-080.md) | :material-chart-bell-curve-cumulative: Simulation & Visualisation | Notes ready |
 | 81 | [A* Path Planning (From Scratch in NumPy)](../episodes/ep-081.md) | :material-language-python: From Scratch | Notes ready |
 | 82 | [A* Path Planning (On Real Hardware)](../episodes/ep-082.md) | :material-chip: Hardware | Notes ready |
-| 83 | Minimax & Alpha-Beta Pruning (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 83 | [Minimax & Alpha-Beta Pruning (Theory)](../episodes/ep-083.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 84 | Minimax & Alpha-Beta Pruning (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |
 | 85 | Minimax & Alpha-Beta Pruning (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 86 | Minimax & Alpha-Beta Pruning (Project Build) | :material-hammer-wrench: Project / Build | Coming soon |

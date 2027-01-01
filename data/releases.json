@@ -3501,5 +3501,53 @@
   "short_drive_id": "1casQUpRiZScu49hh-yyuKYlXiBaafKN7",
   "thumb_drive_id": "1zrbDVQNYfy8-HExaRQQrlLkzaht9wJxb",
   "note": "Short uploaded private 1 Jan 12:16 Dubai (1.5 MB, no re-encode needed). Long video (4:27, 11.2 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+ },
+ "83": {
+  "title": "Minimax & Alpha-Beta Pruning (Theory)",
+  "release_at": "2027-01-01T18:50:00+04:00",
+  "drive_folder_id": "1ecs6zcdrmJMNyw-1WNiKCT3fiuRkTtVo",
+  "short_id": "kK4K1aenc5g",
+  "long_id": null,
+  "long_file": "RV.AI Episode 83 - Minimax and Alpha-Beta Pruning Theory.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 83: Minimax & Alpha-Beta Pruning (Theory) | How Computers Play Games",
+  "long_description": "How does a computer play a game against you? Minimax treats the game as a tree, assumes the opponent always plays its best reply, and passes scores up from the end positions: full minimax on tic-tac-toe visits 549,946 positions and proves perfect play is a draw. Chess is far too big (about 35 moves per position), so programs stop at a depth and use an evaluation function, and alpha-beta pruning skips every branch that can't change the answer: same value as minimax, and six moves deep the best case drops from 1,838,265,625 end positions to 85,749. We also meet Deep Blue (200 million positions per second, 1997) and Stockfish, which still searches with alpha-beta and scores positions with a neural network. Episode 83 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-083/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/kK4K1aenc5g\n\nChapters\n0:00 255,168 games, one trick\n0:28 A game is a tree\n0:48 MAX and MIN\n1:10 Minimax: values flow up\n1:32 Solving tic-tac-toe\n1:46 Too deep? Stop and evaluate\n2:14 Deep Blue, 1997\n2:32 Alpha-beta: skip what can't matter\n2:59 Alpha and beta\n3:21 Best moves first\n3:51 Chess engines today\n4:08 Quick quiz\n4:29 Myth vs reality\n4:38 Recap\n4:56 Next: Minimax by hand\n\n#AI #Minimax #AlphaBeta #ChessAI #GameAI #RVAI",
+  "long_tags": [
+   "AI",
+   "minimax",
+   "alpha-beta pruning",
+   "alpha beta",
+   "game tree",
+   "game AI",
+   "chess AI",
+   "chess engine",
+   "Deep Blue",
+   "Stockfish",
+   "tic-tac-toe",
+   "evaluation function",
+   "search algorithms",
+   "classical AI",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "How chess computers skip most moves (and still win) #Shorts",
+  "short_description": "Chess computers don't look at every move. With minimax, the opponent always picks the reply that's worst for you; alpha-beta pruning adds one trick: once a reply already makes a move worse than one you have, skip the rest of that move's replies. Same answer as full minimax, far less work: six moves deep in chess, 1,838,265,625 end positions become 85,749 in the best case. Full breakdown in RV.AI Episode 83: Minimax & Alpha-Beta Pruning (Theory).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-083/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Chess #Minimax #AlphaBeta #RVAI",
+  "short_tags": [
+   "minimax",
+   "alpha-beta pruning",
+   "alpha beta",
+   "game tree",
+   "chess AI",
+   "chess engine",
+   "tic-tac-toe",
+   "game AI",
+   "search algorithms",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "1LmpRNhFi-ZTkWvYpe-rDYpgMieSiO6IZ",
+  "thumb_drive_id": "1zx-ENQ7ZA16xUjHSB89NmILLeVBuCOz8",
+  "note": "Short uploaded private 1 Jan 12:33 Dubai (1.7 MB, no re-encode needed). Long video (5:06, 13.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
