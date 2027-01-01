@@ -3549,5 +3549,50 @@
   "short_drive_id": "1LmpRNhFi-ZTkWvYpe-rDYpgMieSiO6IZ",
   "thumb_drive_id": "1zx-ENQ7ZA16xUjHSB89NmILLeVBuCOz8",
   "note": "Short uploaded private 1 Jan 12:33 Dubai (1.7 MB, no re-encode needed). Long video (5:06, 13.0 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+ },
+ "84": {
+  "title": "Minimax & Alpha-Beta Pruning (Maths by Hand)",
+  "release_at": "2027-01-01T21:50:00+04:00",
+  "drive_folder_id": "1jno8El2oImeFZ8wAxnpqM9W5QV_pLnAV",
+  "short_id": "wBfUaTJRPbc",
+  "long_id": null,
+  "long_file": "RV.AI Episode 84 - Minimax and Alpha-Beta Pruning Maths by Hand.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 84: Minimax & Alpha-Beta Pruning (Maths by Hand) | Every α and β",
+  "long_description": "Grab a pencil: we run minimax and then alpha-beta by hand on a game tree three moves deep (MAX, MIN, MAX) with end positions 3, 5, 6, 9, 1, 2, 0, 7, writing alpha and beta at every node. Plain minimax checks all 8 end positions and gets 5. Alpha-beta gets the same 5 from only 5 of them: a cut at A2 (alpha 6 >= beta 5, so leaf 9 is skipped) and a cut at B (alpha 5 >= beta 2, so all of B2 is skipped). Then we reverse the move order and every cut disappears, and we check the best-case formula b^ceil(d/2) + b^floor(d/2) - 1 = 5. Episode 84 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes with the full trace table: https://docr247.github.io/rv-ai/episodes/ep-084/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/wBfUaTJRPbc\n\nChapters\n0:00 5 of 8, same answer\n0:15 The tree\n0:33 Plain minimax first\n0:53 The alpha-beta rules\n1:25 Step 1: node A1\n1:46 Step 2: the first cut at A2\n2:17 Step 3: A = 5, root alpha = 5\n2:26 Step 4: the big cut at B\n2:57 Result: 5, from 5 of 8\n3:08 Order matters: the formula\n3:35 The full trace\n3:48 Quick quiz\n4:19 Recap\n4:39 Next: alpha-beta in code\n\n#AI #Minimax #AlphaBeta #Maths #Algorithms #RVAI",
+  "long_tags": [
+   "AI",
+   "minimax",
+   "alpha-beta pruning",
+   "alpha beta",
+   "alpha beta by hand",
+   "game tree",
+   "game AI",
+   "worked example",
+   "algorithms",
+   "maths",
+   "classical AI",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "Alpha-beta pruning in one rule: α ≥ β #Shorts",
+  "short_description": "Alpha-beta pruning is one rule: when alpha is at least beta, stop. Alpha is the score you're already sure of, beta is the score your opponent is already sure of. Here the opponent can hold you to 5 (beta = 5); on your other move the first reply gives 6 (alpha = 6). 6 is at least 5, so the opponent would never let you get there: skip the rest. Same answer as full minimax, from 5 end positions instead of 8. Full breakdown, step by step, in RV.AI Episode 84: Minimax & Alpha-Beta Pruning (Maths by Hand).\n\nFree notes with the full trace: https://docr247.github.io/rv-ai/episodes/ep-084/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Minimax #AlphaBeta #Maths #RVAI",
+  "short_tags": [
+   "alpha-beta pruning",
+   "alpha beta",
+   "minimax",
+   "game tree",
+   "alpha beta by hand",
+   "game AI",
+   "chess AI",
+   "algorithms",
+   "maths",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "1tx77pe0lRU2RfsEvTSMV1SQCHXptgrLA",
+  "thumb_drive_id": "1kbwIVQBI7nHnK2TaaySc0wwJauAlzu1Z",
+  "note": "Short uploaded private 1 Jan 12:35 Dubai (1.5 MB, no re-encode needed). Long video (4:48, 12.4 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
