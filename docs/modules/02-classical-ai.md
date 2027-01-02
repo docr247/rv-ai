@@ -22,7 +22,7 @@ Search, planning, fuzzy logic and evolutionary algorithms: intelligence before m
 | 82 | [A* Path Planning (On Real Hardware)](../episodes/ep-082.md) | :material-chip: Hardware | Notes ready |
 | 83 | [Minimax & Alpha-Beta Pruning (Theory)](../episodes/ep-083.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 84 | [Minimax & Alpha-Beta Pruning (Maths by Hand)](../episodes/ep-084.md) | :material-pencil-outline: Maths by Hand | Notes ready |
-| 85 | Minimax & Alpha-Beta Pruning (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
+| 85 | [Minimax & Alpha-Beta Pruning (From Scratch in NumPy)](../episodes/ep-085.md) | :material-language-python: From Scratch | Notes ready |
 | 86 | Minimax & Alpha-Beta Pruning (Project Build) | :material-hammer-wrench: Project / Build | Coming soon |
 | 87 | Constraint Satisfaction (Sudoku Solver) (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 88 | Constraint Satisfaction (Sudoku Solver) (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
