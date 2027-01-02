@@ -3659,7 +3659,7 @@
   "short_id": "hOW9CmjHdkA",
   "long_id": null,
   "long_file": "RV.AI Episode 86 - Minimax and Alpha-Beta Pruning Project Build.mp4",
-  "status": "private",
+  "status": "waiting_long",
   "long_title": "RV.AI Episode 86: Minimax & Alpha-Beta Pruning (Project Build) | A Connect Four AI",
   "long_description": "Project build: a Connect Four AI you can play against, in 59 lines of Python and NumPy. Connect Four has over 4.5 trillion positions, so the AI searches 5 moves ahead with alpha-beta pruning and then scores the board (69 windows of four, threes worth 5, twos worth 2, the centre column worth 3). Centre-first ordering cuts the first move from 19,607 positions to 1,748, and in testing it won 100 of 100 games against random moves and 100 of 100 against a win-or-block bot. We also look honestly at its limits. Episode 86 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes with all the code: https://docr247.github.io/rv-ai/episodes/ep-086/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/hOW9CmjHdkA\n\nChapters\n0:00 100 out of 100\n0:15 Episode 86\n0:21 Too big to search to the end\n0:41 The board and drop()\n1:02 69 windows of four\n1:22 score(): the smart guess\n1:50 Depth-limited alpha-beta\n2:16 ai_move(): 19,607 vs 1,748\n2:42 The game loop\n2:54 Testing: 100 games each\n3:13 Honest limits\n3:37 Quick quiz\n4:01 Recap\n4:12 Next: constraint satisfaction\n\n#AI #ConnectFour #Minimax #AlphaBeta #Python #RVAI",
   "long_tags": [
@@ -3698,7 +3698,9 @@
   ],
   "short_drive_id": "1oWYNigOtX8mQZG1HMLuNaxNtMyESsuaR",
   "thumb_drive_id": "1nJJvGP_27PXSkS33Gu3PLR86EenS7YA4",
-  "note": "Short uploaded private 2 Jan 12:19 Dubai (1.6 MB, no re-encode needed). Long video (4:25, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+  "note": "Short uploaded private 2 Jan 12:19 Dubai (1.6 MB, no re-encode needed). Long video (4:25, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it.",
+  "instagram_id": "17958508248348254",
+  "instagram_url": "https://www.instagram.com/reel/DhsooGSBMxE/"
  },
  "87": {
   "title": "Constraint Satisfaction (Sudoku Solver) (Theory)",
