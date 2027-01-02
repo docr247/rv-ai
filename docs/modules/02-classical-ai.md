@@ -24,7 +24,7 @@ Search, planning, fuzzy logic and evolutionary algorithms: intelligence before m
 | 84 | [Minimax & Alpha-Beta Pruning (Maths by Hand)](../episodes/ep-084.md) | :material-pencil-outline: Maths by Hand | Notes ready |
 | 85 | [Minimax & Alpha-Beta Pruning (From Scratch in NumPy)](../episodes/ep-085.md) | :material-language-python: From Scratch | Notes ready |
 | 86 | [Minimax & Alpha-Beta Pruning (Project Build)](../episodes/ep-086.md) | :material-hammer-wrench: Project / Build | Notes ready |
-| 87 | Constraint Satisfaction (Sudoku Solver) (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
+| 87 | [Constraint Satisfaction (Sudoku Solver) (Theory)](../episodes/ep-087.md) | :material-lightbulb-on-outline: Theory & Intuition | Notes ready |
 | 88 | Constraint Satisfaction (Sudoku Solver) (From Scratch in NumPy) | :material-language-python: From Scratch | Coming soon |
 | 89 | Logic & Knowledge Representation (Theory) | :material-lightbulb-on-outline: Theory & Intuition | Coming soon |
 | 90 | Logic & Knowledge Representation (Maths by Hand) | :material-pencil-outline: Maths by Hand | Coming soon |

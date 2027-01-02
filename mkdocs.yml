@@ -185,3 +185,4 @@ nav:
       - "Episode 84: Minimax & Alpha-Beta Pruning": episodes/ep-084.md
       - "Episode 85: Minimax & Alpha-Beta Pruning": episodes/ep-085.md
       - "Episode 86: Minimax & Alpha-Beta Pruning": episodes/ep-086.md
+      - "Episode 87: Constraint Satisfaction (Sudoku Solver)": episodes/ep-087.md

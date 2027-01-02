@@ -3697,5 +3697,51 @@
   "short_drive_id": "1oWYNigOtX8mQZG1HMLuNaxNtMyESsuaR",
   "thumb_drive_id": "1nJJvGP_27PXSkS33Gu3PLR86EenS7YA4",
   "note": "Short uploaded private 2 Jan 12:19 Dubai (1.6 MB, no re-encode needed). Long video (4:25, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+ },
+ "87": {
+  "title": "Constraint Satisfaction (Sudoku Solver) (Theory)",
+  "release_at": "2027-01-02T21:50:00+04:00",
+  "drive_folder_id": "1AvqXRUzohmdV4nDBoFSDkUXGqAFoy1EU",
+  "short_id": "5jCBN1Adiew",
+  "long_id": null,
+  "long_file": "RV.AI Episode 87 - Constraint Satisfaction Sudoku Solver Theory.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 87: Constraint Satisfaction (Sudoku Solver) (Theory) | Zero Guesses",
+  "long_description": "What do Sudoku, map colouring and exam timetables have in common? They are all constraint satisfaction problems: variables, the values each can take, and rules that must all hold at once. We colour a map of Australia with three colours, turn Sudoku into 81 variables with 20 peers each, and see why brute force (9^53, about 3.8 × 10^50 fillings) is hopeless. Backtracking solves our 28-clue puzzle in 24,911 tries; constraint propagation solves it with zero guesses, in four rounds. Then the fewest-options-first rule (MRV) for harder puzzles, and why 17 is the fewest clues a Sudoku can have. Episode 87 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes: https://docr247.github.io/rv-ai/episodes/ep-087/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/5jCBN1Adiew\n\nChapters\n0:00 6.67 × 10^21 grids\n0:15 Episode 87\n0:23 Variables, domains, constraints\n0:41 Colouring a map with 3 colours\n1:12 Sudoku as a CSP: 81 cells, 20 peers\n1:35 Why brute force fails\n1:51 Backtracking: 24,911 tries\n2:19 Crossing out candidates\n2:43 Constraint propagation: zero guesses\n3:09 Guess smart: fewest options first\n3:35 Constraint problems everywhere\n3:50 Why 17 clues is the minimum\n4:07 Quick quiz\n4:26 Recap\n4:39 Next: a Sudoku solver in NumPy\n\n#AI #Sudoku #ConstraintSatisfaction #Algorithms #RVAI",
+  "long_tags": [
+   "AI",
+   "constraint satisfaction",
+   "CSP",
+   "Sudoku",
+   "Sudoku solver",
+   "constraint propagation",
+   "backtracking",
+   "MRV heuristic",
+   "map colouring",
+   "logic puzzle",
+   "classical AI",
+   "algorithms",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "This Sudoku solves itself: 53 blanks, zero guesses #Shorts",
+  "short_description": "Every Sudoku cell has 20 neighbours it can't repeat: its row, its column and its box. Cross out their digits and this cell has only one option left, a 2. Fill it in and its neighbours lose options too: 10 cells solved, then 24, then 44, then all 53, by pure logic and without one guess. That's constraint propagation, the idea inside every Sudoku solver. Full breakdown in RV.AI Episode 87: Constraint Satisfaction (Sudoku Solver) (Theory).\n\nFree notes: https://docr247.github.io/rv-ai/episodes/ep-087/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #Sudoku #ConstraintSatisfaction #Logic #RVAI",
+  "short_tags": [
+   "Sudoku",
+   "Sudoku solver",
+   "constraint satisfaction",
+   "constraint propagation",
+   "CSP",
+   "logic puzzle",
+   "backtracking",
+   "algorithms",
+   "artificial intelligence",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "15UIo_H_zGwY2ZLNcRlVYKH5qgP_YLnuG",
+  "thumb_drive_id": "17ogPcGWq6FZieIf8_7hFE4bfcdN59DMT",
+  "note": "Short uploaded private 2 Jan 12:28 Dubai (1.2 MB, no re-encode needed). Long video (4:49, 12.3 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
