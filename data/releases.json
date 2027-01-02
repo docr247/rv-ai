@@ -3649,5 +3649,53 @@
   "short_drive_id": "1aLZK86iAv1r9MEbDdJLkk69jOtH4id1B",
   "thumb_drive_id": "1KvKbuzcNO4UcUl0X0kCN3Rb-_-2DcUhG",
   "note": "Short uploaded private 2 Jan 12:13 Dubai (1.6 MB, no re-encode needed). Long video (4:28, 10.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
+ },
+ "86": {
+  "title": "Minimax & Alpha-Beta Pruning (Project Build)",
+  "release_at": "2027-01-02T18:50:00+04:00",
+  "drive_folder_id": "1uuQRuI2S5fLSrhJGqNjGAP3wCwke8XiN",
+  "short_id": "hOW9CmjHdkA",
+  "long_id": null,
+  "long_file": "RV.AI Episode 86 - Minimax and Alpha-Beta Pruning Project Build.mp4",
+  "status": "private",
+  "long_title": "RV.AI Episode 86: Minimax & Alpha-Beta Pruning (Project Build) | A Connect Four AI",
+  "long_description": "Project build: a Connect Four AI you can play against, in 59 lines of Python and NumPy. Connect Four has over 4.5 trillion positions, so the AI searches 5 moves ahead with alpha-beta pruning and then scores the board (69 windows of four, threes worth 5, twos worth 2, the centre column worth 3). Centre-first ordering cuts the first move from 19,607 positions to 1,748, and in testing it won 100 of 100 games against random moves and 100 of 100 against a win-or-block bot. We also look honestly at its limits. Episode 86 of RV.AI, a free course from AI basics to real hardware.\n\nFree course notes with all the code: https://docr247.github.io/rv-ai/episodes/ep-086/\nThe full course (14 modules, 471 episodes): https://docr247.github.io/rv-ai/\n30-second version: https://www.youtube.com/shorts/hOW9CmjHdkA\n\nChapters\n0:00 100 out of 100\n0:15 Episode 86\n0:21 Too big to search to the end\n0:41 The board and drop()\n1:02 69 windows of four\n1:22 score(): the smart guess\n1:50 Depth-limited alpha-beta\n2:16 ai_move(): 19,607 vs 1,748\n2:42 The game loop\n2:54 Testing: 100 games each\n3:13 Honest limits\n3:37 Quick quiz\n4:01 Recap\n4:12 Next: constraint satisfaction\n\n#AI #ConnectFour #Minimax #AlphaBeta #Python #RVAI",
+  "long_tags": [
+   "AI",
+   "Connect Four",
+   "Connect 4 AI",
+   "minimax",
+   "alpha-beta pruning",
+   "depth-limited search",
+   "evaluation function",
+   "game AI",
+   "Python",
+   "NumPy",
+   "AI project",
+   "coding project",
+   "classical AI",
+   "AI course",
+   "RV.AI"
+  ],
+  "short_title": "This Connect Four AI won 100 games out of 100 #Shorts",
+  "short_description": "A Connect Four AI in about 60 lines of Python and NumPy. Before every move it looks five moves ahead at every reply, then scores the board: three in a row with a gap is worth 5, a piece in the centre column 3. Alpha-beta pruning skips 9 out of every 10 positions (19,607 down to 1,748), so it answers in a few hundredths of a second. It won 100 of 100 test games against a bot that always takes a win and blocks every threat. Build it yourself in RV.AI Episode 86: Minimax & Alpha-Beta Pruning (Project Build).\n\nFree notes with the full code: https://docr247.github.io/rv-ai/episodes/ep-086/\nThe full free course: https://docr247.github.io/rv-ai/\n\n#Shorts #AI #ConnectFour #Minimax #Python #RVAI",
+  "short_tags": [
+   "Connect Four",
+   "Connect 4 AI",
+   "minimax",
+   "alpha-beta pruning",
+   "game AI",
+   "Python",
+   "NumPy",
+   "coding project",
+   "AI project",
+   "algorithms",
+   "AI course",
+   "Shorts",
+   "RV.AI"
+  ],
+  "short_drive_id": "1oWYNigOtX8mQZG1HMLuNaxNtMyESsuaR",
+  "thumb_drive_id": "1nJJvGP_27PXSkS33Gu3PLR86EenS7YA4",
+  "note": "Short uploaded private 2 Jan 12:19 Dubai (1.6 MB, no re-encode needed). Long video (4:25, 11.9 MB, over the Drive connector limit) sent in chat, waiting for Drive; release task uploads it."
  }
 }
